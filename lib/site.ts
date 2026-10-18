@@ -1,7 +1,7 @@
 export const site = {
   name: 'Núria Gelabert',
-  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site',
-  description: 'Financia la retirada y el reciclaje del plástico de tu empresa, fundación o asociación, con certificado auditado. Reserva 15 minutos con Núria Gelabert.',
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site').replace(/\/+$/, ''),
+  description: 'Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.',
   linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || 'https://www.linkedin.com/in/nuria-gelabert/',
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   calendar: process.env.NEXT_PUBLIC_BOOKING_URL || '',

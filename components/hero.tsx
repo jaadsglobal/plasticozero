@@ -7,7 +7,7 @@ export function Hero({ variant = HERO_STYLE }: { variant?: HeroStyle }) {
   const trial = variant === 'csr26';
   return (
       <section className={`hero hero-optimized ${trial ? 'hero-csr26' : ''}`} id="inicio" aria-labelledby="hero-title">
-        <div className="hero-photo"><Image src={trial ? '/images/hero-csr26-trial.webp' : '/images/waves.webp'} alt={trial ? 'Escena conceptual de un barco en el mar y residuos plásticos en una costa' : 'Olas del océano y espuma sobre el agua azul'} fill priority sizes="100vw" quality={85} /></div>
+        <div className="hero-photo"><Image src={trial ? '/images/hero-csr26-trial.webp' : '/images/waves.webp'} alt={trial ? 'Escena conceptual de un barco en el mar y residuos plásticos en una costa' : 'Olas del océano y espuma sobre el agua azul'} fill preload unoptimized={trial} sizes="100vw" quality={85} /></div>
         <div className="hero-shade" />
         <div className="container hero-content">
           <Eyebrow light>Empresas · Fundaciones · Asociaciones · Despachos</Eyebrow>

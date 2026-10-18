@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-18T21:34:47.885Z",
+  "status": "Revisión completa; cambios guardados para revisión local. Publicación pendiente de conectar y verificar n8n.",
+  "method": "Seis cargas por versión de la exportación de producción en navegador Chrome: tres móviles (390x844, CPU 4x, red 1,6 Mbps y latencia simulada 150 ms) y tres de escritorio (1440x1000, 10 Mbps y 20 ms). Caché fría. El servidor local no comprime: el peso medido no es el peso transferido por el CDN, que ya sirve gzip. Son mediciones de laboratorio; no datos CrUX, INP real ni puntuaciones Lighthouse.",
+  "performance": {
+    "mobile-4xCPU-1.6Mbps-150ms": {
+      "before": {
+        "ttfbMs": 1,
+        "fcpMs": 2424,
+        "lcpMs": 2424,
+        "cls": 0.0009,
+        "longTaskBlockingMs": 10,
+        "bytes": 1023070,
+        "requests": 18
+      },
+      "after": {
+        "ttfbMs": 1,
+        "fcpMs": 2192,
+        "lcpMs": 2192,
+        "cls": 0.0009,
+        "longTaskBlockingMs": 20,
+        "bytes": 843301,
+        "requests": 18
+      }
+    },
+    "desktop-10Mbps-20ms": {
+      "before": {
+        "ttfbMs": 1,
+        "fcpMs": 428,
+        "lcpMs": 428,
+        "cls": 0.0014,
+        "longTaskBlockingMs": 0,
+        "bytes": 1354462,
+        "requests": 20
+      },
+      "after": {
+        "ttfbMs": 1,
+        "fcpMs": 412,
+        "lcpMs": 412,
+        "cls": 0.0014,
+        "longTaskBlockingMs": 0,
+        "bytes": 1145503,
+        "requests": 20
+      }
+    }
+  },
+  "hosting": {
+    "url": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site",
+    "unauthorizedStatus": 401,
+    "authenticatedTtfbMs": [
+      402,
+      70,
+      63
+    ],
+    "notes": "Tres peticiones autorizadas a la versión ya publicada desde una sola conexión y ubicación. Los cambios nuevos aún no están desplegados."
+  },
+  "checks": {
+    "productionBuild": "PASS",
+    "responsiveViewports": [
+      [
+        320,
+        740
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        430,
+        932
+      ],
+      [
+        768,
+        1024
+      ],
+      [
+        820,
+        1180
+      ],
+      [
+        844,
+        390
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        1440,
+        1000
+      ],
+      [
+        1920,
+        1080
+      ]
+    ],
+    "automatedAccessibilityViolations": 0,
+    "faqSchemaMatchesHtmlAndMarkdown": true,
+    "htmlReadableWithoutJavaScript": true,
+    "externalResourcesOnInitialLoad": [],
+    "dependenciesKnownVulnerabilities": 0,
+    "dependencyAuditScope": "Producción y desarrollo: npm audit --json",
+    "storageDeniedDoesNotBreakNavigation": true,
+    "formValidationAndThankYouDemo": "PASS"
+  },
+  "seo": {
+    "title": "Reciclaje de plástico y créditos CSR26 | Núria Gelabert",
+    "canonicalAndSitemap": "Verificados; gracias excluida del sitemap y con noindex",
+    "structuredData": [
+      "Person",
+      "WebSite",
+      "WebPage",
+      "Service",
+      "FAQPage"
+    ],
+    "llmDocuments": [
+      "/llms.txt",
+      "/index.md"
+    ],
+    "indexable": false,
+    "hostAccess": "Privado, conservado",
+    "emphasis": "Cuatro frases con strong para facilitar el escaneo; no se promete mejora de ranking por usar negrita.",
+    "limits": "La disponibilidad pública y permitir indexación son necesarias para rastreadores externos. llms.txt es una ayuda de lectura y no garantiza indexación ni aparición en respuestas de IA. FAQPage no implica conseguir resultados enriquecidos."
+  },
+  "security": {
+    "implemented": [
+      "Dependencias sin vulnerabilidades conocidas en la consulta realizada",
+      "Datos estructurados serializados escapando caracteres HTML",
+      "Enlaces externos con noopener/noreferrer",
+      "Sin scripts de analítica ni recursos de terceros en carga inicial",
+      "Consentimiento resistente a localStorage bloqueado",
+      "CSP básica en HTML: object-src none, base-uri self y form-action self",
+      "Cabeceras de seguridad y caché para archivos con hash preparadas en public/_headers; aplicadas en el servidor de revisión local"
+    ],
+    "limits": [
+      "No es una prueba de penetración ni una garantía de ausencia de vulnerabilidades.",
+      "Las cabeceras de public/_headers dependen del alojamiento; falta comprobar su aplicación tras el próximo despliegue. La CSP en HTML es una protección parcial, no una política completa para scripts.",
+      "El servidor receptor de n8n no se ha podido revisar sin su URL."
+    ]
+  },
+  "copyCorrections": [
+    "Sección CSR26: asignar los créditos en introducción y tarjeta Registro a tu nombre",
+    "Sobre Núria: incluye despachos profesionales",
+    "Eliminado el botón flotante de reserva en móvil y el observador que controlaba su visibilidad."
+  ],
+  "pending": [
+    "URL de producción de NEXT_PUBLIC_N8N_WEBHOOK_URL y prueba de recepción real antes de publicar",
+    "Completar los 12 marcadores de datos legales existentes",
+    "Decisión explícita de hacer público el sitio y activar NEXT_PUBLIC_INDEXABLE cuando esté listo"
+  ],
+  "references": [
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/essentials/technical",
+    "https://developers.openai.com/api/docs/bots",
+    "https://llmstxt.org/",
+    "https://developers.cloudflare.com/workers/static-assets/headers/"
+  ]
+}

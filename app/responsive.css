@@ -96,8 +96,8 @@ html{scroll-padding-top:138px}
 .footer-main>div:first-child{grid-column:auto}
 .footer-links{font-size:15px}
 .footer-bottom{align-items:flex-start}
-.mobile-bottom-cta{font-size:16px;min-height:56px;padding:14px 20px;background:var(--teal);color:var(--ocean);font-weight:700;border-color:#08776f;bottom:max(14px,env(safe-area-inset-bottom))}
-.mobile-bottom-cta svg{color:var(--ocean)}
+
+
 .legal-main>p,.legal-main ul{font-size:16px}
 .thank-you-page{min-height:100svh;background:var(--paper);display:grid;place-items:center;padding:32px 20px}
 .thank-you-card{width:min(100%,720px);padding:32px 24px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 50px #061a2c0d}

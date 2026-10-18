@@ -13,6 +13,7 @@ try {
     const response = await page.goto(origin, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('h1').count(), 1);
+    assert.equal(await page.locator('.mobile-bottom-cta').count(), 0, 'No debe existir un botón flotante de reserva');
     const smallBodyText = await page.locator('.project-copy>p:not(.eyebrow), .credit-card p, .audience-card p, .document-card>p, .faq-list details>p, .form-grid input, .form-grid select, .form-grid textarea').evaluateAll(nodes => nodes.filter(el => parseFloat(getComputedStyle(el).fontSize) < 16).map(el => el.className || el.tagName));
     assert.deepEqual(smallBodyText, [], 'El contenido y los campos deben tener al menos 16 px');
     assert.equal(await page.locator('.form-submit').evaluate(el => getComputedStyle(el).justifyContent), 'center');
@@ -40,6 +41,9 @@ try {
     assert.equal(await page.locator('.hero-bottom a').getAttribute('href'), '#proyecto');
     assert.equal(await page.locator('#como-funciona .fine-print').textContent(), 'El certificado indica los kilos retirados y reciclados a nombre de tu organización.');
     assert.equal(await page.locator('#nuria h2 em').textContent(), 'Tu contacto en Barcelona.');
+    assert.ok((await page.locator('#nuria .about-copy').textContent()).includes('empresas, fundaciones, asociaciones y despachos profesionales'));
+    assert.ok((await page.locator('.credits-intro').textContent()).startsWith('Al asignar los créditos'));
+    assert.ok((await page.locator('#csr26 .credit-card').last().textContent()).includes('Asignar los créditos'));
     assert.equal(await page.locator('#transparencia .document-pending').count(), 0);
     assert.equal(await page.getByRole('link', {name: 'Visitar la web oficial', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
     assert.equal(await page.getByRole('link', {name: 'Web oficial de Corsair Group', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
@@ -126,7 +130,7 @@ try {
     await context.close();
   }
   const page = await browser.newPage();
-  for (const route of ['/gracias/', '/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/opengraph-image']) {
+  for (const route of ['/gracias/', '/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/llms.txt', '/index.md', '/opengraph-image']) {
     const response = await page.goto(origin + route);
     assert.equal(response.status(), 200, route);
   }
@@ -135,6 +139,34 @@ try {
   assert.equal(await page.evaluate(() => localStorage.getItem('ng-analytics-consent')), 'accepted');
   await page.getByRole('button', { name: 'Rechazar analítica' }).click();
   assert.equal(await page.evaluate(() => localStorage.getItem('ng-analytics-consent')), 'rejected');
+  await page.goto(origin);
+  const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+  assert.equal(await page.locator('link[rel="alternate"][type="text/markdown"]').getAttribute('href'), new URL('/index.md',canonical).href);
+  const schemas=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.map(node=>JSON.parse(node.textContent)));
+  assert.deepEqual(schemas.find(item=>item['@graph'])['@graph'].map(item=>item['@type']),['Person','WebSite','WebPage','Service']);
+  const robots=await (await page.request.get(origin+'/robots.txt')).text();
+  const sitemap=await (await page.request.get(origin+'/sitemap.xml')).text();
+  assert.ok(sitemap.includes(canonical));
+  assert.ok(!sitemap.includes('/gracias'));
+  if((await page.locator('meta[name="robots"]').getAttribute('content')).includes('noindex')) assert.ok(robots.includes('Disallow: /'));
+  const markdown=await page.request.get(origin+'/index.md');
+  assert.match(markdown.headers()['content-type'], /text\/markdown/);
+  const markdownText=await markdown.text();
+  for(const faq of schemas.find(item=>item['@type']==='FAQPage').mainEntity) assert.ok(markdownText.includes(faq.acceptedAnswer.text));
+  assert.ok((await (await page.request.get(origin+'/llms.txt')).text()).includes('/index.md'));
+  assert.ok(await page.locator('meta[http-equiv="Content-Security-Policy"]').count());
+  await page.goto(origin+'/gracias/');
+  assert.match(await page.locator('meta[name="robots"]').getAttribute('content'),/noindex/);
+  const deniedContext=await browser.newContext();
+  await deniedContext.addInitScript(()=>{Storage.prototype.getItem=()=>{throw new DOMException('Storage blocked','SecurityError');};Storage.prototype.setItem=()=>{throw new DOMException('Storage blocked','SecurityError');};});
+  const deniedPage=await deniedContext.newPage();
+  deniedPage.on('pageerror',error=>errors.push(error.message));
+  await deniedPage.goto(origin+'/cookies/');
+  await deniedPage.getByRole('button',{name:'Permitir analítica'}).click();
+  await deniedPage.getByRole('status').filter({hasText:'Tu navegador no permite guardar'}).waitFor();
+  await deniedPage.goto(origin);
+  await deniedPage.locator('input[name="name"]').focus();
+  await deniedContext.close();
   assert.deepEqual(errors, []);
   console.log('PASS: navegación, responsive, formulario, consentimiento, SEO y accesibilidad automática.');
 } finally { await browser.close(); }
