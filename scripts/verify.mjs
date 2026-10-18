@@ -13,6 +13,10 @@ try {
     const response = await page.goto(origin, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('h1').count(), 1);
+    assert.equal(await page.locator('.hero h1').textContent(), 'El plástico querecuperamos.El futuro queconstruimos.');
+    assert.equal(await page.locator('.hero-lead').textContent(), 'Una nueva mirada al plástico.Una oportunidad para actuar con criterio.');
+    assert.equal(await page.locator('.hero-description').textContent(), 'Conoce las soluciones de recuperación de plástico y los créditos ambientales CSR26 del ecosistema de Corsair Group. Evalúa su posible aplicación en tu organización junto a Núria Gelabert.');
+    assert.equal(await page.locator('a[href="https://www.linkedin.com/in/nuria-gelabert/"]').count(), 2);
     assert.equal(await page.locator('html').getAttribute('lang'), 'es');
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
     assert.ok(await page.locator('link[rel="canonical"]').getAttribute('href'));

@@ -2,7 +2,7 @@ export const site = {
   name: 'Núria Gelabert',
   url: process.env.NEXT_PUBLIC_SITE_URL || 'https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site',
   description: 'Información personalizada para empresas sobre recuperación de plástico, Corsair Group y créditos CSR26. Conoce el proyecto con Núria Gelabert.',
-  linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || '',
+  linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || 'https://www.linkedin.com/in/nuria-gelabert/',
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || '',
   calendar: process.env.NEXT_PUBLIC_CALENDAR_URL || '',
   indexable: process.env.NEXT_PUBLIC_INDEXABLE === 'true',

@@ -38,7 +38,8 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="container hero-content">
           <Eyebrow light>Sostenibilidad · Innovación · Recuperación de plástico</Eyebrow>
-          <h1 id="hero-title">El plástico que<br />recuperamos.<br /><span>El futuro que<br />construimos.</span></h1>
+          <h1 id="hero-title"><span className="hero-title-present">El plástico que<br />recuperamos.</span><span className="hero-title-future">El futuro que<br />construimos.</span></h1>
+          <div className="hero-heading-rule" aria-hidden="true"><span /></div>
           <p className="hero-lead">Una nueva mirada al plástico.<br />Una oportunidad para actuar con criterio.</p>
           <p className="hero-description">Conoce las soluciones de recuperación de plástico y los créditos ambientales CSR26 del ecosistema de Corsair Group. Evalúa su posible aplicación en tu organización junto a Núria Gelabert.</p>
           <div className="hero-actions"><Button>Solicitar asesoramiento</Button><a className="hero-secondary" href="#proyecto" data-cta="Conocer el proyecto">Conocer el proyecto <ArrowDown size={17} /></a></div>

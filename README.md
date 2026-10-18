@@ -22,7 +22,7 @@ Las comprobaciones automáticas no equivalen a una certificación WCAG ni sustit
 Copiar `.env.example` a `.env.local` y completar únicamente datos reales. Las variables `NEXT_PUBLIC_*` se incorporan al compilar: volver a ejecutar el build tras cambiarlas.
 
 - `NEXT_PUBLIC_SITE_URL`: origen HTTPS definitivo para canonical, sitemap y Open Graph.
-- `NEXT_PUBLIC_LINKEDIN_URL`: perfil profesional autorizado. Vacío muestra el estado pendiente.
+- `NEXT_PUBLIC_LINKEDIN_URL`: perfil profesional autorizado. Por defecto usa https://www.linkedin.com/in/nuria-gelabert/.
 - `NEXT_PUBLIC_CONTACT_EMAIL`: correo real. Vacío no crea enlaces ficticios.
 - `NEXT_PUBLIC_CALENDAR_URL`: calendario autorizado. Vacío mantiene los CTA en el formulario.
 - `NEXT_PUBLIC_INDEXABLE`: `false` por defecto; genera `noindex, nofollow` y robots bloqueado. Cambiar a `true` solo tras la revisión editorial y legal.
@@ -33,7 +33,7 @@ Copiar `.env.example` a `.env.local` y completar únicamente datos reales. Las v
 
 - Fotografía profesional real de Núria. El bloque actual utiliza un recurso marino y monograma claramente identificado; no simula una fotografía suya.
 - Aprobación de la presentación en primera persona, enfoque editorial y cargo facilitado en el encargo.
-- Perfil de LinkedIn, correo y calendario reales.
+- Correo y calendario reales. El perfil de LinkedIn ha sido facilitado por el usuario e incorporado a la presentación, al pie de página y al marcado Person.
 - Identificación jurídica del responsable y textos legales definitivos.
 - Documentación vigente específica de CSR26: emisión, relación con las actuaciones, registros, retirada, límites, auditorías y alcance de certificados. No se incluyen ratios, precios, cifras de impacto o reconocimientos oficiales.
 - Logotipo y fotografías oficiales, con autorización de uso. No se han copiado imágenes corporativas sin autorización.
