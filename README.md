@@ -31,7 +31,7 @@ Copiar `.env.example` a `.env.local` y completar únicamente datos reales. Las v
 
 ## Contenido pendiente de entrega o aprobación
 
-- Fotografía profesional real de Núria. El bloque actual utiliza un recurso marino y monograma claramente identificado; no simula una fotografía suya.
+- Para futuras sustituciones, fotografía de mayor resolución. La sección actual incorpora el retrato facilitado por el usuario, con fondo eliminado mediante la herramienta integrada de imágenes, sobre el fondo marino original. El recorte reconstruye mínimamente las zonas ocultas por otra persona en el original; no es una fotografía de estudio.
 - Aprobación de la presentación en primera persona, enfoque editorial y cargo facilitado en el encargo.
 - Correo y calendario reales. El perfil de LinkedIn ha sido facilitado por el usuario e incorporado a la presentación, al pie de página y al marcado Person.
 - Identificación jurídica del responsable y textos legales definitivos.
@@ -73,3 +73,7 @@ Fotografías ilustrativas de Unsplash, descargadas e incluidas localmente:
 Los originales se conservan en `source-assets/photos/`; los archivos WebP de producción están en `public/images/` (aproximadamente 302 KB en total). No se presentan como actuaciones de Corsair. Revisar el permiso de uso y cualquier derecho de terceros antes de una campaña pública. Manrope se sirve localmente mediante `@fontsource/manrope`; su licencia se incluye en el paquete. Iconos Lucide, sin logotipos o certificaciones inventados.
 
 `next/image` aporta dimensiones de contenedor, carga diferida y priorización del hero. La exportación estática usa imágenes preoptimizadas en lugar del optimizador de servidor. Open Graph se genera durante la compilación con `next/og`. Los fondos y fotografías decorativos tienen texto alternativo vacío, y la imagen informativa incluye descripción y atribución ilustrativa visible.
+
+## Retrato de Núria
+
+Recorte transparente de la imagen facilitada por el usuario, preparado con la herramienta integrada de edición de imágenes. PNG original del recorte: `source-assets/photos/nuria-cutout.png`. Versión WebP con alfa para la web: `public/images/nuria-cutout.webp`. Prompt utilizado: `source-assets/photos/nuria-cutout-prompt.txt`. La fotografía marina y su tonalidad original se conservan como capa de fondo en la sección Sobre Núria.

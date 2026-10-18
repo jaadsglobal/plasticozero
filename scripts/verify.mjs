@@ -24,6 +24,7 @@ try {
     assert.deepEqual(badLinks, []);
     await page.screenshot({ path: `/tmp/nuria-${width}.png`, fullPage: true });
     await page.screenshot({ path: `/tmp/nuria-hero-${width}.png` });
+    await page.locator('#nuria').screenshot({ path: `/tmp/nuria-portrait-${width}.png` });
     if (width === 390) {
       await page.getByRole('button', { name: 'Abrir menú' }).click();
       await page.getByRole('navigation', { name: 'Navegación móvil' }).getByRole('link', { name: 'Sobre Núria' }).click();
