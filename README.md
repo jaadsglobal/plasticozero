@@ -24,7 +24,7 @@ Copiar `.env.example` a `.env.local` y completar únicamente datos reales. Las v
 - `NEXT_PUBLIC_SITE_URL`: origen HTTPS definitivo para canonical, sitemap y Open Graph.
 - `NEXT_PUBLIC_LINKEDIN_URL`: perfil profesional autorizado. Por defecto usa https://www.linkedin.com/in/nuria-gelabert/.
 - `NEXT_PUBLIC_CONTACT_EMAIL`: correo real. Vacío no crea enlaces ficticios.
-- `NEXT_PUBLIC_CALENDAR_URL`: calendario autorizado. Vacío mantiene los CTA en el formulario.
+- `NEXT_PUBLIC_BOOKING_URL`: calendario autorizado. Vacío mantiene los CTA en el formulario.
 - `NEXT_PUBLIC_INDEXABLE`: `false` por defecto; genera `noindex, nofollow` y robots bloqueado. Cambiar a `true` solo tras la revisión editorial y legal.
 
 `.openai/hosting.json` conserva la identidad del Site y declara `out` como contenido estático. La vista inicial es privada.
@@ -46,7 +46,7 @@ Para integrar GoHighLevel, n8n, CRM o correo transaccional:
 
 1. Completar responsable, finalidades, bases jurídicas, proveedores, contratos, conservación y transferencias con revisión apropiada.
 2. Incorporar un endpoint de servidor propio; la exportación estática actual no ejecuta API Routes. Se puede usar un servicio separado con origen restringido o pasar a alojamiento Next.js con servidor. No exponer webhooks ni claves privadas con `NEXT_PUBLIC_*`.
-3. Validar y limitar en el servidor los campos `name`, `email`, `interest`, `organization?`, `phone?`, `message?`, `privacy`, `marketing` y `website` (honeypot). Aplicar límites de tamaño, rate limiting, protección del origen y controles antispam; el honeypot del cliente no basta como protección del servicio.
+3. Validar y limitar en el servidor los campos `name`, `email`, `interest`, `organization`, `organizationType`, `phone?`, `message?`, `privacy`, `marketing` y `website` (honeypot). Aplicar límites de tamaño, rate limiting, protección del origen y controles antispam; el honeypot del cliente no basta como protección del servicio.
 4. Documentar y registrar el consentimiento necesario con versión del texto y fecha, sin incluir información personal en la analítica. Evitar retención y logs innecesarios.
 5. Sustituir la rama demostrativa de `components/contact-form.tsx` por una llamada al endpoint. Solo mostrar «Solicitud enviada» y emitir `generate_lead` después de confirmar recepción real. Conservar el contenido del formulario ante errores y permitir reintento sin duplicar solicitudes.
 
@@ -58,7 +58,7 @@ Para integrar GoHighLevel, n8n, CRM o correo transaccional:
 
 Contenido institucional consultado el 18 de octubre de 2026:
 
-- https://corsairnow.com (redirige a https://corsairgroup.com/): descripción de actividad y pirólisis.
+- https://corsairgroup.com/: descripción de actividad y pirólisis.
 - https://corsairgroup.com/csr-plastic-credit/: descripción general de créditos CSR. No se extrapolan a CSR26 equivalencias o garantías no documentadas específicamente.
 
 La sección de transparencia enlaza las páginas institucionales verificadas y señala expresamente que la documentación específica de CSR26 está pendiente. La información técnica de pirólisis se puede consultar en https://corsairgroup.com/pyrolysis/. Las descripciones atribuidas a Corsair no constituyen una verificación independiente. No se incluye marcado Organization porque no se han validado datos suficientes para ello. Person usa el nombre y cargo facilitados; FAQPage refleja exactamente el contenido visible.
@@ -88,8 +88,12 @@ Se conserva el proyecto, la arquitectura y los componentes existentes. La nueva 
 
 El contenido sigue el nuevo documento facilitado por el usuario. El hero explica la propuesta de valor, los CTA principales usan «Hablar con Núria» y apuntan al mismo formulario. La explicación específica de CSR26 conserva su CTA informativo al mismo destino. En móvil, el proceso pasa a una línea de tiempo vertical.
 
-El formulario solo exige nombre, correo e interés, además de la aceptación de privacidad. Organización, teléfono y mensaje son opcionales. Se retiran cargo y tipo de organización para minimizar datos. El consentimiento comercial sigue sin premarcar y separado. La demostración valida el nombre sin espacios vacíos, los campos nativos y el honeypot; no realiza envíos ni genera leads ficticios. La integración real y la información legal definitiva siguen pendientes.
+El formulario exige nombre, correo, empresa u organización, tipo de organización e interés, además de la aceptación de privacidad. Teléfono y mensaje son opcionales. Se retiran cargo y tipo de organización para minimizar datos. El consentimiento comercial sigue sin premarcar y separado. La demostración valida el nombre sin espacios vacíos, los campos nativos y el honeypot; no realiza envíos ni genera leads ficticios. La integración real y la información legal definitiva siguen pendientes.
 
 Las tarjetas documentales enlazan la web corporativa y la información técnica de pirólisis. La tercera tarjeta indica que la documentación específica de CSR26 está pendiente de verificación, sin botón simulado. El enlace general del programa CSR se identifica expresamente como información general. No se incorporan ratios, certificaciones, reconocimiento oficial, precios ni promesas de neutralidad.
 
 Las pruebas de navegador verifican el nuevo orden, el texto del hero, el JSON-LD de FAQ frente al contenido visible, el proceso vertical móvil, la navegación, los campos opcionales vacíos, la protección frente a nombres vacíos y el honeypot, además de controles de accesibilidad automáticos. La metadata, Open Graph y la privacidad se actualizan al contenido y formulario actuales. El sitio permanece privado y sin indexación hasta completar la revisión legal y la activación de contacto.
+
+## Configuración de reservas y n8n
+
+`NEXT_PUBLIC_BOOKING_URL` configura el calendario y, si está vacía, las reservas llevan a `#contacto`. `NEXT_PUBLIC_N8N_WEBHOOK_URL` configura la recepción de consultas: sin URL se mantiene la demostración sin envío; con URL se envía POST JSON, consentimiento y los parámetros UTM. Las respuestas no satisfactorias no generan confirmación ni el evento `generate_lead`. El webhook debe aceptar CORS desde el dominio del sitio y validar de nuevo campos, consentimiento y controles antispam en su servidor. La URL es pública por definición de `NEXT_PUBLIC_*`; no incluir claves privadas. Ambos valores se fijan al compilar. El diseño, las imágenes y las hojas de estilo no se modifican en esta revisión de textos.

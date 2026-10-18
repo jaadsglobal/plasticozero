@@ -6,11 +6,11 @@ import './optimization.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'Núria Gelabert | Corsair Group y créditos de plástico CSR26', template: '%s | Núria Gelabert' },
+  title: { default: 'Recicla el plástico de tu organización con certificado | Núria Gelabert', template: '%s | Núria Gelabert' },
   description: site.description,
   alternates: { canonical: '/' },
   robots: { index: site.indexable, follow: site.indexable },
-  openGraph: { title: 'Corsair Group y CSR26: información para tu empresa | Núria Gelabert', description: site.description, locale: 'es_ES', type: 'website', url: '/', siteName: 'Núria Gelabert' },
+  openGraph: { title: 'Recicla el plástico de tu organización con certificado | Núria Gelabert', description: site.description, locale: 'es_ES', type: 'website', url: '/', siteName: 'Núria Gelabert' },
   twitter: { card: 'summary_large_image' },
 };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#061A2C' };

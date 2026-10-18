@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-import { nav } from '@/lib/site';
+import { nav, site } from '@/lib/site';
 import { track } from '@/lib/analytics';
 
 export function Navigation() {
@@ -30,11 +30,11 @@ export function Navigation() {
       <div className="header-inner">
         <Link href="/#inicio" className="brand" aria-label="Núria Gelabert, inicio"><span>NÚRIA GELABERT<span className="brand-dot">.</span></span><small>SENIOR COORDINATOR · CORSAIR GROUP</small></Link>
         <nav className="desktop-nav" aria-label="Navegación principal">{nav.map(([title, href]) => <a key={href} href={href}>{title}</a>)}</nav>
-        <a className="header-cta" href="#contacto" data-cta="Hablar con Núria">Hablar con Núria <ArrowUpRight size={16} /></a>
+        <a className="header-cta" href={site.bookingUrl} data-cta="Reserva 15 minutos" aria-label="Reserva 15 minutos">Reserva 15 min <ArrowUpRight size={16} /></a>
         <button className="menu-toggle" ref={toggle} aria-expanded={open} aria-controls="mobile-menu" aria-label={open ? 'Cerrar menú' : 'Abrir menú'} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
       </div>
       {open && <nav id="mobile-menu" className="mobile-menu" aria-label="Navegación móvil" onKeyDown={event => { if (event.key === 'Escape') { setOpen(false); toggle.current?.focus(); } }}>{nav.map(([title, href]) => <a key={href} href={href} onClick={() => setOpen(false)}>{title}<ArrowUpRight size={18} /></a>)}</nav>}
     </header>
-    {pastHero && !atContact && <a href="#contacto" data-cta="CTA móvil" className="mobile-bottom-cta">Hablar con Núria <ArrowUpRight size={18} /></a>}
+    {pastHero && !atContact && <a href={site.bookingUrl} data-cta="Reserva 15 minutos" className="mobile-bottom-cta">Reserva 15 minutos <ArrowUpRight size={18} /></a>}
   </>;
 }

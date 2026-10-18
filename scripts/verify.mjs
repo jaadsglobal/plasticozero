@@ -13,16 +13,17 @@ try {
     const response = await page.goto(origin, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('h1').count(), 1);
-    assert.equal(await page.locator('.hero h1').textContent(), 'Descubre cómo tu empresa puede participar en iniciativas de recuperación de plástico.');
-    assert.equal(await page.locator('.hero-lead').textContent(), 'Conoce cómo Corsair Group aborda la recuperación y transformación de residuos plásticos y descubre qué son los créditos CSR26.');
-    assert.equal(await page.locator('.hero-description').textContent(), 'Núria Gelabert te ayuda a comprender el proyecto, resolver tus dudas y evaluar su posible aplicación en tu organización.');
+    assert.equal(await page.locator('.hero h1').textContent(), 'Financia el reciclaje del plástico de tu organización. Con certificado auditado.');
+    assert.equal(await page.locator('.hero-lead').textContent(), 'Un dato concreto y verificable para tu información de sostenibilidad.');
+    assert.equal(await page.locator('.hero-description').textContent(), 'Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.');
     assert.equal(await page.locator('a[href="https://www.linkedin.com/in/nuria-gelabert/"]').count(), 2);
     assert.equal(await page.locator('html').getAttribute('lang'), 'es');
     assert.deepEqual(await page.locator('main > section').evaluateAll(sections => sections.map(section => section.id)), ['inicio', 'proyecto', 'nuria', 'csr26', 'como-funciona', 'organizaciones', 'transparencia', 'preguntas', 'contacto']);
     assert.equal(await page.locator('#transparencia .document-link').count(), 2);
     assert.equal(await page.locator('#transparencia .document-card').last().locator('a').count(), 0);
-    assert.equal(await page.locator('input[name="organization"]').evaluate(input => input.required), false);
-    assert.equal(await page.locator('input[name="role"], select[name="organizationType"]').count(), 0);
+    assert.equal(await page.locator('input[name="organization"]').evaluate(input => input.required), true);
+    assert.equal(await page.locator('input[name="role"]').count(), 0);
+    assert.equal(await page.locator('select[name="organizationType"]').evaluate(select => select.required), true);
     const faqData = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.map(script => JSON.parse(script.textContent)).find(data => data['@type'] === 'FAQPage'));
     assert.equal(faqData.mainEntity.length, await page.locator('#preguntas details').count());
     for (const [index, faq] of faqData.mainEntity.entries()) {
@@ -34,6 +35,14 @@ try {
     }
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
     assert.ok(await page.locator('link[rel="canonical"]').getAttribute('href'));
+    assert.equal(await page.locator('a[href*="corsairnow.com"], a[href*="csrnow.com"]').count(), 0);
+    const menuRight = await page.locator('.menu-toggle').evaluate(el => el.getBoundingClientRect().right);
+    if (width <= 1120) assert.ok(menuRight <= width, 'El menú debe quedar dentro de la pantalla');
+    const mainButtons = await page.locator('a.button, a.header-cta, a.mobile-bottom-cta').evaluateAll(links => links.map(link => ({text: link.getAttribute('aria-label') || link.textContent.trim(), href: link.getAttribute('href')})));
+    assert.ok(mainButtons.every(link => link.text === 'Reserva 15 minutos' && link.href === '#contacto'));
+    const organizationOptions = await page.locator('select[name="organizationType"] option:not([disabled])').allTextContents();
+    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Otra organización']);
+    assert.deepEqual(await page.locator('select[name="interest"] option:not([disabled])').allTextContents(), ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro']);
     const badLinks = await page.locator('a[href^="#"]').evaluateAll(links => links.map(link => link.getAttribute('href')).filter(href => href.length > 1 && !document.getElementById(href.slice(1))));
     assert.deepEqual(badLinks, []);
     await page.screenshot({ path: `/tmp/nuria-${width}.png`, fullPage: true });
@@ -53,7 +62,9 @@ try {
       assert.equal(await form.locator('.form-success').count(), 0);
       await page.getByLabel('Nombre completo *', { exact: true }).fill('Persona de prueba');
       await page.getByLabel('Correo electrónico *').fill('prueba@example.com');
-      await page.getByLabel('¿Qué te interesa conocer? *').selectOption({ label: 'Información sobre CSR26' });
+      await page.getByLabel('Empresa u organización *').fill('Organización de prueba');
+      await page.getByLabel('Tipo de organización *').selectOption('Empresa');
+      await page.getByLabel('¿Qué te interesa conocer? *').selectOption({ label: 'Créditos CSR26 y certificado' });
       const privacy = form.locator('input[name="privacy"]');
       const marketing = form.locator('input[name="marketing"]');
       assert.equal(await privacy.isChecked(), false);
@@ -64,7 +75,7 @@ try {
       await form.locator('button[type="submit"]').click();
       await page.getByText('Validación completada.').waitFor();
       assert.deepEqual(submissions, []);
-      assert.equal(await form.locator('input[name="organization"]').inputValue(), '');
+      assert.equal(await form.locator('input[name="organization"]').inputValue(), 'Organización de prueba');
       await page.getByLabel('Nombre completo *', { exact: true }).fill('  ');
       await form.locator('button[type="submit"]').click();
       assert.equal(await form.locator('.form-success').count(), 0);
