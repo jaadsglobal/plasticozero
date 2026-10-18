@@ -77,3 +77,7 @@ Los originales se conservan en `source-assets/photos/`; los archivos WebP de pro
 ## Retrato de Núria
 
 Recorte transparente de la imagen facilitada por el usuario, preparado con la herramienta integrada de edición de imágenes. PNG original del recorte: `source-assets/photos/nuria-cutout.png`. Versión WebP con alfa para la web: `public/images/nuria-cutout.webp`. Prompt utilizado: `source-assets/photos/nuria-cutout-prompt.txt`. La fotografía marina y su tonalidad original se conservan como capa de fondo en la sección Sobre Núria.
+
+## Prueba reversible de cabecera
+
+El diseño anterior del océano se conserva en `globals.css` y utiliza `waves.webp`. `lib/hero.ts` selecciona la variante: `ocean` recupera el diseño anterior; `csr26` activa la prueba inspirada en la referencia del usuario. Ambas comparten exactamente los textos y los CTA mediante `components/hero.tsx`. Los ajustes de la prueba están aislados en `app/hero-trial.css`. Para volver atrás basta con cambiar `HERO_STYLE` a `ocean` y compilar; no es necesario revertir la fotografía de Núria ni otras mejoras. La imagen conceptual generada se conserva en `source-assets/photos/hero-csr26-trial.png`, y el WebP usado en la página en `public/images/hero-csr26-trial.webp`. Prompt: `source-assets/photos/hero-csr26-trial-prompt.txt`. No se incorporan el sello de certificación ni las afirmaciones de neutralidad de la referencia.

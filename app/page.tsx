@@ -1,11 +1,13 @@
 import Image from 'next/image';
-import { ArrowDown, ArrowRight, ArrowUpRight, Waves, Fingerprint, Building2, Leaf, Users, ScanLine, Recycle, Check, Plus, MessageCircle, FileCheck2, Sparkles } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Waves, Fingerprint, Building2, Leaf, Users, ScanLine, Recycle, Check, Plus, MessageCircle, FileCheck2, Sparkles } from 'lucide-react';
 import { Navigation } from '@/components/navigation';
 import { ContactForm } from '@/components/contact-form';
 import { Footer } from '@/components/footer';
 import { ProfessionalLinks } from '@/components/professional-links';
 import { Button, Eyebrow, SectionHead } from '@/components/ui';
 import { faqs, site } from '@/lib/site';
+import { Hero } from '@/components/hero';
+import { HERO_STYLE } from '@/lib/hero';
 
 const principles = [
   { number: '01', icon: Waves, title: 'Recuperación', text: 'Iniciativas destinadas a retirar residuos plásticos y darles una nueva oportunidad.' },
@@ -33,23 +35,9 @@ export default function Home() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, '\\u003c') }} />
     <Navigation />
     <main id="contenido">
-      <section className="hero" id="inicio" aria-labelledby="hero-title">
-        <div className="hero-photo"><Image src="/images/waves.webp" alt="Olas del océano y espuma sobre el agua azul" fill priority sizes="100vw" quality={85} /></div>
-        <div className="hero-shade" />
-        <div className="container hero-content">
-          <Eyebrow light>Sostenibilidad · Innovación · Recuperación de plástico</Eyebrow>
-          <h1 id="hero-title"><span className="hero-title-present">El plástico que<br />recuperamos.</span><span className="hero-title-future">El futuro que<br />construimos.</span></h1>
-          <div className="hero-heading-rule" aria-hidden="true"><span /></div>
-          <p className="hero-lead">Una nueva mirada al plástico.<br />Una oportunidad para actuar con criterio.</p>
-          <p className="hero-description">Conoce las soluciones de recuperación de plástico y los créditos ambientales CSR26 del ecosistema de Corsair Group. Evalúa su posible aplicación en tu organización junto a Núria Gelabert.</p>
-          <div className="hero-actions"><Button>Solicitar asesoramiento</Button><a className="hero-secondary" href="#proyecto" data-cta="Conocer el proyecto">Conocer el proyecto <ArrowDown size={17} /></a></div>
-          <p className="hero-small"><span className="tiny-dot" /> Atención personalizada para empresas, fundaciones y organizaciones.</p>
-        </div>
-        <div className="hero-note"><span className="hero-note-symbol"><Waves size={25} strokeWidth={1.2} /></span><div>Un cambio de perspectiva.<br /><strong>Un futuro con menos plástico.</strong></div></div>
-        <div className="hero-bottom container"><span>RECUPERAR. COMPRENDER. AVANZAR.</span><a href="#desafio" aria-label="Descubre el desafío del plástico">DESLIZA PARA DESCUBRIR <ArrowDown size={16} /></a></div>
-      </section>
+      <Hero />
 
-      <div className="intro-strip"><div className="container"><span>DE LA INTENCIÓN A LA ACCIÓN AMBIENTAL</span><div><span><Waves size={19} /> Recuperación de plástico</span><span><Fingerprint size={19} /> Trazabilidad ambiental</span><span><Users size={19} /> Visión empresarial</span></div></div></div>
+      {HERO_STYLE === 'ocean' && <div className="intro-strip"><div className="container"><span>DE LA INTENCIÓN A LA ACCIÓN AMBIENTAL</span><div><span><Waves size={19} /> Recuperación de plástico</span><span><Fingerprint size={19} /> Trazabilidad ambiental</span><span><Users size={19} /> Visión empresarial</span></div></div></div>}
 
       <section id="desafio" className="section challenge"><div className="container">
         <SectionHead number="01" label="El desafío compartido" description="La contaminación por plásticos es un desafío global. Comprender cómo se recuperan los residuos es el primer paso para valorar nuestra participación.">El desafío ambiental<br />que compartimos<span className="accent">.</span></SectionHead>
