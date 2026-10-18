@@ -1,34 +1,43 @@
 import Image from 'next/image';
-import { ArrowRight, ArrowUpRight, Waves, Fingerprint, Building2, Leaf, Users, ScanLine, Recycle, Check, Plus, MessageCircle, FileCheck2, Sparkles } from 'lucide-react';
+import { ArrowUpRight, Waves, Fingerprint, Building2, Factory, Users, ScanLine, Recycle, FileCheck2, FileText, Info, MessageCircle } from 'lucide-react';
 import { Navigation } from '@/components/navigation';
 import { ContactForm } from '@/components/contact-form';
 import { Footer } from '@/components/footer';
 import { ProfessionalLinks } from '@/components/professional-links';
 import { Button, Eyebrow, SectionHead } from '@/components/ui';
-import { faqs, site } from '@/lib/site';
 import { Hero } from '@/components/hero';
-import { HERO_STYLE } from '@/lib/hero';
+import { faqs, site } from '@/lib/site';
 
-const principles = [
-  { number: '01', icon: Waves, title: 'Recuperación', text: 'Iniciativas destinadas a retirar residuos plásticos y darles una nueva oportunidad.' },
-  { number: '02', icon: Fingerprint, title: 'Trazabilidad', text: 'Información que permite conocer y verificar las actuaciones ambientales.' },
-  { number: '03', icon: Building2, title: 'Participación empresarial', text: 'Soluciones que cada organización puede evaluar según sus necesidades.' },
+const pillars = [
+  { icon: Waves, title: 'Recuperación', text: 'Actividades relacionadas con la recuperación de residuos plásticos.' },
+  { icon: Recycle, title: 'Transformación', text: 'Procesos tecnológicos para el tratamiento y aprovechamiento de determinados materiales.' },
+  { icon: Fingerprint, title: 'Trazabilidad', text: 'Documentación que permite conocer las actuaciones ambientales del proyecto.' },
+];
+const credits = [
+  { icon: Waves, title: 'Su relación con el plástico', text: 'Conoce qué actividades ambientales están vinculadas al programa y cómo se documentan.' },
+  { icon: FileCheck2, title: 'Su funcionamiento', text: 'Comprende las condiciones de emisión, adquisición y utilización de los créditos CSR26.' },
+  { icon: Building2, title: 'Su posible aplicación', text: 'Evalúa qué utilidad pueden tener dentro de las iniciativas ambientales de tu organización.' },
 ];
 const steps = [
-  { icon: Recycle, title: 'Recuperación del plástico', text: 'Conocer las actividades de recogida y recuperación, su origen y la documentación disponible.' },
-  { icon: ScanLine, title: 'Procesamiento y registro', text: 'Revisar los procesos de tratamiento y los registros que respaldan las actuaciones del proyecto.' },
-  { icon: FileCheck2, title: 'Créditos de plástico CSR26', text: 'Comprender su función y su relación con los servicios ambientales, según la documentación vigente.' },
-  { icon: Building2, title: 'Aplicación empresarial', text: 'Estudiar su posible encaje en las iniciativas ambientales de tu organización, sin garantías automáticas.' },
+  { icon: Recycle, title: 'Recuperación', text: 'Actividades destinadas a recoger y recuperar residuos plásticos.' },
+  { icon: Factory, title: 'Tratamiento', text: 'Procesos tecnológicos aplicados a determinados materiales recuperados.' },
+  { icon: ScanLine, title: 'Documentación', text: 'Información disponible sobre las actuaciones ambientales y su trazabilidad.' },
+  { icon: FileCheck2, title: 'Créditos CSR26', text: 'Comprensión de su relación con el programa ambiental y sus condiciones específicas.' },
 ];
 const audiences = [
-  { icon: Building2, title: 'Empresas', text: 'Iniciativas verificables de recuperación de residuos plásticos para explorar desde tu organización.' },
-  { icon: Leaf, title: 'Fundaciones', text: 'Información para entidades que desarrollan proyectos de sostenibilidad e impacto ambiental.' },
-  { icon: Users, title: 'Asociaciones', text: 'Un punto de partida para explorar iniciativas de colaboración ambiental.' },
-  { icon: ScanLine, title: 'Responsables ESG', text: 'Trazabilidad y documentación para profesionales que necesitan evaluar con criterio.' },
+  { icon: Building2, title: 'Empresas con compromisos ambientales', text: 'Organizaciones interesadas en conocer iniciativas de recuperación de plástico y evaluar su posible participación.' },
+  { icon: Factory, title: 'Fabricantes y empresas de consumo', text: 'Compañías interesadas en comprender soluciones relacionadas con la gestión y recuperación de residuos.' },
+  { icon: ScanLine, title: 'Responsables ESG', text: 'Profesionales que necesitan información verificable para analizar iniciativas ambientales.' },
+  { icon: Users, title: 'Fundaciones y organizaciones', text: 'Entidades interesadas en conocer proyectos ambientales y explorar posibles colaboraciones.' },
+];
+const documents = [
+  { icon: Building2, title: 'Información corporativa', text: 'Documentación oficial sobre Corsair Group y sus actividades.', href: 'https://corsairgroup.com/', label: 'Web institucional de Corsair Group' },
+  { icon: FileText, title: 'Documentación ambiental', text: 'Información técnica disponible sobre recuperación de plástico y trazabilidad.', href: 'https://corsairgroup.com/pyrolysis/', label: 'Información oficial sobre pirólisis' },
+  { icon: FileCheck2, title: 'Información sobre CSR26', text: 'Documentación vigente sobre características, condiciones, derechos y riesgos.', href: '', label: '' },
 ];
 
 export default function Home() {
-  const person = { '@context': 'https://schema.org', '@type': 'Person', name: site.name, jobTitle: 'Senior Coordinator', url: site.url, ...(site.linkedin ? { sameAs: [site.linkedin] } : {}) };
+  const person = { '@context': 'https://schema.org', '@type': 'Person', name: site.name, jobTitle: 'Senior Coordinator', description: 'Senior Coordinator de Corsair Group. Información para empresas sobre recuperación de plástico y CSR26.', url: site.url, ...(site.linkedin ? { sameAs: [site.linkedin] } : {}) };
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a } })) };
   return <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, '\\u003c') }} />
@@ -37,28 +46,98 @@ export default function Home() {
     <main id="contenido">
       <Hero />
 
-      {HERO_STYLE === 'ocean' && <div className="intro-strip"><div className="container"><span>DE LA INTENCIÓN A LA ACCIÓN AMBIENTAL</span><div><span><Waves size={19} /> Recuperación de plástico</span><span><Fingerprint size={19} /> Trazabilidad ambiental</span><span><Users size={19} /> Visión empresarial</span></div></div></div>}
+      <section id="proyecto" className="section project project-overview" aria-labelledby="project-title">
+        <div className="container">
+          <div className="project-layout">
+            <div className="project-copy">
+              <Eyebrow>01 / El proyecto</Eyebrow>
+              <h2 id="project-title">Corsair Group:<br />innovación aplicada a los residuos plásticos<span className="accent">.</span></h2>
+              <p>Corsair Group desarrolla soluciones relacionadas con la recuperación y transformación de residuos plásticos, explorando nuevas formas de aprovechar materiales que representan un desafío ambiental.</p>
+              <p>Entre las tecnologías descritas por el grupo se encuentra la pirólisis, un proceso de tratamiento térmico que permite transformar determinados residuos plásticos en productos derivados.</p>
+              <p>Dentro de su ecosistema se encuentran los créditos de plástico CSR, cuya finalidad y funcionamiento deben comprenderse a partir de la documentación oficial vigente.</p>
+              <a href="https://corsairgroup.com/" className="text-link" target="_blank" rel="noopener noreferrer">Conocer Corsair Group <ArrowUpRight size={18} /><span className="sr-only"> (web oficial, se abre en otra pestaña)</span></a>
+              <span className="source-note">Fuente: web oficial de Corsair Group. Descripción institucional, no verificación independiente.</span>
+            </div>
+            <figure className="challenge-image project-photo">
+              <Image src="/images/plastic.webp" alt="Personas recogiendo residuos en una playa" fill sizes="(max-width: 650px) 100vw, 45vw" />
+              <div className="image-label"><span className="tiny-dot" /> RECUPERACIÓN DE RESIDUOS PLÁSTICOS</div>
+              <figcaption>Fotografía ilustrativa · no corresponde a una actuación de Corsair.</figcaption>
+            </figure>
+          </div>
+          <div className="project-pillars">{pillars.map((item, index) => <article key={item.title}><div><item.icon size={25} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+        </div>
+      </section>
 
-      <section id="desafio" className="section challenge"><div className="container">
-        <SectionHead number="01" label="El desafío compartido" description="La contaminación por plásticos es un desafío global. Comprender cómo se recuperan los residuos es el primer paso para valorar nuestra participación.">El desafío ambiental<br />que compartimos<span className="accent">.</span></SectionHead>
-        <div className="challenge-layout"><figure className="challenge-image"><Image src="/images/plastic.webp" alt="Residuos plásticos: un recordatorio del desafío de su gestión" fill sizes="(max-width: 700px) 100vw, 50vw" /><div className="image-label"><span className="tiny-dot" /> CAMBIAR EL DESTINO DEL PLÁSTICO</div><figcaption>Fotografía ilustrativa · no corresponde a una instalación de Corsair.</figcaption></figure><div className="principles">{principles.map(item => <div className="principle" key={item.number}><span className="item-number">{item.number}</span><div><item.icon size={23} strokeWidth={1.4} /><h3>{item.title}</h3><p>{item.text}</p></div></div>)}<a href="#como-funciona" className="text-link">Descubrir cómo funciona <ArrowUpRight size={19} /></a></div></div>
-      </div></section>
+      <section id="nuria" className="section about about-optimized" aria-labelledby="nuria-title">
+        <div className="container about-layout">
+          <figure className="portrait-panel">
+            <Image src="/images/ocean.webp" alt="" fill sizes="(max-width: 650px) 100vw, 45vw" />
+            <div className="portrait-overlay" />
+            <div className="portrait-person"><Image src="/images/nuria-cutout.webp" alt="Núria Gelabert sonriendo y aplaudiendo" fill sizes="(max-width: 650px) 100vw, 45vw" /></div>
+            <figcaption className="portrait-identity"><strong>Núria Gelabert</strong><span>Senior Coordinator | Corsair Group</span></figcaption>
+          </figure>
+          <div className="about-copy">
+            <Eyebrow>02 / Tu contacto</Eyebrow>
+            <h2 id="nuria-title">Conoce a Núria Gelabert.<br /><em>Tu conexión con Corsair Group.</em></h2>
+            <p className="about-role">Senior Coordinator <span>|</span> Corsair Group</p>
+            <p>Soy Núria Gelabert, Senior Coordinator de Corsair Group.</p>
+            <p>Mi trabajo consiste en acercar el proyecto a empresas, organizaciones y profesionales interesados en conocer iniciativas relacionadas con la recuperación de plástico y los créditos CSR26.</p>
+            <p>Creo que para participar en cualquier proyecto es fundamental comprender primero cómo funciona, qué objetivos persigue y qué información respalda sus resultados.</p>
+            <p>Por eso, mi propósito es ofrecerte una atención cercana, resolver tus preguntas y ayudarte a conocer las posibilidades del proyecto.</p>
+            <div className="about-actions"><Button>Hablar con Núria</Button><ProfessionalLinks /></div>
+            <p className="editorial-note">Texto de presentación pendiente de aprobación editorial por Núria.</p>
+          </div>
+        </div>
+      </section>
 
-      <section id="proyecto" className="section project"><div className="container project-layout"><div className="project-copy"><Eyebrow light>02 / El proyecto</Eyebrow><h2>Conoce<br />Corsair Group<span className="accent">.</span></h2><p className="large-copy">Repensar el residuo.<br />Explorar nuevas posibilidades.</p><p>Según su web oficial, Corsair Group desarrolla actividades de gestión y reciclaje de residuos plásticos. Describe el uso de pirólisis, un proceso térmico sin oxígeno, para obtener aceite a partir de estos residuos.</p><p>Su ecosistema incluye créditos de plástico CSR. La documentación de cada programa permite estudiar su relación con las actuaciones ambientales y su posible utilidad para las organizaciones.</p><a href="https://corsairnow.com" className="text-link text-link-light" target="_blank" rel="noopener noreferrer">Visitar la web oficial <ArrowUpRight size={18} /><span className="sr-only"> (se abre en otra pestaña)</span></a><span className="source-note">Fuente: web oficial de Corsair Group · consulta editorial: octubre de 2026.</span></div><div className="project-visual"><div className="orbit orbit-one" /><div className="orbit orbit-two" /><div className="orbit orbit-three" /><div className="orbit-center"><Recycle size={46} strokeWidth={1} /><span>UNA NUEVA MIRADA</span><strong>Al valor<br />del plástico.</strong></div><span className="orbit-label orbit-label-top"><span /> RESIDUOS PLÁSTICOS</span><span className="orbit-label orbit-label-bottom"><span /> NUEVAS POSIBILIDADES</span><div className="project-caption"><span>RECUPERACIÓN → TRANSFORMACIÓN</span><span>Esquema conceptual</span></div></div></div></section>
+      <section id="csr26" className="section credits-section" aria-labelledby="credits-title">
+        <div className="container">
+          <SectionHead number="03" label="Comprender CSR26" description="Los créditos CSR26 forman parte del ecosistema de Corsair Group y están relacionados con sus servicios e iniciativas de recuperación de plástico."><span id="credits-title">¿Qué son los créditos de plástico CSR26?</span></SectionHead>
+          <p className="credits-intro">Para comprender su utilidad es importante conocer qué representan, cómo se emiten, qué derechos otorgan y qué documentación respalda su funcionamiento.</p>
+          <div className="credit-grid">{credits.map((item, index) => <article className="credit-card" key={item.title}><div className="credit-card-top"><item.icon size={27} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+          <div className="credit-bottom"><Button>Solicitar información sobre CSR26</Button><p><Info size={19} aria-hidden="true" /><span>La adquisición de créditos no implica automáticamente neutralidad plástica ni cumplimiento de obligaciones ambientales.</span></p></div>
+        </div>
+      </section>
 
-      <section id="como-funciona" className="section process"><div className="container"><SectionHead number="03" label="Comprender el proceso" description="Cuatro etapas para conocer el proyecto y hacer las preguntas adecuadas antes de tomar una decisión.">De la recuperación del plástico<br />a la trazabilidad ambiental<span className="accent">.</span></SectionHead><div className="steps">{steps.map((step, index) => <article className="step" key={step.title}><div className="step-top"><span>0{index + 1}</span><step.icon size={25} strokeWidth={1.3} /></div><div className="step-line"><span /></div><h3>{step.title}</h3><p>{step.text}</p></article>)}</div><div className="process-bottom"><p><FileCheck2 size={19} /> Cada afirmación ambiental necesita documentación que la respalde.</p><Button secondary>Solicitar información sobre CSR26</Button></div><p className="fine-print">La adquisición de créditos no implica automáticamente neutralidad plástica ni cumplimiento de obligaciones ambientales. El alcance de cualquier certificado está sujeto a verificación documental.</p></div></section>
+      <section id="como-funciona" className="section process process-optimized" aria-labelledby="process-title">
+        <div className="container">
+          <SectionHead number="04" label="El proceso" description="Conoce las principales actividades descritas por Corsair Group y la información que conviene revisar antes de participar."><span id="process-title">De los residuos plásticos<br />a nuevas posibilidades.</span></SectionHead>
+          <ol className="steps">{steps.map((step, index) => <li className="step" key={step.title}><div className="step-top"><span>0{index + 1}</span><step.icon size={25} strokeWidth={1.3} aria-hidden="true" /></div><div className="step-line" aria-hidden="true"><span /></div><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
+          <div className="process-bottom"><p><FileCheck2 size={20} aria-hidden="true" /><span>Cada afirmación ambiental debe estar respaldada por documentación verificable.</span></p><a href="#transparencia" className="text-link">Revisar las fuentes disponibles <ArrowUpRight size={18} /></a></div>
+          <p className="fine-print">El esquema describe actividades del proyecto; no representa una cadena automática de emisión de créditos CSR26.</p>
+        </div>
+      </section>
 
-      <section id="nuria" className="section about"><div className="container about-layout"><div className="portrait-panel"><Image src="/images/ocean.webp" alt="" fill sizes="(max-width: 700px) 100vw, 45vw" /><div className="portrait-overlay" /><div className="portrait-person"><Image src="/images/nuria-cutout.webp" alt="Núria Gelabert sonriendo y aplaudiendo" fill sizes="(max-width: 650px) 100vw, 45vw" /></div><div className="portrait-quote"><span className="quote-mark">“</span><p>El primer paso para participar<br />es comprender.</p><span>ENFOQUE EDITORIAL</span></div></div><div className="about-copy"><Eyebrow>04 / Tu contacto en Corsair Group</Eyebrow><h2>Núria<br />Gelabert<span className="accent">.</span></h2><p className="about-role">Senior Coordinator <span>|</span> Corsair Group</p><p>Soy Núria Gelabert y acompaño a empresas, fundaciones y asociaciones interesadas en conocer soluciones relacionadas con la recuperación de plástico, los créditos CSR26 y la sostenibilidad.</p><p>Mi objetivo es facilitar información clara sobre el proyecto y ayudar a cada organización a evaluar si estas soluciones encajan con sus necesidades ambientales.</p><div className="about-points"><span><Check size={17} /> Una persona de contacto</span><span><Check size={17} /> Información comprensible</span><span><Check size={17} /> Un enfoque adaptado a tu organización</span></div><Button>Hablar con Núria</Button><ProfessionalLinks /><p className="editorial-note">Presentación y enfoque editorial pendientes de aprobación por Núria.</p></div></div></section>
+      <section id="organizaciones" className="section audiences audiences-optimized" aria-labelledby="audience-title">
+        <div className="container">
+          <SectionHead number="05" label="A quién nos dirigimos"><span id="audience-title">¿Para quién puede resultar<br />interesante este proyecto?</span></SectionHead>
+          <div className="audience-grid">{audiences.map((audience, index) => <a href="#contacto" className="audience-card" data-cta={`Hablar con Núria: ${audience.title}`} key={audience.title}><div className="audience-card-top"><audience.icon size={28} strokeWidth={1.2} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{audience.title}</h3><p>{audience.text}</p><span className="card-arrow" aria-hidden="true"><ArrowUpRight size={21} /></span></a>)}</div>
+          <div className="section-action"><Button secondary>Hablar con Núria</Button></div>
+        </div>
+      </section>
 
-      <section className="section audiences"><div className="container"><SectionHead number="05" label="A quién nos dirigimos">Para organizaciones que quieren<br />comprender su impacto ambiental<span className="accent">.</span></SectionHead><div className="audience-grid">{audiences.map((audience, index) => <a href="#contacto" className="audience-card" data-cta={audience.title} key={audience.title}><div className="audience-card-top"><audience.icon size={28} strokeWidth={1.2} /><span>0{index + 1}</span></div><h3>{audience.title}</h3><p>{audience.text}</p><span className="card-arrow"><ArrowUpRight size={21} /></span></a>)}</div></div></section>
+      <section id="transparencia" className="section documentation" aria-labelledby="documentation-title">
+        <div className="container">
+          <div className="section-head"><div><Eyebrow light>06 / Información y transparencia</Eyebrow><h2 id="documentation-title">Información clara para tomar<br />decisiones con criterio.</h2></div><p className="section-description">Antes de participar en cualquier iniciativa ambiental, es importante comprender cómo funciona, qué documentación existe y cuáles son sus condiciones.</p></div>
+          <p className="documentation-intro">Consulta la información oficial disponible sobre Corsair Group y los créditos CSR26.</p>
+          <div className="document-grid">{documents.map((doc, index) => <article className="document-card" key={doc.title}><div className="document-card-top"><doc.icon size={26} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span className="document-source">{doc.label}</span><a className="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">Consultar documentación <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">: {doc.title} (se abre en otra pestaña)</span></a></> : <p className="document-pending"><Info size={17} aria-hidden="true" /><span>Documentación específica de CSR26 pendiente de verificación.</span></p>}</article>)}</div>
+          <p className="documentation-note">Los enlaces llevan a páginas institucionales del grupo, no a una auditoría independiente. La información general del programa CSR se puede consultar en su <a href="https://corsairgroup.com/csr-plastic-credit/" target="_blank" rel="noopener noreferrer">web oficial <ArrowUpRight size={13} className="inline" aria-hidden="true" /><span className="sr-only"> (se abre en otra pestaña)</span></a>; no sustituye la documentación específica de CSR26.</p>
+        </div>
+      </section>
 
-      <section className="conversation section"><div className="container conversation-layout"><div><Eyebrow>06 / Cercanía y claridad</Eyebrow><h2>Una conversación.<br />Una perspectiva<br /><em>más clara.</em></h2><p>Entender las posibilidades del proyecto empieza por tus preguntas. Sin presión, con información y a tu ritmo.</p><Button secondary>Agendar una conversación</Button></div><div className="benefit-list">{['Atención personalizada', 'Información sobre Corsair Group', 'Explicación de los créditos CSR26', 'Evaluación inicial de necesidades empresariales'].map((text, i) => <div className="benefit" key={text}><span>0{i + 1}</span><h3>{text}</h3><ArrowUpRight size={20} strokeWidth={1.3} /></div>)}<p className="benefit-note">Una primera conversación para explorar el encaje del proyecto, sin promesas de resultados ambientales ni económicos.</p></div></div></section>
+      <section id="preguntas" className="section faq" aria-labelledby="faq-title">
+        <div className="container faq-layout">
+          <div><Eyebrow>07 / Preguntas frecuentes</Eyebrow><h2 id="faq-title">Preguntas importantes.<br />Respuestas claras.</h2><p>Consulta las cuestiones clave sobre el proyecto, los créditos y el contacto con Núria.</p><a href="#contacto" className="text-link" data-cta="Hablar con Núria">Hablar con Núria <ArrowUpRight size={18} /></a></div>
+          <div className="faq-list">{faqs.map((faq, index) => <details key={faq.q}><summary><span className="faq-number">0{index + 1}</span><span>{faq.q}</span><span className="faq-toggle" aria-hidden="true">+</span></summary><p>{faq.a}</p></details>)}</div>
+        </div>
+      </section>
 
-      <section id="preguntas" className="section faq"><div className="container faq-layout"><div><Eyebrow>07 / Preguntas frecuentes</Eyebrow><h2>Más información.<br />Mejores decisiones<span className="accent">.</span></h2><p>Respuestas para empezar.<br />Documentación para profundizar.</p><a href="#contacto" className="text-link">¿Hablamos de tu caso? <ArrowUpRight size={18} /></a></div><div className="faq-list">{faqs.map((faq, index) => <details key={faq.q}><summary><span className="faq-number">0{index + 1}</span><span>{faq.q}</span><Plus size={19} aria-hidden="true" /></summary><p>{faq.a}</p></details>)}</div></div></section>
-
-      <section className="final-cta"><Image src="/images/ocean.webp" alt="" fill sizes="100vw" /><div className="final-cta-overlay" /><div className="container final-cta-content"><Eyebrow light>El futuro se construye paso a paso</Eyebrow><h2>El siguiente paso comienza<br />con una <em>conversación.</em></h2><p>Descubre el proyecto Corsair Group y solicita información<br className="desktop-break" /> sobre recuperación de plástico y CSR26.</p><div className="final-cta-actions"><Button>Hablar con Núria Gelabert</Button><a href="#contacto" className="hero-secondary" data-cta="Solicitar información final">Solicitar información <ArrowRight size={18} /></a></div></div></section>
-
-      <section id="contacto" className="section contact"><div className="container contact-layout"><div className="contact-copy"><Eyebrow>08 / Empecemos por conocernos</Eyebrow><h2>Tu organización.<br />Tus preguntas.<br /><em>Hablemos.</em></h2><p>Cuéntame qué te interesa y qué necesitas conocer. Una consulta es el primer paso para evaluar las posibilidades del proyecto.</p><div className="contact-detail"><MessageCircle size={23} strokeWidth={1.3} /><div><strong>Atención personalizada</strong><p>Para empresas, fundaciones,<br />asociaciones y profesionales.</p></div></div><div className="contact-detail"><Sparkles size={23} strokeWidth={1.3} /><div><strong>Información para decidir</strong><p>Claridad y documentación,<br />sin compromiso de contratación.</p></div></div><p className="contact-signature">Núria Gelabert<span>Senior Coordinator | Corsair Group</span></p></div><ContactForm /></div></section>
+      <section id="contacto" className="section contact contact-optimized" aria-labelledby="contact-title">
+        <div className="container contact-layout">
+          <div className="contact-copy"><Eyebrow>08 / Contacto</Eyebrow><h2 id="contact-title">Hablemos de tu interés<br />en Corsair Group.</h2><p>Déjame tus datos y cuéntame qué te gustaría conocer.</p><p>Revisaré tu consulta para orientarte sobre la información disponible.</p><div className="contact-detail"><MessageCircle size={23} strokeWidth={1.3} aria-hidden="true" /><div><strong>Una consulta centrada en tus necesidades</strong><p>Información sobre Corsair Group, CSR26 y recuperación de plástico.</p></div></div><p className="contact-signature">Núria Gelabert<span>Senior Coordinator | Corsair Group</span></p>{site.calendar && <p className="calendar-hint">También puedes acceder al calendario real de Núria desde su sección de contacto profesional.</p>}</div>
+          <ContactForm />
+        </div>
+      </section>
     </main>
     <Footer />
   </>;

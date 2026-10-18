@@ -46,7 +46,7 @@ Para integrar GoHighLevel, n8n, CRM o correo transaccional:
 
 1. Completar responsable, finalidades, bases jurídicas, proveedores, contratos, conservación y transferencias con revisión apropiada.
 2. Incorporar un endpoint de servidor propio; la exportación estática actual no ejecuta API Routes. Se puede usar un servicio separado con origen restringido o pasar a alojamiento Next.js con servidor. No exponer webhooks ni claves privadas con `NEXT_PUBLIC_*`.
-3. Validar y limitar en el servidor los campos `name`, `organization`, `email`, `phone?`, `role?`, `organizationType`, `interest`, `message?`, `privacy`, `marketing` y `website` (honeypot). Aplicar límites de tamaño, rate limiting, protección del origen y controles antispam; el honeypot del cliente no basta como protección del servicio.
+3. Validar y limitar en el servidor los campos `name`, `email`, `interest`, `organization?`, `phone?`, `message?`, `privacy`, `marketing` y `website` (honeypot). Aplicar límites de tamaño, rate limiting, protección del origen y controles antispam; el honeypot del cliente no basta como protección del servicio.
 4. Documentar y registrar el consentimiento necesario con versión del texto y fecha, sin incluir información personal en la analítica. Evitar retención y logs innecesarios.
 5. Sustituir la rama demostrativa de `components/contact-form.tsx` por una llamada al endpoint. Solo mostrar «Solicitud enviada» y emitir `generate_lead` después de confirmar recepción real. Conservar el contenido del formulario ante errores y permitir reintento sin duplicar solicitudes.
 
@@ -61,7 +61,7 @@ Contenido institucional consultado el 18 de octubre de 2026:
 - https://corsairnow.com (redirige a https://corsairgroup.com/): descripción de actividad y pirólisis.
 - https://corsairgroup.com/csr-plastic-credit/: descripción general de créditos CSR. No se extrapolan a CSR26 equivalencias o garantías no documentadas específicamente.
 
-La web incluye un enlace a la fuente oficial. Las descripciones atribuidas a Corsair no constituyen una verificación independiente. No se incluye marcado Organization porque no se han validado datos suficientes para ello. Person usa el nombre y cargo facilitados; FAQPage refleja exactamente el contenido visible.
+La sección de transparencia enlaza las páginas institucionales verificadas y señala expresamente que la documentación específica de CSR26 está pendiente. La información técnica de pirólisis se puede consultar en https://corsairgroup.com/pyrolysis/. Las descripciones atribuidas a Corsair no constituyen una verificación independiente. No se incluye marcado Organization porque no se han validado datos suficientes para ello. Person usa el nombre y cargo facilitados; FAQPage refleja exactamente el contenido visible.
 
 Fotografías ilustrativas de Unsplash, descargadas e incluidas localmente:
 
@@ -70,7 +70,7 @@ Fotografías ilustrativas de Unsplash, descargadas e incluidas localmente:
 - Recogida de residuos: ID `photo-1618477462146-050d2767eac4`, https://images.unsplash.com/photo-1618477462146-050d2767eac4.
 - Referencia de contenedores (no utilizada en la web): ID `photo-1611284446314-60a58ac0deb9`.
 
-Los originales se conservan en `source-assets/photos/`; los archivos WebP de producción están en `public/images/` (aproximadamente 302 KB en total). No se presentan como actuaciones de Corsair. Revisar el permiso de uso y cualquier derecho de terceros antes de una campaña pública. Manrope se sirve localmente mediante `@fontsource/manrope`; su licencia se incluye en el paquete. Iconos Lucide, sin logotipos o certificaciones inventados.
+Los originales se conservan en `source-assets/photos/`; los archivos WebP de producción están en `public/images/` (las tres fotografías ambientales originales suman aproximadamente 302 KB, además del retrato y la imagen de prueba). No se presentan como actuaciones de Corsair. Revisar el permiso de uso y cualquier derecho de terceros antes de una campaña pública. Manrope se sirve localmente mediante `@fontsource/manrope`; su licencia se incluye en el paquete. Iconos Lucide, sin logotipos o certificaciones inventados.
 
 `next/image` aporta dimensiones de contenedor, carga diferida y priorización del hero. La exportación estática usa imágenes preoptimizadas en lugar del optimizador de servidor. Open Graph se genera durante la compilación con `next/og`. Los fondos y fotografías decorativos tienen texto alternativo vacío, y la imagen informativa incluye descripción y atribución ilustrativa visible.
 
@@ -80,4 +80,16 @@ Recorte transparente de la imagen facilitada por el usuario, preparado con la he
 
 ## Prueba reversible de cabecera
 
-El diseño anterior del océano se conserva en `globals.css` y utiliza `waves.webp`. `lib/hero.ts` selecciona la variante: `ocean` recupera el diseño anterior; `csr26` activa la prueba inspirada en la referencia del usuario. Ambas comparten exactamente los textos y los CTA mediante `components/hero.tsx`. Los ajustes de la prueba están aislados en `app/hero-trial.css`. Para volver atrás basta con cambiar `HERO_STYLE` a `ocean` y compilar; no es necesario revertir la fotografía de Núria ni otras mejoras. La imagen conceptual generada se conserva en `source-assets/photos/hero-csr26-trial.png`, y el WebP usado en la página en `public/images/hero-csr26-trial.webp`. Prompt: `source-assets/photos/hero-csr26-trial-prompt.txt`. No se incorporan el sello de certificación ni las afirmaciones de neutralidad de la referencia.
+El diseño anterior del océano se conserva en `globals.css` y utiliza `waves.webp`. `lib/hero.ts` selecciona la variante: `ocean` utiliza la fotografía del océano y la paleta turquesa; `csr26` permite recuperar la composición de prueba inspirada en la referencia del usuario. La revisión editorial más reciente utiliza `ocean`, de acuerdo con la identidad azul océano, turquesa y blanco solicitada. Ambas comparten exactamente los textos y los CTA mediante `components/hero.tsx`. Los ajustes de la prueba están aislados en `app/hero-trial.css`. Para alternar la composición basta con cambiar `HERO_STYLE` y compilar; no es necesario revertir la fotografía de Núria ni otras mejoras. La imagen conceptual generada se conserva en `source-assets/photos/hero-csr26-trial.png`, y el WebP usado en la página en `public/images/hero-csr26-trial.webp`. Prompt: `source-assets/photos/hero-csr26-trial-prompt.txt`. No se incorporan el sello de certificación ni las afirmaciones de neutralidad de la referencia.
+
+## Optimización B2B de contenido y conversión
+
+Se conserva el proyecto, la arquitectura y los componentes existentes. La nueva estructura es: hero, Corsair Group, Núria, CSR26, proceso, organizaciones, transparencia, FAQ, contacto y footer. Se eliminan las secciones repetidas de desafío, conversación y CTA final. La foto de recogida de residuos se incorpora a la explicación del proyecto y el retrato mantiene su fondo marino.
+
+El contenido sigue el nuevo documento facilitado por el usuario. El hero explica la propuesta de valor, los CTA principales usan «Hablar con Núria» y apuntan al mismo formulario. La explicación específica de CSR26 conserva su CTA informativo al mismo destino. En móvil, el proceso pasa a una línea de tiempo vertical.
+
+El formulario solo exige nombre, correo e interés, además de la aceptación de privacidad. Organización, teléfono y mensaje son opcionales. Se retiran cargo y tipo de organización para minimizar datos. El consentimiento comercial sigue sin premarcar y separado. La demostración valida el nombre sin espacios vacíos, los campos nativos y el honeypot; no realiza envíos ni genera leads ficticios. La integración real y la información legal definitiva siguen pendientes.
+
+Las tarjetas documentales enlazan la web corporativa y la información técnica de pirólisis. La tercera tarjeta indica que la documentación específica de CSR26 está pendiente de verificación, sin botón simulado. El enlace general del programa CSR se identifica expresamente como información general. No se incorporan ratios, certificaciones, reconocimiento oficial, precios ni promesas de neutralidad.
+
+Las pruebas de navegador verifican el nuevo orden, el texto del hero, el JSON-LD de FAQ frente al contenido visible, el proceso vertical móvil, la navegación, los campos opcionales vacíos, la protección frente a nombres vacíos y el honeypot, además de controles de accesibilidad automáticos. La metadata, Open Graph y la privacidad se actualizan al contenido y formulario actuales. El sitio permanece privado y sin indexación hasta completar la revisión legal y la activación de contacto.
