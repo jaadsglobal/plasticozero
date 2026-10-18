@@ -13,6 +13,8 @@ try {
     const response = await page.goto(origin, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('h1').count(), 1);
+    assert.ok(await page.locator('.hero .eyebrow').evaluate(el => el.getBoundingClientRect().top) < 175, 'El contenido del hero debe empezar arriba');
+    assert.ok(await page.locator('.hero-description').evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize)) >= 14, 'El texto del hero debe ser legible');
     assert.equal(await page.locator('.hero h1').textContent(), 'Financia el reciclaje del plástico de tu organización. Con certificado auditado.');
     assert.equal(await page.locator('.hero-lead').textContent(), 'Un dato concreto y verificable para tu información de sostenibilidad.');
     assert.equal(await page.locator('.hero-description').textContent(), 'Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.');
