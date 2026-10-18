@@ -1,4 +1,4 @@
-export const organizationTypes = ['Empresa', 'Fundación', 'Asociación', 'Otra organización'] as const;
+export const organizationTypes = ['Empresa', 'Fundación', 'Asociación', 'Despacho profesional / autónomo', 'Otra organización'] as const;
 export const interests = ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro'] as const;
 
 export type ContactPayload = {

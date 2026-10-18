@@ -18,6 +18,14 @@ try {
     assert.equal(await page.locator('.hero-description').textContent(), 'Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.');
     assert.equal(await page.locator('a[href="https://www.linkedin.com/in/nuria-gelabert/"]').count(), 2);
     assert.equal(await page.locator('html').getAttribute('lang'), 'es');
+    assert.equal(await page.locator('.hero .eyebrow').textContent(), 'Empresas · Fundaciones · Asociaciones · Despachos');
+    assert.equal(await page.locator('.hero-small').textContent(), ' Llamada sin compromiso para empresas, entidades y despachos profesionales.');
+    assert.equal(await page.locator('.hero-bottom a').getAttribute('href'), '#proyecto');
+    assert.equal(await page.locator('#como-funciona .fine-print').textContent(), 'El certificado indica los kilos retirados y reciclados a nombre de tu organización.');
+    assert.equal(await page.locator('#nuria h2 em').textContent(), 'Tu contacto en Barcelona.');
+    assert.equal(await page.locator('#transparencia .document-pending').count(), 0);
+    assert.equal(await page.getByRole('link', {name: 'Visitar la web oficial', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
+    assert.equal(await page.getByRole('link', {name: 'Web oficial de Corsair Group', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
     assert.deepEqual(await page.locator('main > section').evaluateAll(sections => sections.map(section => section.id)), ['inicio', 'proyecto', 'nuria', 'csr26', 'como-funciona', 'organizaciones', 'transparencia', 'preguntas', 'contacto']);
     assert.equal(await page.locator('#transparencia .document-link').count(), 2);
     assert.equal(await page.locator('#transparencia .document-card').last().locator('a').count(), 0);
@@ -41,7 +49,7 @@ try {
     const mainButtons = await page.locator('a.button, a.header-cta, a.mobile-bottom-cta').evaluateAll(links => links.map(link => ({text: link.getAttribute('aria-label') || link.textContent.trim(), href: link.getAttribute('href')})));
     assert.ok(mainButtons.every(link => link.text === 'Reserva 15 minutos' && link.href === '#contacto'));
     const organizationOptions = await page.locator('select[name="organizationType"] option:not([disabled])').allTextContents();
-    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Otra organización']);
+    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Despacho profesional / autónomo', 'Otra organización']);
     assert.deepEqual(await page.locator('select[name="interest"] option:not([disabled])').allTextContents(), ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro']);
     const badLinks = await page.locator('a[href^="#"]').evaluateAll(links => links.map(link => link.getAttribute('href')).filter(href => href.length > 1 && !document.getElementById(href.slice(1))));
     assert.deepEqual(badLinks, []);

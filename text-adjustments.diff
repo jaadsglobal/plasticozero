@@ -1,0 +1,112 @@
+diff --git a/app/page.tsx b/app/page.tsx
+index ad63a9b..27f4da1 100644
+--- a/app/page.tsx
++++ b/app/page.tsx
+@@ -25,7 +25,7 @@ const steps = [
+   { icon: FileCheck2, title: 'Recibes tu certificado', text: 'Con los kilos retirados y reciclados y la verificación independiente, para tu información de sostenibilidad.' },
+ ];
+ const audiences = [
+-  { icon: Building2, title: 'Empresas', text: 'Producto envasado, hostelería, comercio electrónico o servicios: un dato verificable para clientes y memoria de sostenibilidad.' },
++  { icon: Building2, title: 'Empresas', text: 'Producto envasado, hostelería, comercio electrónico, servicios y despachos profesionales: un dato verificable para clientes y memoria de sostenibilidad.' },
+   { icon: Factory, title: 'Fundaciones', text: 'Un indicador concreto para memorias anuales, financiadores y patronato.' },
+   { icon: ScanLine, title: 'Responsables ESG', text: 'Kilos certificados y documentación auditada para tu informe.' },
+   { icon: Users, title: 'Asociaciones', text: 'Para eventos, campañas y actividades que generan plástico.' },
+@@ -55,7 +55,7 @@ export default function Home() {
+               <p>Corsair Group convierte residuos plásticos en aceite de pirólisis, una materia prima que la industria petroquímica usa para fabricar plástico nuevo.</p>
+               <p>Reciclaje en Tailandia desde 2020, con sede en Bangkok. · <a href="https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812" target="_blank" rel="noopener noreferrer">Acuerdo de suministro con Shell Chemicals Europe (septiembre de 2024)</a>.</p>
+               <p>Certificación ISCC de trazabilidad. · Verificación de cantidades por Control Union dentro del programa CSR.</p>
+-              <a href="https://corsairgroup.com/" className="text-link" target="_blank" rel="noopener noreferrer">Visitar la web oficial <ArrowUpRight size={18} /><span className="sr-only"> (web oficial, se abre en otra pestaña)</span></a>
++              <a href="https://corsairgroup.com" className="text-link" target="_blank" rel="noopener noreferrer">Visitar la web oficial <ArrowUpRight size={18} /><span className="sr-only"> (web oficial, se abre en otra pestaña)</span></a>
+               <span className="source-note">Fuentes: web de Corsair Group y nota de prensa del acuerdo con Shell · octubre de 2026.</span>
+             </div>
+             <figure className="challenge-image project-photo">
+@@ -78,7 +78,7 @@ export default function Home() {
+           </figure>
+           <div className="about-copy">
+             <Eyebrow>02 / Sobre Núria</Eyebrow>
+-            <h2 id="nuria-title">Conoce a Núria Gelabert.<br /><em>Tu conexión con Corsair Group.</em></h2>
++            <h2 id="nuria-title">Conoce a Núria Gelabert.<br /><em>Tu contacto en Barcelona.</em></h2>
+             <p className="about-role">Senior Coordinator <span>|</span> Corsair Group</p>
+             <p>Soy Núria Gelabert, Senior Coordinator en Corsair Group.</p>
+             <p>Llevo 28 años conectando empresarios en Barcelona y Girona.</p>
+@@ -103,7 +103,7 @@ export default function Home() {
+           <SectionHead number="04" label="Cómo funciona" description="Sin compromiso hasta que tengas todos los datos."><span id="process-title">Cuatro pasos,<br />de la llamada al certificado.</span></SectionHead>
+           <ol className="steps">{steps.map((step, index) => <li className="step" key={step.title}><div className="step-top"><span>0{index + 1}</span><step.icon size={25} strokeWidth={1.3} aria-hidden="true" /></div><div className="step-line" aria-hidden="true"><span /></div><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
+           <div className="process-bottom"><p><FileCheck2 size={20} aria-hidden="true" /><span>Cada afirmación ambiental necesita documentación que la respalde.</span></p><a href={site.bookingUrl} className="text-link" data-cta="Reserva 15 minutos">Reserva 15 minutos <ArrowUpRight size={18} /></a></div>
+-          <p className="fine-print">El certificado debe identificar los kilos retirados y reciclados y su documentación de respaldo.</p>
++          <p className="fine-print">El certificado indica los kilos retirados y reciclados a nombre de tu organización.</p>
+         </div>
+       </section>
+ 
+@@ -119,7 +119,7 @@ export default function Home() {
+         <div className="container">
+           <div className="section-head"><div><Eyebrow light>06 / Información y transparencia</Eyebrow><h2 id="documentation-title">Información clara para tomar<br />decisiones con criterio.</h2></div><p className="section-description">Corsair Group realiza el reciclaje industrial. Estos documentos permiten contrastar su actividad, el acuerdo de suministro y la trazabilidad.</p></div>
+           <p className="documentation-intro">Reciclaje industrial, trazabilidad y verificación independiente: las pruebas que respaldan el servicio.</p>
+-          <div className="document-grid">{documents.map((doc, index) => <article className="document-card" key={doc.title}><div className="document-card-top"><doc.icon size={26} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span className="document-source">{doc.label}</span><a className="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">Consultar documentación <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">: {doc.title} (se abre en otra pestaña)</span></a></> : <p className="document-pending"><Info size={17} aria-hidden="true" /><span>Verificación de cantidades por Control Union dentro del programa CSR.</span></p>}</article>)}</div>
++          <div className="document-grid">{documents.map((doc, index) => <article className="document-card" key={doc.title}><div className="document-card-top"><doc.icon size={26} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span className="document-source">{doc.label}</span><a className="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">Consultar documentación <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">: {doc.title} (se abre en otra pestaña)</span></a></> : null}</article>)}</div>
+           <p className="documentation-note">La certificación ISCC y la verificación por Control Union se describen en la <a href="https://corsairgroup.com/csr-plastic-credit/" target="_blank" rel="noopener noreferrer">web oficial <ArrowUpRight size={13} className="inline" aria-hidden="true" /><span className="sr-only"> (se abre en otra pestaña)</span></a>. El acuerdo con Shell Chemicals Europe se anunció en septiembre de 2024.</p>
+         </div>
+       </section>
+diff --git a/components/hero.tsx b/components/hero.tsx
+index ada593e..301d972 100644
+--- a/components/hero.tsx
++++ b/components/hero.tsx
+@@ -10,17 +10,17 @@ export function Hero({ variant = HERO_STYLE }: { variant?: HeroStyle }) {
+         <div className="hero-photo"><Image src={trial ? '/images/hero-csr26-trial.webp' : '/images/waves.webp'} alt={trial ? 'Escena conceptual de un barco en el mar y residuos plásticos en una costa' : 'Olas del océano y espuma sobre el agua azul'} fill priority sizes="100vw" quality={85} /></div>
+         <div className="hero-shade" />
+         <div className="container hero-content">
+-          <Eyebrow light>Empresas · Fundaciones · Asociaciones</Eyebrow>
++          <Eyebrow light>Empresas · Fundaciones · Asociaciones · Despachos</Eyebrow>
+           <h1 id="hero-title">Financia el reciclaje del plástico de tu organización. <span className="hero-value-accent">Con certificado auditado.</span></h1>
+           <div className="hero-heading-rule" aria-hidden="true"><span /></div>
+           <p className="hero-lead">Un dato concreto y verificable para tu información de sostenibilidad.</p>
+           <p className="hero-description">Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.</p>
+           <div className="hero-actions"><Button>Reserva 15 minutos</Button><a className="hero-secondary" href="#como-funciona" data-cta="Cómo funciona">Cómo funciona <ArrowDown size={17} /></a></div>
+-          <p className="hero-small"><span className="tiny-dot" /> Llamada sin compromiso para empresas, fundaciones y asociaciones.</p>
++          <p className="hero-small"><span className="tiny-dot" /> Llamada sin compromiso para empresas, entidades y despachos profesionales.</p>
+         </div>
+         {trial && <><div className="hero-roadmap"><p>DE LA INTENCIÓN A LA ACCIÓN AMBIENTAL</p><div className="hero-roadmap-items">{[{icon: Waves, label: 'Retirada de plástico'}, {icon: Fingerprint, label: 'Reciclaje industrial'}, {icon: Users, label: 'Certificado auditado'}].map(item => <div className="hero-roadmap-item" key={item.label}><span className="hero-roadmap-symbol"><item.icon size={27} strokeWidth={1.3} aria-hidden="true" /></span><span>{item.label}</span></div>)}</div></div><span className="hero-image-caption">Imagen conceptual</span></>}
+         <div className="hero-note"><span className="hero-note-symbol"><Waves size={25} strokeWidth={1.2} /></span><div>Núria Gelabert<br /><strong>Senior Coordinator | Corsair Group</strong></div></div>
+-        <div className="hero-bottom container"><span>Calcula. Financia. Certifica.</span><a href="#como-funciona" aria-label="Cómo funciona">CÓMO FUNCIONA <ArrowDown size={16} /></a></div>
++        <div className="hero-bottom container"><span>Calcula. Financia. Certifica.</span><a href="#proyecto" aria-label="Quién recicla">QUIÉN RECICLA <ArrowDown size={16} /></a></div>
+       </section>
+   );
+ }
+diff --git a/lib/contact.ts b/lib/contact.ts
+index 54a50b2..79e20e0 100644
+--- a/lib/contact.ts
++++ b/lib/contact.ts
+@@ -1,4 +1,4 @@
+-export const organizationTypes = ['Empresa', 'Fundación', 'Asociación', 'Otra organización'] as const;
++export const organizationTypes = ['Empresa', 'Fundación', 'Asociación', 'Despacho profesional / autónomo', 'Otra organización'] as const;
+ export const interests = ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro'] as const;
+ 
+ export type ContactPayload = {
+diff --git a/scripts/verify.mjs b/scripts/verify.mjs
+index 9ffeef7..f71fb06 100644
+--- a/scripts/verify.mjs
++++ b/scripts/verify.mjs
+@@ -18,6 +18,14 @@ try {
+     assert.equal(await page.locator('.hero-description').textContent(), 'Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.');
+     assert.equal(await page.locator('a[href="https://www.linkedin.com/in/nuria-gelabert/"]').count(), 2);
+     assert.equal(await page.locator('html').getAttribute('lang'), 'es');
++    assert.equal(await page.locator('.hero .eyebrow').textContent(), 'Empresas · Fundaciones · Asociaciones · Despachos');
++    assert.equal(await page.locator('.hero-small').textContent(), ' Llamada sin compromiso para empresas, entidades y despachos profesionales.');
++    assert.equal(await page.locator('.hero-bottom a').getAttribute('href'), '#proyecto');
++    assert.equal(await page.locator('#como-funciona .fine-print').textContent(), 'El certificado indica los kilos retirados y reciclados a nombre de tu organización.');
++    assert.equal(await page.locator('#nuria h2 em').textContent(), 'Tu contacto en Barcelona.');
++    assert.equal(await page.locator('#transparencia .document-pending').count(), 0);
++    assert.equal(await page.getByRole('link', {name: 'Visitar la web oficial', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
++    assert.equal(await page.getByRole('link', {name: 'Web oficial de Corsair Group', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
+     assert.deepEqual(await page.locator('main > section').evaluateAll(sections => sections.map(section => section.id)), ['inicio', 'proyecto', 'nuria', 'csr26', 'como-funciona', 'organizaciones', 'transparencia', 'preguntas', 'contacto']);
+     assert.equal(await page.locator('#transparencia .document-link').count(), 2);
+     assert.equal(await page.locator('#transparencia .document-card').last().locator('a').count(), 0);
+@@ -41,7 +49,7 @@ try {
+     const mainButtons = await page.locator('a.button, a.header-cta, a.mobile-bottom-cta').evaluateAll(links => links.map(link => ({text: link.getAttribute('aria-label') || link.textContent.trim(), href: link.getAttribute('href')})));
+     assert.ok(mainButtons.every(link => link.text === 'Reserva 15 minutos' && link.href === '#contacto'));
+     const organizationOptions = await page.locator('select[name="organizationType"] option:not([disabled])').allTextContents();
+-    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Otra organización']);
++    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Despacho profesional / autónomo', 'Otra organización']);
+     assert.deepEqual(await page.locator('select[name="interest"] option:not([disabled])').allTextContents(), ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro']);
+     const badLinks = await page.locator('a[href^="#"]').evaluateAll(links => links.map(link => link.getAttribute('href')).filter(href => href.length > 1 && !document.getElementById(href.slice(1))));
+     assert.deepEqual(badLinks, []);

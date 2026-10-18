@@ -25,7 +25,7 @@ const steps = [
   { icon: FileCheck2, title: 'Recibes tu certificado', text: 'Con los kilos retirados y reciclados y la verificación independiente, para tu información de sostenibilidad.' },
 ];
 const audiences = [
-  { icon: Building2, title: 'Empresas', text: 'Producto envasado, hostelería, comercio electrónico o servicios: un dato verificable para clientes y memoria de sostenibilidad.' },
+  { icon: Building2, title: 'Empresas', text: 'Producto envasado, hostelería, comercio electrónico, servicios y despachos profesionales: un dato verificable para clientes y memoria de sostenibilidad.' },
   { icon: Factory, title: 'Fundaciones', text: 'Un indicador concreto para memorias anuales, financiadores y patronato.' },
   { icon: ScanLine, title: 'Responsables ESG', text: 'Kilos certificados y documentación auditada para tu informe.' },
   { icon: Users, title: 'Asociaciones', text: 'Para eventos, campañas y actividades que generan plástico.' },
@@ -55,7 +55,7 @@ export default function Home() {
               <p>Corsair Group convierte residuos plásticos en aceite de pirólisis, una materia prima que la industria petroquímica usa para fabricar plástico nuevo.</p>
               <p>Reciclaje en Tailandia desde 2020, con sede en Bangkok. · <a href="https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812" target="_blank" rel="noopener noreferrer">Acuerdo de suministro con Shell Chemicals Europe (septiembre de 2024)</a>.</p>
               <p>Certificación ISCC de trazabilidad. · Verificación de cantidades por Control Union dentro del programa CSR.</p>
-              <a href="https://corsairgroup.com/" className="text-link" target="_blank" rel="noopener noreferrer">Visitar la web oficial <ArrowUpRight size={18} /><span className="sr-only"> (web oficial, se abre en otra pestaña)</span></a>
+              <a href="https://corsairgroup.com" className="text-link" target="_blank" rel="noopener noreferrer">Visitar la web oficial <ArrowUpRight size={18} /><span className="sr-only"> (web oficial, se abre en otra pestaña)</span></a>
               <span className="source-note">Fuentes: web de Corsair Group y nota de prensa del acuerdo con Shell · octubre de 2026.</span>
             </div>
             <figure className="challenge-image project-photo">
@@ -78,7 +78,7 @@ export default function Home() {
           </figure>
           <div className="about-copy">
             <Eyebrow>02 / Sobre Núria</Eyebrow>
-            <h2 id="nuria-title">Conoce a Núria Gelabert.<br /><em>Tu conexión con Corsair Group.</em></h2>
+            <h2 id="nuria-title">Conoce a Núria Gelabert.<br /><em>Tu contacto en Barcelona.</em></h2>
             <p className="about-role">Senior Coordinator <span>|</span> Corsair Group</p>
             <p>Soy Núria Gelabert, Senior Coordinator en Corsair Group.</p>
             <p>Llevo 28 años conectando empresarios en Barcelona y Girona.</p>
@@ -103,7 +103,7 @@ export default function Home() {
           <SectionHead number="04" label="Cómo funciona" description="Sin compromiso hasta que tengas todos los datos."><span id="process-title">Cuatro pasos,<br />de la llamada al certificado.</span></SectionHead>
           <ol className="steps">{steps.map((step, index) => <li className="step" key={step.title}><div className="step-top"><span>0{index + 1}</span><step.icon size={25} strokeWidth={1.3} aria-hidden="true" /></div><div className="step-line" aria-hidden="true"><span /></div><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
           <div className="process-bottom"><p><FileCheck2 size={20} aria-hidden="true" /><span>Cada afirmación ambiental necesita documentación que la respalde.</span></p><a href={site.bookingUrl} className="text-link" data-cta="Reserva 15 minutos">Reserva 15 minutos <ArrowUpRight size={18} /></a></div>
-          <p className="fine-print">El certificado debe identificar los kilos retirados y reciclados y su documentación de respaldo.</p>
+          <p className="fine-print">El certificado indica los kilos retirados y reciclados a nombre de tu organización.</p>
         </div>
       </section>
 
@@ -119,7 +119,7 @@ export default function Home() {
         <div className="container">
           <div className="section-head"><div><Eyebrow light>06 / Información y transparencia</Eyebrow><h2 id="documentation-title">Información clara para tomar<br />decisiones con criterio.</h2></div><p className="section-description">Corsair Group realiza el reciclaje industrial. Estos documentos permiten contrastar su actividad, el acuerdo de suministro y la trazabilidad.</p></div>
           <p className="documentation-intro">Reciclaje industrial, trazabilidad y verificación independiente: las pruebas que respaldan el servicio.</p>
-          <div className="document-grid">{documents.map((doc, index) => <article className="document-card" key={doc.title}><div className="document-card-top"><doc.icon size={26} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span className="document-source">{doc.label}</span><a className="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">Consultar documentación <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">: {doc.title} (se abre en otra pestaña)</span></a></> : <p className="document-pending"><Info size={17} aria-hidden="true" /><span>Verificación de cantidades por Control Union dentro del programa CSR.</span></p>}</article>)}</div>
+          <div className="document-grid">{documents.map((doc, index) => <article className="document-card" key={doc.title}><div className="document-card-top"><doc.icon size={26} strokeWidth={1.3} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span className="document-source">{doc.label}</span><a className="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">Consultar documentación <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">: {doc.title} (se abre en otra pestaña)</span></a></> : null}</article>)}</div>
           <p className="documentation-note">La certificación ISCC y la verificación por Control Union se describen en la <a href="https://corsairgroup.com/csr-plastic-credit/" target="_blank" rel="noopener noreferrer">web oficial <ArrowUpRight size={13} className="inline" aria-hidden="true" /><span className="sr-only"> (se abre en otra pestaña)</span></a>. El acuerdo con Shell Chemicals Europe se anunció en septiembre de 2024.</p>
         </div>
       </section>
