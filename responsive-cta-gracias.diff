@@ -1,0 +1,362 @@
+diff --git a/app/layout.tsx b/app/layout.tsx
+index e8d462a..1e926ae 100644
+--- a/app/layout.tsx
++++ b/app/layout.tsx
+@@ -3,6 +3,7 @@ import { site } from '@/lib/site';
+ import './globals.css';
+ import './hero-trial.css';
+ import './optimization.css';
++import './responsive.css';
+ 
+ export const metadata: Metadata = {
+   metadataBase: new URL(site.url),
+diff --git a/components/contact-form.tsx b/components/contact-form.tsx
+index 5a97053..a9ff838 100644
+--- a/components/contact-form.tsx
++++ b/components/contact-form.tsx
+@@ -1,26 +1,26 @@
+ 'use client';
+ import { useRef, useState } from 'react';
+ import Link from 'next/link';
+-import { ArrowUpRight, CheckCircle2, Info } from 'lucide-react';
++import { useRouter } from 'next/navigation';
++import { ArrowUpRight, Info } from 'lucide-react';
+ import { track } from '@/lib/analytics';
+ import { site } from '@/lib/site';
+ import { interests, organizationTypes, sendContact, buildContactPayload } from '@/lib/contact';
+ 
+ export function ContactForm() {
++  const router = useRouter();
+   const started = useRef(false);
+-  const [validated, setValidated] = useState(false);
+   const [busy, setBusy] = useState(false);
+-  const [sent, setSent] = useState(false);
+   const [error, setError] = useState('');
+-  return <form className="contact-form" onFocus={() => { if (!started.current) { started.current = true; track('form_start'); } }} onInput={() => { setValidated(false); setSent(false); setError(''); }} onSubmit={async event => {
++  return <form className="contact-form" onFocus={() => { if (!started.current) { started.current = true; track('form_start'); } }} onInput={() => { setError(''); }} onSubmit={async event => {
+     event.preventDefault();
+     if (busy) return;
+     const data = new FormData(event.currentTarget);
+     if (data.get('website')) return;
+-    if (!site.webhookUrl) { setValidated(true); return; }
++    if (!site.webhookUrl) { router.push('/gracias/'); return; }
+     setError(''); setBusy(true);
+     const payload = buildContactPayload(data, window.location.search);
+-    try { await sendContact(site.webhookUrl, payload); setSent(true); track('generate_lead'); }
++    try { await sendContact(site.webhookUrl, payload); track('generate_lead'); router.push('/gracias/'); }
+     catch { setError('No se ha podido confirmar el envío. Tus datos siguen en el formulario; puedes volver a intentarlo o escribir a Núria por LinkedIn.'); }
+     finally { setBusy(false); }
+   }}>
+@@ -38,7 +38,6 @@ export function ContactForm() {
+     <label className="checkbox-label"><input type="checkbox" name="privacy" required /><span>He leído la <Link href="/privacidad/">política de privacidad</Link> y acepto el tratamiento de mis datos para atender mi consulta. *</span></label>
+     <label className="checkbox-label"><input type="checkbox" name="marketing" /><span>Quiero recibir contenido sobre gestión de plástico en organizaciones. <span className="muted">Opcional.</span></span></label>
+     <div className="form-notice" id="form-status-notice" aria-live="polite"><Info size={17} aria-hidden="true" /><p><strong>{error ? 'No se ha confirmado el envío.' : site.webhookUrl ? 'Tu consulta a Núria.' : 'Envío pendiente de configuración.'}</strong> {error || (site.webhookUrl ? 'Los datos se enviarán por el canal configurado para atender tu consulta.' : 'Esta demostración valida los campos, pero no envía ni almacena datos. Puedes escribir a Núria desde su perfil de LinkedIn.')}</p></div>
+-    <button type="submit" className="button button-primary form-submit" aria-describedby="form-status-notice" disabled={busy} aria-busy={busy}>{busy ? 'Enviando consulta…' : 'Enviar consulta'} <ArrowUpRight size={18} aria-hidden="true" /></button>
+-    <div role="status" aria-live="polite">{(validated || sent) && <p className="form-success"><CheckCircle2 size={22} aria-hidden="true" /><span><strong>{sent ? 'Consulta enviada.' : 'Validación completada.'}</strong> {sent ? 'El canal de contacto ha confirmado la recepción. Gracias por escribir a Núria.' : 'Tu consulta no se ha enviado: falta configurar el canal de contacto. No se ha guardado ningún dato.'}</span></p>}</div>
++    <button type="submit" className="button button-primary form-submit cta-pulse" aria-describedby="form-status-notice" disabled={busy} aria-busy={busy}>{busy ? 'Enviando consulta…' : 'Enviar consulta'} <ArrowUpRight size={18} aria-hidden="true" /></button>
+   </form>;
+ }
+diff --git a/components/hero.tsx b/components/hero.tsx
+index 301d972..6b89c08 100644
+--- a/components/hero.tsx
++++ b/components/hero.tsx
+@@ -15,7 +15,7 @@ export function Hero({ variant = HERO_STYLE }: { variant?: HeroStyle }) {
+           <div className="hero-heading-rule" aria-hidden="true"><span /></div>
+           <p className="hero-lead">Un dato concreto y verificable para tu información de sostenibilidad.</p>
+           <p className="hero-description">Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.</p>
+-          <div className="hero-actions"><Button>Reserva 15 minutos</Button><a className="hero-secondary" href="#como-funciona" data-cta="Cómo funciona">Cómo funciona <ArrowDown size={17} /></a></div>
++          <div className="hero-actions"><Button className="cta-pulse">Reserva 15 minutos</Button><a className="hero-secondary" href="#como-funciona" data-cta="Cómo funciona">Cómo funciona <ArrowDown size={17} /></a></div>
+           <p className="hero-small"><span className="tiny-dot" /> Llamada sin compromiso para empresas, entidades y despachos profesionales.</p>
+         </div>
+         {trial && <><div className="hero-roadmap"><p>DE LA INTENCIÓN A LA ACCIÓN AMBIENTAL</p><div className="hero-roadmap-items">{[{icon: Waves, label: 'Retirada de plástico'}, {icon: Fingerprint, label: 'Reciclaje industrial'}, {icon: Users, label: 'Certificado auditado'}].map(item => <div className="hero-roadmap-item" key={item.label}><span className="hero-roadmap-symbol"><item.icon size={27} strokeWidth={1.3} aria-hidden="true" /></span><span>{item.label}</span></div>)}</div></div><span className="hero-image-caption">Imagen conceptual</span></>}
+diff --git a/scripts/verify.mjs b/scripts/verify.mjs
+index 284580f..0ad2ec6 100644
+--- a/scripts/verify.mjs
++++ b/scripts/verify.mjs
+@@ -6,13 +6,28 @@ const origin = process.env.TEST_URL || 'http://127.0.0.1:3137';
+ const browser = await chromium.launch({ executablePath: process.env.CHROME_EXECUTABLE || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : undefined), headless: true });
+ const errors = [];
+ try {
+-  for (const width of [1440, 1024, 768, 390, 320]) {
+-    const context = await browser.newContext({ viewport: { width, height: 1000 }, reducedMotion: 'reduce' });
++  for (const [width, height] of [[320, 740], [390, 844], [430, 932], [768, 1024], [820, 1180], [844, 390], [1024, 768], [1440, 1000], [1920, 1080]]) {
++    const context = await browser.newContext({ viewport: { width, height }, hasTouch: width < 1280, reducedMotion: 'reduce' });
+     const page = await context.newPage();
+     page.on('pageerror', error => errors.push(error.message));
+     const response = await page.goto(origin, { waitUntil: 'networkidle' });
+     assert.equal(response.status(), 200);
+     assert.equal(await page.locator('h1').count(), 1);
++    const smallBodyText = await page.locator('.project-copy>p:not(.eyebrow), .credit-card p, .audience-card p, .document-card>p, .faq-list details>p, .form-grid input, .form-grid select, .form-grid textarea').evaluateAll(nodes => nodes.filter(el => parseFloat(getComputedStyle(el).fontSize) < 16).map(el => el.className || el.tagName));
++    assert.deepEqual(smallBodyText, [], 'El contenido y los campos deben tener al menos 16 px');
++    assert.equal(await page.locator('.form-submit').evaluate(el => getComputedStyle(el).justifyContent), 'center');
++    assert.equal(await page.locator('.cta-pulse').count(), 2);
++    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'none');
++    await page.emulateMedia({reducedMotion:'no-preference'});
++    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'cta-pulse');
++    await page.emulateMedia({reducedMotion:'reduce'});
++    assert.ok(await page.locator('.hero-note').isVisible());
++    assert.equal(await page.locator('.hero-note').evaluate(el => getComputedStyle(el).backgroundImage), 'none');
++    assert.ok(await page.locator('.hero-note strong').evaluate(el => parseFloat(getComputedStyle(el).fontSize)) >= 16);
++    const headerBoxes = await page.locator('.header .brand, .header-cta, .menu-toggle').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width).map(el => { const r = el.getBoundingClientRect(); return {left:r.left,right:r.right,top:r.top,bottom:r.bottom}; }));
++    for (let i=0;i<headerBoxes.length;i++) for(let j=i+1;j<headerBoxes.length;j++) { const a=headerBoxes[i],b=headerBoxes[j]; assert.ok(a.right<=b.left || b.right<=a.left || a.bottom<=b.top || b.bottom<=a.top, 'La cabecera no debe solaparse'); }
++    const badTargets = await page.locator('.button, .header-cta, .menu-toggle, .professional-links>a').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width && el.getBoundingClientRect().height < 44).map(el => el.className));
++    assert.deepEqual(badTargets, [], 'Los controles principales deben medir al menos 44 px');
+     assert.ok(await page.locator('.hero .eyebrow').evaluate(el => el.getBoundingClientRect().top) < 175, 'El contenido del hero debe empezar arriba');
+     assert.ok(await page.locator('.hero-description').evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize)) >= 14, 'El texto del hero debe ser legible');
+     assert.equal(await page.locator('.hero h1').textContent(), 'Financia el reciclaje del plástico de tu organización. Con certificado auditado.');
+@@ -57,6 +72,7 @@ try {
+     assert.deepEqual(badLinks, []);
+     await page.screenshot({ path: `/tmp/nuria-${width}.png`, fullPage: true });
+     await page.screenshot({ path: `/tmp/nuria-hero-${width}.png` });
++    await page.locator('.contact-form').screenshot({path:`/tmp/nuria-form-${width}.png`});
+     await page.locator('#nuria').screenshot({ path: `/tmp/nuria-portrait-${width}.png` });
+     if (width === 390) {
+       await page.getByRole('button', { name: 'Abrir menú' }).click();
+@@ -82,10 +98,6 @@ try {
+       await privacy.check();
+       const submissions = [];
+       page.on('request', req => { if (req.method() === 'POST') submissions.push(req.url()); });
+-      await form.locator('button[type="submit"]').click();
+-      await page.getByText('Validación completada.').waitFor();
+-      assert.deepEqual(submissions, []);
+-      assert.equal(await form.locator('input[name="organization"]').inputValue(), 'Organización de prueba');
+       await page.getByLabel('Nombre completo *', { exact: true }).fill('  ');
+       await form.locator('button[type="submit"]').click();
+       assert.equal(await form.locator('.form-success').count(), 0);
+@@ -95,6 +107,17 @@ try {
+       await form.locator('button[type="submit"]').click();
+       assert.equal(await form.locator('.form-success').count(), 0, 'El honeypot debe impedir una confirmación');
+       assert.equal(await page.evaluate(() => window.dataLayer?.length || 0), 0);
++      await form.locator('input[name="website"]').evaluate(input => { input.value = ''; input.dispatchEvent(new Event('input', {bubbles: true})); });
++      await form.locator('button[type="submit"]').click();
++      await page.waitForURL('**/gracias/');
++      await page.getByRole('heading', { name: 'Gracias por dar el siguiente paso.' }).waitFor();
++      assert.ok(await page.getByText('Esta es una prueba del formulario:', {exact:false}).count());
++      assert.deepEqual(submissions, []);
++      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
++      await page.screenshot({path:'/tmp/nuria-gracias-390.png',fullPage:true});
++      assert.deepEqual((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag22aa']).analyze()).violations.map(item => item.id), []);
++      await page.getByRole('link', {name:'Volver a la landing'}).click();
++      await page.waitForURL(origin + '/');
+     }
+     const accessibility = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+     const violations = accessibility.violations.map(item => ({ id: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) }));
+@@ -103,7 +126,7 @@ try {
+     await context.close();
+   }
+   const page = await browser.newPage();
+-  for (const route of ['/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/opengraph-image']) {
++  for (const route of ['/gracias/', '/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/opengraph-image']) {
+     const response = await page.goto(origin + route);
+     assert.equal(response.status(), 200, route);
+   }
+diff --git a/app/responsive.css b/app/responsive.css
+new file mode 100644
+index 0000000..b4b2272
+--- /dev/null
++++ b/app/responsive.css
+@@ -0,0 +1,174 @@
++/* Base móvil; las columnas se amplían cuando el contenido tiene espacio. */
++body{font-size:16px;line-height:1.75}
++.container{width:min(1240px,calc(100% - 40px))}
++.container>*{min-width:0}
++.eyebrow,.hero-optimized .eyebrow{font-size:11px;line-height:1.8;letter-spacing:1px;max-width:none}
++.section{padding-block:64px}
++.section-head{display:block;margin-bottom:32px}
++.section-description,.credits-section .section-description,.documentation .section-description{font-size:16px;max-width:65ch;margin-top:20px}
++.project-overview .project-copy>p:not(.eyebrow),
++.about-optimized .about-copy>p:not(.eyebrow):not(.about-role):not(.editorial-note),
++.project-pillars p,.credits-intro,.credit-card p,.process-optimized .step p,
++.audiences-optimized .audience-card p,.document-card>p,.documentation-intro,
++.faq-layout>div>p,.faq-list details>p,
++.contact-optimized .contact-copy>p:not(.eyebrow):not(.contact-signature),
++.contact-optimized .contact-detail p{font-size:16px;line-height:1.8;max-width:65ch}
++.project-overview h2,.about-optimized .about-copy h2,.credits-section .section-head h2,
++.documentation .section-head h2,.faq h2,.contact-optimized .contact-copy h2{font-size:clamp(30px,7.5vw,36px);line-height:1.22;letter-spacing:-1px}
++.project-overview .source-note,.about-optimized .editorial-note,.portrait-identity span,
++.about-optimized .about-role,.credit-bottom>p,.process-optimized .process-bottom>p,
++.process-optimized .fine-print,.document-source,.documentation-note,
++.contact-signature span,.footer-main p,.footer-main .footer-tagline,.footer-disclaimer,
++.footer-bottom,.contact-optimized .form-notice p,.contact-optimized .checkbox-label{font-size:14px;line-height:1.8}
++.button,.text-link,.professional-links,.about-actions .professional-links,
++.document-link,.footer-links,.contact-optimized .contact-detail strong{font-size:16px}
++.button{min-height:58px;padding:16px 24px;gap:20px;font-weight:700;border-radius:6px}
++.button-primary{border-color:#08776f;box-shadow:0 5px 16px #061a2c24}
++.button-primary:hover{box-shadow:0 8px 22px #061a2c30}
++@keyframes cta-pulse{0%,100%{box-shadow:0 5px 16px #061a2c24,0 0 0 0 #15c4b845}55%{box-shadow:0 5px 16px #061a2c24,0 0 0 10px #15c4b800}}
++@media(prefers-reduced-motion:no-preference){.cta-pulse{animation:cta-pulse 2.8s ease-in-out infinite}.cta-pulse:hover,.cta-pulse:focus-visible,.cta-pulse:disabled{animation:none}}
++.button-secondary{border:2px solid var(--teal-dark);background:#e6f6f2;color:#075e58}
++.hero-actions .button-primary,.hero .button{font-size:16px;min-height:60px;padding:16px 22px;gap:20px}
++.hero-actions .button-primary>svg{box-sizing:content-box;width:18px;height:18px;padding:8px}
++.hero-actions .hero-secondary{font-size:16px;min-height:48px;gap:12px}
++.hero-optimized .hero-description{font-size:16px;line-height:1.8;max-width:60ch}
++.hero-optimized .hero-lead{font-size:19px;line-height:1.6;max-width:50ch}
++.hero-optimized .hero-small{font-size:14px;line-height:1.7;max-width:60ch}
++.hero-optimized{min-height:0;height:auto;max-height:none}
++.hero-optimized .hero-content{padding-top:154px;padding-bottom:112px}
++.hero-optimized h1{font-size:clamp(32px,8.3vw,44px);line-height:1.16;letter-spacing:-1.1px;max-width:100%}
++.hero .eyebrow{margin-bottom:24px}
++.hero-actions{flex-direction:column;align-items:stretch;gap:12px}
++.hero-actions .hero-secondary{justify-content:center}
++.hero-optimized .hero-bottom{font-size:11px;gap:16px;line-height:1.6}
++.hero-optimized .hero-bottom>span{max-width:none;font-size:11px;letter-spacing:0}
++.hero-optimized .hero-bottom>a{max-width:none;font-size:11px;letter-spacing:0;min-height:44px}
++.hero-optimized{flex-direction:column}
++.hero-optimized .hero-content{padding-bottom:36px}
++.hero-optimized .hero-note{display:flex;position:relative;inset:auto;margin:0 20px 112px;padding:0;font-size:18px;line-height:1.6;color:#fff;text-shadow:0 2px 8px #061a2c,0 0 20px #061a2c;gap:16px;background:none;border:0;box-shadow:none}
++.hero-optimized .hero-note strong{display:block;font-size:16px;font-weight:600;line-height:1.6;color:#fff}
++.hero-optimized .hero-note-symbol{width:60px;height:60px;border-color:#9ce6db99;color:#b5f3e8;background:none;flex-shrink:0}
++.header-inner{display:grid;grid-template-columns:1fr 44px;gap:4px 12px;height:auto;min-height:122px;padding-block:10px;width:calc(100% - 32px)}
++.header .brand{grid-column:1;grid-row:1}
++.brand>span{font-size:16px;letter-spacing:.5px}
++.brand small{font-size:8px;letter-spacing:.6px}
++.header-cta{grid-column:1;grid-row:2;justify-self:start;margin:0;min-height:44px;padding:8px 14px;font-size:14px;gap:12px;background:var(--teal);color:var(--ocean);border:1px solid var(--teal);font-weight:700}
++.header-cta:hover{background:#66dfd2;color:var(--ocean)}
++.menu-toggle{display:flex;grid-column:2;grid-row:1/3;width:44px;height:44px}
++.desktop-nav{display:none}
++.mobile-menu{max-height:calc(100dvh - 122px);overflow-y:auto}
++.mobile-menu a{font-size:16px;min-height:48px}
++html{scroll-padding-top:138px}
++.project-overview .project-layout,.about-optimized .about-layout,.credit-grid,
++.audiences-optimized .audience-grid,.document-grid,.contact-optimized .contact-layout,
++.faq-layout,.project-pillars{grid-template-columns:1fr;gap:28px}
++.project-pillars p{max-width:none}
++.credit-card,.document-card,.audiences-optimized .audience-card{padding:26px}
++.audiences-optimized .audience-card h3{font-size:22px;min-height:0}
++.credit-card h3,.project-pillars h3,.process-optimized .step h3{font-size:22px;line-height:1.4}
++.credit-bottom{flex-direction:column;align-items:stretch;gap:24px}
++.credit-bottom .button,.about-actions>.button,.section-action .button{width:100%;justify-content:center}
++.process-optimized .steps{grid-template-columns:1fr;gap:0}
++.process-optimized .step{position:relative;padding:0 0 32px 38px;margin-left:8px;border-left:1px solid #b9d2ce}
++.process-optimized .step:last-child{padding-bottom:0;border-left-color:transparent}
++.process-optimized .step-line{position:absolute;left:-4px;top:8px;width:7px;height:7px;margin:0;background:none}
++.process-optimized .step-line>span{top:0}
++.process-optimized .step-top{justify-content:flex-start;gap:14px;margin-bottom:12px}
++.process-optimized .step-top>span,.faq-number,.credit-card-top>span,.document-card-top>span{font-size:13px}
++.process-optimized .process-bottom{display:block}
++.faq-layout>div:first-child{display:block}
++.faq-layout>div>p{margin:22px 0 0}
++.faq-list summary{font-size:16px;line-height:1.6;gap:12px;min-height:84px}
++.faq-list details>p{padding:0 0 24px 28px}
++.contact-optimized .form-grid{grid-template-columns:1fr}
++.contact-optimized .form-grid label{font-size:15px}
++.form-grid label>span{font-size:14px}
++.contact-optimized .form-grid input,.contact-optimized .form-grid select,.contact-optimized .form-grid textarea,
++.form-grid input::placeholder,.form-grid textarea::placeholder{font-size:16px;min-height:52px}
++.contact-form{padding:26px 20px}
++.contact-optimized .form-top{display:flex;flex-wrap:wrap;gap:8px;font-size:12px}
++.contact-optimized .form-top>span,.contact-optimized .form-top>span:last-child{font-size:12px;white-space:normal}
++.contact-optimized .form-submit{justify-content:center;gap:14px;font-size:17px;min-height:60px;width:100%;margin-inline:auto}
++.checkbox-label input{width:20px;height:20px}
++.professional-links>a,.footer-links a{min-height:44px}
++.professional-links img{flex-shrink:0;object-fit:contain}
++.footer-main{grid-template-columns:1fr;gap:24px}
++.footer-main>div:first-child{grid-column:auto}
++.footer-links{font-size:15px}
++.footer-bottom{align-items:flex-start}
++.mobile-bottom-cta{font-size:16px;min-height:56px;padding:14px 20px;background:var(--teal);color:var(--ocean);font-weight:700;border-color:#08776f;bottom:max(14px,env(safe-area-inset-bottom))}
++.mobile-bottom-cta svg{color:var(--ocean)}
++.legal-main>p,.legal-main ul{font-size:16px}
++.thank-you-page{min-height:100svh;background:var(--paper);display:grid;place-items:center;padding:32px 20px}
++.thank-you-card{width:min(100%,720px);padding:32px 24px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 16px 50px #061a2c0d}
++.thank-you-card .brand{display:inline-block}
++.thank-you-card .brand small{color:var(--muted)}
++.thank-you-icon{display:block;margin:36px auto 24px;color:var(--teal-dark)}
++.thank-you-card h1{font-size:clamp(30px,6vw,44px);line-height:1.2;letter-spacing:-1px;margin-bottom:24px}
++.thank-you-card p{font-size:16px;line-height:1.8;margin-top:16px}
++.thank-you-card .professional-links{align-items:center;margin-block:24px}
++.thank-you-card .button{width:100%}
++@media(min-width:480px){
++  .header-inner{display:flex;min-height:80px;padding-block:0;gap:12px}
++  .header-cta{margin-left:auto}
++  .brand>span{font-size:17px}
++  .hero-optimized .hero-content{padding-top:120px}
++  .hero-actions{flex-direction:row;align-items:center;flex-wrap:wrap;gap:20px}
++  html{scroll-padding-top:100px}
++  .mobile-menu{max-height:calc(100dvh - 80px)}
++  .footer-main{grid-template-columns:1fr 1fr}
++  .footer-main>div:first-child{grid-column:1/-1}
++  .thank-you-card{padding:48px}
++  .thank-you-card .button{width:auto}
++}
++@media(min-width:768px){
++  .container{width:min(1240px,calc(100% - 72px))}
++  .section{padding-block:80px}
++  .hero-optimized .hero-content{padding-top:128px;padding-bottom:110px}
++  .hero-optimized .hero-content{padding-bottom:36px}
++  .hero-optimized .hero-note{margin-inline:36px}
++  .hero-optimized h1{font-size:52px;max-width:800px}
++  .hero-optimized .hero-lead{font-size:21px;max-width:600px}
++  .hero-optimized .hero-description{max-width:600px}
++  .project-overview h2,.about-optimized .about-copy h2,.credits-section .section-head h2,
++  .documentation .section-head h2,.faq h2,.contact-optimized .contact-copy h2{font-size:40px}
++  .credit-grid,.audiences-optimized .audience-grid,.project-pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
++  .project-pillars article:last-child,.credit-card:last-child{grid-column:1/-1}
++  .contact-optimized .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
++  .contact-form{padding:36px}
++  .process-optimized .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
++  .process-optimized .step{padding:0;border:0;margin:0}
++  .process-optimized .step-line{position:relative;left:auto;top:auto;width:auto;height:1px;margin:24px 0;background:#c4d7d2}
++  .footer-main{grid-template-columns:1.4fr 1fr 1fr;gap:36px}
++  .footer-main>div:first-child{grid-column:auto}
++}
++@media(min-width:1024px){
++  .section{padding-block:96px}
++  .hero-optimized .hero-content{padding-top:145px}
++  .hero-optimized h1{font-size:60px;max-width:850px}
++  .hero-optimized .hero-description{font-size:17px;max-width:620px}
++  .project-overview .project-layout,.about-optimized .about-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}
++  .about-optimized .about-copy,.about-optimized .portrait-panel{order:initial}
++  .about-optimized .portrait-panel{max-width:none;min-height:690px}
++  .credit-grid,.document-grid,.project-pillars{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
++  .project-pillars article:last-child,.credit-card:last-child{grid-column:auto}
++  .project-overview h2,.about-optimized .about-copy h2,.credits-section .section-head h2,
++  .documentation .section-head h2,.faq h2,.contact-optimized .contact-copy h2{font-size:42px}
++  .contact-optimized .contact-layout{grid-template-columns:.85fr 1.15fr;gap:56px}
++  .faq-layout{grid-template-columns:.85fr 1.15fr;gap:64px}
++  .credit-bottom{flex-direction:row;align-items:center;gap:32px}
++  .credit-bottom .button,.about-actions>.button,.section-action .button{width:auto}
++}
++@media(min-width:1280px){
++  .hero-optimized .hero-content{padding-bottom:112px}
++  .hero-optimized .hero-note{position:absolute;right:max(5%,calc((100% - 1240px)/2));bottom:118px;margin:0;padding:0;background:none}
++  .header-inner{width:min(1352px,calc(100% - 64px));height:92px;gap:20px}
++  .desktop-nav{display:flex;gap:18px}
++  .desktop-nav a{font-size:14px}
++  .menu-toggle{display:none}
++  .hero-optimized h1{font-size:64px}
++  .process-optimized .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
++  .audiences-optimized .audience-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
++  .audiences-optimized .audience-card{padding:26px 22px}
++  .about-optimized .about-copy>p:not(.eyebrow):not(.about-role):not(.editorial-note){font-size:17px}
++}
+diff --git a/app/gracias/page.tsx b/app/gracias/page.tsx
+new file mode 100644
+index 0000000..ae7e92e
+--- /dev/null
++++ b/app/gracias/page.tsx
+@@ -0,0 +1,24 @@
++import type { Metadata } from 'next';
++import Link from 'next/link';
++import { CheckCircle2, ArrowLeft } from 'lucide-react';
++import { ProfessionalLinks } from '@/components/professional-links';
++import { site } from '@/lib/site';
++
++export const metadata: Metadata = {
++  title: 'Gracias por tu interés',
++  alternates: { canonical: '/gracias/' },
++  robots: { index: false, follow: false },
++};
++
++export default function ThankYouPage() {
++  return <main className="thank-you-page">
++    <div className="thank-you-card">
++      <Link href="/" className="brand"><span>NÚRIA GELABERT<span className="brand-dot">.</span></span><small>SENIOR COORDINATOR · CORSAIR GROUP</small></Link>
++      <CheckCircle2 className="thank-you-icon" size={56} aria-hidden="true" />
++      <h1>Gracias por dar el siguiente paso.</h1>
++      {site.webhookUrl ? <><p>Tu consulta se ha enviado correctamente.</p><p>Núria te responderá en menos de 24 horas laborables.</p></> : <><p>Validación completada.</p><p>Esta es una prueba del formulario: tu consulta no se ha enviado ni se han guardado tus datos. El canal de contacto aún está pendiente de configuración.</p><p>Mientras tanto, puedes contactar con Núria por LinkedIn.</p></>}
++      <ProfessionalLinks />
++      <Link className="button button-primary" href="/"><ArrowLeft size={18} aria-hidden="true" />Volver a la landing</Link>
++    </div>
++  </main>;
++}

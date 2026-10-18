@@ -1,26 +1,26 @@
 'use client';
 import { useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, CheckCircle2, Info } from 'lucide-react';
+import { useRouter } from 'next/navigation';
+import { ArrowUpRight, Info } from 'lucide-react';
 import { track } from '@/lib/analytics';
 import { site } from '@/lib/site';
 import { interests, organizationTypes, sendContact, buildContactPayload } from '@/lib/contact';
 
 export function ContactForm() {
+  const router = useRouter();
   const started = useRef(false);
-  const [validated, setValidated] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [sent, setSent] = useState(false);
   const [error, setError] = useState('');
-  return <form className="contact-form" onFocus={() => { if (!started.current) { started.current = true; track('form_start'); } }} onInput={() => { setValidated(false); setSent(false); setError(''); }} onSubmit={async event => {
+  return <form className="contact-form" onFocus={() => { if (!started.current) { started.current = true; track('form_start'); } }} onInput={() => { setError(''); }} onSubmit={async event => {
     event.preventDefault();
     if (busy) return;
     const data = new FormData(event.currentTarget);
     if (data.get('website')) return;
-    if (!site.webhookUrl) { setValidated(true); return; }
+    if (!site.webhookUrl) { router.push('/gracias/'); return; }
     setError(''); setBusy(true);
     const payload = buildContactPayload(data, window.location.search);
-    try { await sendContact(site.webhookUrl, payload); setSent(true); track('generate_lead'); }
+    try { await sendContact(site.webhookUrl, payload); track('generate_lead'); router.push('/gracias/'); }
     catch { setError('No se ha podido confirmar el envío. Tus datos siguen en el formulario; puedes volver a intentarlo o escribir a Núria por LinkedIn.'); }
     finally { setBusy(false); }
   }}>
@@ -38,7 +38,6 @@ export function ContactForm() {
     <label className="checkbox-label"><input type="checkbox" name="privacy" required /><span>He leído la <Link href="/privacidad/">política de privacidad</Link> y acepto el tratamiento de mis datos para atender mi consulta. *</span></label>
     <label className="checkbox-label"><input type="checkbox" name="marketing" /><span>Quiero recibir contenido sobre gestión de plástico en organizaciones. <span className="muted">Opcional.</span></span></label>
     <div className="form-notice" id="form-status-notice" aria-live="polite"><Info size={17} aria-hidden="true" /><p><strong>{error ? 'No se ha confirmado el envío.' : site.webhookUrl ? 'Tu consulta a Núria.' : 'Envío pendiente de configuración.'}</strong> {error || (site.webhookUrl ? 'Los datos se enviarán por el canal configurado para atender tu consulta.' : 'Esta demostración valida los campos, pero no envía ni almacena datos. Puedes escribir a Núria desde su perfil de LinkedIn.')}</p></div>
-    <button type="submit" className="button button-primary form-submit" aria-describedby="form-status-notice" disabled={busy} aria-busy={busy}>{busy ? 'Enviando consulta…' : 'Enviar consulta'} <ArrowUpRight size={18} aria-hidden="true" /></button>
-    <div role="status" aria-live="polite">{(validated || sent) && <p className="form-success"><CheckCircle2 size={22} aria-hidden="true" /><span><strong>{sent ? 'Consulta enviada.' : 'Validación completada.'}</strong> {sent ? 'El canal de contacto ha confirmado la recepción. Gracias por escribir a Núria.' : 'Tu consulta no se ha enviado: falta configurar el canal de contacto. No se ha guardado ningún dato.'}</span></p>}</div>
+    <button type="submit" className="button button-primary form-submit cta-pulse" aria-describedby="form-status-notice" disabled={busy} aria-busy={busy}>{busy ? 'Enviando consulta…' : 'Enviar consulta'} <ArrowUpRight size={18} aria-hidden="true" /></button>
   </form>;
 }

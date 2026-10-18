@@ -6,13 +6,28 @@ const origin = process.env.TEST_URL || 'http://127.0.0.1:3137';
 const browser = await chromium.launch({ executablePath: process.env.CHROME_EXECUTABLE || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : undefined), headless: true });
 const errors = [];
 try {
-  for (const width of [1440, 1024, 768, 390, 320]) {
-    const context = await browser.newContext({ viewport: { width, height: 1000 }, reducedMotion: 'reduce' });
+  for (const [width, height] of [[320, 740], [390, 844], [430, 932], [768, 1024], [820, 1180], [844, 390], [1024, 768], [1440, 1000], [1920, 1080]]) {
+    const context = await browser.newContext({ viewport: { width, height }, hasTouch: width < 1280, reducedMotion: 'reduce' });
     const page = await context.newPage();
     page.on('pageerror', error => errors.push(error.message));
     const response = await page.goto(origin, { waitUntil: 'networkidle' });
     assert.equal(response.status(), 200);
     assert.equal(await page.locator('h1').count(), 1);
+    const smallBodyText = await page.locator('.project-copy>p:not(.eyebrow), .credit-card p, .audience-card p, .document-card>p, .faq-list details>p, .form-grid input, .form-grid select, .form-grid textarea').evaluateAll(nodes => nodes.filter(el => parseFloat(getComputedStyle(el).fontSize) < 16).map(el => el.className || el.tagName));
+    assert.deepEqual(smallBodyText, [], 'El contenido y los campos deben tener al menos 16 px');
+    assert.equal(await page.locator('.form-submit').evaluate(el => getComputedStyle(el).justifyContent), 'center');
+    assert.equal(await page.locator('.cta-pulse').count(), 2);
+    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'none');
+    await page.emulateMedia({reducedMotion:'no-preference'});
+    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'cta-pulse');
+    await page.emulateMedia({reducedMotion:'reduce'});
+    assert.ok(await page.locator('.hero-note').isVisible());
+    assert.equal(await page.locator('.hero-note').evaluate(el => getComputedStyle(el).backgroundImage), 'none');
+    assert.ok(await page.locator('.hero-note strong').evaluate(el => parseFloat(getComputedStyle(el).fontSize)) >= 16);
+    const headerBoxes = await page.locator('.header .brand, .header-cta, .menu-toggle').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width).map(el => { const r = el.getBoundingClientRect(); return {left:r.left,right:r.right,top:r.top,bottom:r.bottom}; }));
+    for (let i=0;i<headerBoxes.length;i++) for(let j=i+1;j<headerBoxes.length;j++) { const a=headerBoxes[i],b=headerBoxes[j]; assert.ok(a.right<=b.left || b.right<=a.left || a.bottom<=b.top || b.bottom<=a.top, 'La cabecera no debe solaparse'); }
+    const badTargets = await page.locator('.button, .header-cta, .menu-toggle, .professional-links>a').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width && el.getBoundingClientRect().height < 44).map(el => el.className));
+    assert.deepEqual(badTargets, [], 'Los controles principales deben medir al menos 44 px');
     assert.ok(await page.locator('.hero .eyebrow').evaluate(el => el.getBoundingClientRect().top) < 175, 'El contenido del hero debe empezar arriba');
     assert.ok(await page.locator('.hero-description').evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize)) >= 14, 'El texto del hero debe ser legible');
     assert.equal(await page.locator('.hero h1').textContent(), 'Financia el reciclaje del plástico de tu organización. Con certificado auditado.');
@@ -57,6 +72,7 @@ try {
     assert.deepEqual(badLinks, []);
     await page.screenshot({ path: `/tmp/nuria-${width}.png`, fullPage: true });
     await page.screenshot({ path: `/tmp/nuria-hero-${width}.png` });
+    await page.locator('.contact-form').screenshot({path:`/tmp/nuria-form-${width}.png`});
     await page.locator('#nuria').screenshot({ path: `/tmp/nuria-portrait-${width}.png` });
     if (width === 390) {
       await page.getByRole('button', { name: 'Abrir menú' }).click();
@@ -82,10 +98,6 @@ try {
       await privacy.check();
       const submissions = [];
       page.on('request', req => { if (req.method() === 'POST') submissions.push(req.url()); });
-      await form.locator('button[type="submit"]').click();
-      await page.getByText('Validación completada.').waitFor();
-      assert.deepEqual(submissions, []);
-      assert.equal(await form.locator('input[name="organization"]').inputValue(), 'Organización de prueba');
       await page.getByLabel('Nombre completo *', { exact: true }).fill('  ');
       await form.locator('button[type="submit"]').click();
       assert.equal(await form.locator('.form-success').count(), 0);
@@ -95,6 +107,17 @@ try {
       await form.locator('button[type="submit"]').click();
       assert.equal(await form.locator('.form-success').count(), 0, 'El honeypot debe impedir una confirmación');
       assert.equal(await page.evaluate(() => window.dataLayer?.length || 0), 0);
+      await form.locator('input[name="website"]').evaluate(input => { input.value = ''; input.dispatchEvent(new Event('input', {bubbles: true})); });
+      await form.locator('button[type="submit"]').click();
+      await page.waitForURL('**/gracias/');
+      await page.getByRole('heading', { name: 'Gracias por dar el siguiente paso.' }).waitFor();
+      assert.ok(await page.getByText('Esta es una prueba del formulario:', {exact:false}).count());
+      assert.deepEqual(submissions, []);
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+      await page.screenshot({path:'/tmp/nuria-gracias-390.png',fullPage:true});
+      assert.deepEqual((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag22aa']).analyze()).violations.map(item => item.id), []);
+      await page.getByRole('link', {name:'Volver a la landing'}).click();
+      await page.waitForURL(origin + '/');
     }
     const accessibility = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
     const violations = accessibility.violations.map(item => ({ id: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) }));
@@ -103,7 +126,7 @@ try {
     await context.close();
   }
   const page = await browser.newPage();
-  for (const route of ['/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/opengraph-image']) {
+  for (const route of ['/gracias/', '/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/opengraph-image']) {
     const response = await page.goto(origin + route);
     assert.equal(response.status(), 200, route);
   }

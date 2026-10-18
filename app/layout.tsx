@@ -3,6 +3,7 @@ import { site } from '@/lib/site';
 import './globals.css';
 import './hero-trial.css';
 import './optimization.css';
+import './responsive.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
