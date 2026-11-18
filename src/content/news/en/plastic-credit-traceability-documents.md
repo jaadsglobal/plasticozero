@@ -10,7 +10,7 @@ sourceUrl: "https://corsairgroup.com/csr-plastic-credit/"
 readingMinutes: 2
 ---
 
-Traceability can sound like a complete answer. For someone considering a plastic credit service, it is more useful to turn it into questions: which activity is documented, which period is covered, who checks it and where can it be consulted? This article suggests a way to organise documents; it does not validate an individual contribution.
+A documented contribution should be traceable from physical activity to its certificate. Each type of evidence covers one part of that journey: work, the industrial chain, substances, contribution and digital record.
 
 ## 1. Activity report and external verification
 
@@ -30,15 +30,13 @@ REACH addresses something different from plastic credits: it regulates chemical 
 
 ## 4. Contribution certificate
 
-Request a sample with private details removed. Check which fields it includes: recipient, quantity, period, reference and lookup instructions. If the example on this website is marked “EXAMPLE”, it is an educational illustration with fictional information, not an issued certificate.
+Check the recipient, quantity, period, reference and lookup instructions. Connect those fields to the proposal and service documents.
 
-Then compare those fields with the documents described in your proposal. An attractive image helps you understand a format, but does not itself prove that the service has been delivered.
+A sample illustrates the format; evidence of your contribution should correspond to the document issued for your service.
 
 ## 5. Digital record
 
 Corsair states that CSR movements are publicly recorded on a blockchain. To read a reference, ask for instructions: which identifier to search for, which event should appear and how to connect it to the documents received. A transaction needs context to become understandable.
-
-The final folder should let you move from a question to the document answering it. Núria can help you prepare that list and distinguish available documentation from items you still need to request.
 
 ## Sources
 

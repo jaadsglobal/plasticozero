@@ -11,7 +11,7 @@ if(!paused)document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el=>{
 document.querySelector('[data-back-top]')?.addEventListener('click',event=>{event.preventDefault();window.scrollTo({top:0,behavior:paused?'instant':'smooth'})});
 const reactor=document.querySelector('[data-reactor]');
 if(reactor){const steps=Array.from(reactor.querySelectorAll<HTMLElement>('[data-reactor-step]'));function activate(index:string){reactor!.querySelectorAll('[data-reactor-point]').forEach(point=>point.classList.toggle('active',point.getAttribute('data-reactor-point')===index));reactor!.querySelectorAll('[data-reactor-button]').forEach(button=>button.setAttribute('aria-pressed',String(button.getAttribute('data-reactor-button')===index)));steps.forEach(step=>step.classList.toggle('active',step.dataset.reactorStep===index));reactor!.setAttribute('data-active-step',index)}activate('0');
-const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);if(visible.length)activate((visible[0].target as HTMLElement).dataset.reactorStep!)},{rootMargin:'-20% 0px -45% 0px',threshold:[0,.3,.6]});steps.forEach(step=>observer.observe(step));reactor.querySelectorAll<HTMLButtonElement>('[data-reactor-button]').forEach(button=>button.addEventListener('click',()=>{const index=button.dataset.reactorButton!;activate(index);document.getElementById('reactor-step-'+index)?.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})}));}
+const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);if(visible.length)activate((visible[0].target as HTMLElement).dataset.reactorStep!)},{rootMargin:'-20% 0px -45% 0px',threshold:[0,.3,.6]});if(!reactor.hasAttribute('data-reactor-compact'))steps.forEach(step=>observer.observe(step));reactor.querySelectorAll<HTMLButtonElement>('[data-reactor-button]').forEach(button=>button.addEventListener('click',()=>{const index=button.dataset.reactorButton!;activate(index);document.getElementById('reactor-step-'+index)?.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})}));}
 const form=document.querySelector<HTMLFormElement>('[data-contact-form]');
 if(form){function inquiry(){const type=(form!.querySelector('[name=type]:checked') as HTMLInputElement|null)?.value||'individual';for(const name of ['company','role']){const input=form!.elements.namedItem(name) as HTMLInputElement;input.required=type!=='individual';input.setCustomValidity('');const optional=input.closest('label')?.querySelector('[data-optional]');if(optional)optional.textContent=type==='individual'?(document.documentElement.lang==='es'?' (opcional)':' (optional)'):''}}form.querySelectorAll('[name=type]').forEach(input=>input.addEventListener('change',inquiry));inquiry()}
 const filters=document.querySelectorAll<HTMLButtonElement>('[data-news-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));let count=0;document.querySelectorAll<HTMLElement>('[data-news-tag]').forEach(card=>{card.hidden=button.dataset.newsFilter!=='all'&&button.dataset.newsFilter!==card.dataset.newsTag;if(!card.hidden)count++});const empty=document.querySelector<HTMLElement>('[data-news-empty]');if(empty)empty.hidden=count>0}));
@@ -42,3 +42,13 @@ menuDialog?.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const
 // Keep the fixed mobile action clear of the form once the visitor reaches contact.
 const homeContact=document.querySelector('#contacto');const mobileBooking=document.querySelector<HTMLElement>('.mobile-booking');
 if(homeContact&&mobileBooking)new IntersectionObserver(([entry])=>{mobileBooking.hidden=entry.isIntersecting},{threshold:0}).observe(homeContact);
+
+// Preserve links into content now presented as optional technical detail or accordions.
+function revealHashDetails(){
+ let id='';try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+ const target=document.getElementById(id);if(!target)return;
+ let detail=target.closest('details');let opened=false;
+ while(detail){if(!detail.open){detail.open=true;opened=true}detail=detail.parentElement?.closest('details')||null}
+ if(opened)requestAnimationFrame(()=>target.scrollIntoView({block:'start',behavior:'instant'}));
+}
+revealHashDetails();window.addEventListener('hashchange',revealHashDetails);

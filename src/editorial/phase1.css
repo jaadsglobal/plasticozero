@@ -88,3 +88,18 @@ body[data-page=businesses] #informe>.container{display:grid;grid-template-column
 .csr-hero-stage{padding:45px}@media(max-width:600px){.csr-hero-stage{padding:36px}}
 
 .csr-badge-row{display:flex;align-items:center;justify-content:center;gap:12px;list-style:none;padding:0;margin:0 auto 18px;max-width:100%}.csr-badge-row>li{flex:0 0 56px;width:56px;line-height:0}.csr-badge-row img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}.csr-hero-visual>figcaption>.csr-badge-row+p{margin-top:0}@media(max-width:600px){.csr-badge-row{gap:8px;margin-bottom:16px}.csr-badge-row>li{flex-basis:44px;width:44px}}
+
+/* Optional technical detail keeps the main process page focused on the video and service. */
+.process-technical{margin-top:-28px;margin-bottom:64px;scroll-margin-top:130px}
+.process-technical>details{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process-technical>details>summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;color:var(--navy);font-size:16px;font-weight:600;cursor:pointer;list-style:none}
+.process-technical>details>summary::-webkit-details-marker{display:none}.process-technical>details>summary>span:last-child{font-size:25px;font-weight:400;transition:transform .2s}.process-technical>details[open]>summary>span:last-child{transform:rotate(45deg)}
+.process-technical-content{padding:12px 0 36px}.process-summary{max-width:900px;margin-bottom:40px}.process-summary h2{font-size:32px}.process-summary ol{list-style:none;padding:0;display:grid;gap:20px}.process-summary li{display:grid;grid-template-columns:40px 1fr;gap:16px}.process-summary h3{font-size:21px;margin:0 0 6px}.process-summary p{font-size:15px}
+.process-technical .reactor-chapter{padding:36px 0 0;background:transparent;border-top:1px solid var(--line)}.process-technical .reactor-chapter>.container{width:100%}.process-technical .reactor-steps li{min-height:0;padding-block:20px}.process-technical .reactor-chapter .reactor-steps h3{font-size:25px}.process-technical .reactor-chapter .reactor-steps p{font-size:15px}
+.collaboration-topics{margin:24px 0}.collaboration-topics>div{padding:18px 0;border-top:1px solid var(--line)}.collaboration-topics dt{font-weight:600;font-size:17px;color:var(--navy)}.collaboration-topics dd{margin:8px 0 0;font-size:15px;color:var(--muted)}
+#relacionados .news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.process-technical{margin-top:-12px;margin-bottom:32px}.process-technical>details>summary{font-size:15px;padding:20px 0}.process-summary h2{font-size:28px}.process-summary li{grid-template-columns:28px 1fr;gap:12px}.process-technical .reactor-chapter .section-heading-row h2{font-size:30px}#relacionados .news-grid{grid-template-columns:1fr}}
+
+.company-media-intro>img{aspect-ratio:auto;object-fit:contain}
+.csr-certificate-image{margin:0;min-width:0}.csr-certificate-image>a{display:block;border-radius:var(--radius);overflow:hidden}.csr-certificate-image img{display:block;width:100%;height:auto;object-fit:contain}.csr-certificate-image figcaption{margin-top:14px;font-size:13px;color:var(--on-dark);line-height:1.6}
+@media(min-width:851px){.doc-example-layout{grid-template-columns:.65fr 1.35fr;gap:48px}}

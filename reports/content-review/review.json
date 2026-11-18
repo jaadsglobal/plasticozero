@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-18",
+  "scope": "Editorial reorganisation across the current ES/EN site; no new routes or deployment.",
+  "decisions": [
+    {
+      "page": "Process",
+      "change": "Video is the main explanation. The five-stage illustrated walkthrough is replaced with an optional short text summary; the interactive reactor is inside the same technical disclosure. CSR meaning, evidence and participation remain in the main flow. Heading duration now reflects the 68-second video."
+    },
+    {
+      "page": "Individuals",
+      "change": "Merged document and progress-checking sections; retained legacy #consulta anchor, progressive release, essential conditions, carbon chart and comparison. Four key decision questions link to the full seven-question article."
+    },
+    {
+      "page": "Businesses",
+      "change": "Kept practical cases, preparation checklist, communication example and optional regulation details. Removed the extra closing CTA that duplicated the common contact section."
+    },
+    {
+      "page": "Documentation",
+      "change": "Retained all five evidence types and their scope/limits. Removed repeated certificate-reading prose and repeated source navigation; each evidence retains its source link. Sample remains explicitly marked as fictional."
+    },
+    {
+      "page": "Corsair",
+      "change": "Focused the corporate page on company, facilities and historical Shell agreement. Replaced repeated credit formula and contact pitch with links to process and documentation."
+    },
+    {
+      "page": "Community",
+      "change": "Reframed as collaborations, with specific enquiry topics rather than a repeated biography or implied testimonials. Kept the existing route; menu and footer labels now match its content."
+    },
+    {
+      "page": "News",
+      "change": "Removed website-building/editorial boilerplate and repeated contact prompts from all six bilingual articles. Retained original publication dates and source links, updated reading times and modification dates. Related articles are two selected by subject rather than the first three in the list."
+    },
+    {
+      "page": "Thanks",
+      "change": "Removed duplicated thank-you heading. Personalised response remains on the H1 and was exercised by the mocked form test."
+    }
+  ],
+  "preserved": [
+    "Homepage hero, profile, photos, copy and layout source files",
+    "Original colour and type tokens",
+    "Route paths, canonical/hreflang, redirects and sitemap",
+    "Homepage FAQ and form integration",
+    "Cookie consent",
+    "Automatic ES/EN video selection and end poster",
+    "Carbon chart values and unverified-2026 marking",
+    "Interactive reactor and legacy deep links"
+  ],
+  "checks": {
+    "build": "PASS: 37 static outputs",
+    "seo": "PASS: 36 bilingual pages",
+    "typecheck": "PASS: 77 files, zero errors/warnings/hints",
+    "fullBrowserSuite": "PASS: all routes ES/EN at 360, 390, 768, 1024 and 1440 px; accessibility checks; menus; redirects; reduced motion; reactor; chart; filters; mocked form without sending real contact",
+    "focusedBrowserSuite": "PASS: optional detail closed by default; deep link opens reactor; buttons remain active; #consulta anchor; two related articles; three collaboration topics",
+    "duplicateIds": 0
+  },
+  "paragraphWordCounts": [
+    {
+      "page": "creditos-de-plastico.html",
+      "before": 595,
+      "after": 430
+    },
+    {
+      "page": "creditos-de-plastico/particulares.html",
+      "before": 939,
+      "after": 729
+    },
+    {
+      "page": "creditos-de-plastico/empresas.html",
+      "before": 944,
+      "after": 904
+    },
+    {
+      "page": "documentacion.html",
+      "before": 174,
+      "after": 146
+    },
+    {
+      "page": "noticias/acuerdo-corsair-shell.html",
+      "before": 561,
+      "after": 344
+    }
+  ],
+  "notes": [
+    "Shared navigation, footer, necessary disclosures and article-card excerpts are intentionally reusable; their repetition is not treated as an editorial defect.",
+    "Real form endpoint and legal/document configuration remain as previously configured; browser form verification uses a mock endpoint.",
+    "The provided SHELL.gif is stored privately as a Thailand reference; no unverified location caption has been published.",
+    "9521162.html was excluded at the user’s request."
+  ],
+  "evidence": [
+    "before.json",
+    "after.json",
+    "focused-verification.json",
+    "../personal-update/verification.json"
+  ],
+  "sourceReferences": [
+    "https://corsairgroup.com/pyrolysis/",
+    "https://corsairgroup.com/csr-plastic-credit/",
+    "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812"
+  ]
+}

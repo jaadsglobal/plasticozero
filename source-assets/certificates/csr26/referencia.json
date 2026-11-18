@@ -1,0 +1,17 @@
+{
+  "reference": "CSR26 Plastic waste retirement certificate",
+  "status": "original-file-saved",
+  "source": "/Users/juanguillermomarquezperez/Downloads/image_certificado.png",
+  "file": "certificado-csr26.png",
+  "received": "2026-11-18",
+  "supersedes": "CSR25 image previously shown in the conversation",
+  "published": false,
+  "sha256": "30125df77b54d1db63246da297f906691fb588a34d8211d0faac5e09ff21cfa2",
+  "note": "Original image copied without editing.",
+  "includedInLocalWebsite": true,
+  "publicPath": "/images/certificates/csr26/certificado-csr26.png",
+  "usedIn": [
+    "Documentation certificate section"
+  ],
+  "deployed": false
+}

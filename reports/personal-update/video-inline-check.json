@@ -1,0 +1,96 @@
+[
+  {
+    "lang": "es",
+    "width": 1920,
+    "height": 1080,
+    "duration": 58.39,
+    "source": "http://127.0.0.1:3137/videos/corsair-proceso-1080p.mp4",
+    "samples": [
+      {
+        "time": 1,
+        "cue": "CORSAIR · RECICLAJE QUÍMICO DE PLÁSTICO Cómo funciona el reciclaje de plástico de Corsair."
+      },
+      {
+        "time": 6,
+        "cue": "PASO 1 · RECOGIDA Y CLASIFICACIÓN El plástico se recoge y se prepara."
+      },
+      {
+        "time": 12,
+        "cue": "Llega de residuos domésticos, vertederos y redes de recogida."
+      },
+      {
+        "time": 18,
+        "cue": "PASO 2 · PIRÓLISIS Calor sin oxígeno."
+      },
+      {
+        "time": 27,
+        "cue": "PASO 4 · ACEITE DE PIRÓLISIS Nace una nueva materia prima."
+      },
+      {
+        "time": 38,
+        "cue": "Reciclaje químico de plástico · Corsair"
+      },
+      {
+        "time": 49,
+        "cue": "Cada crédito es un recibo digital del trabajo realizado."
+      },
+      {
+        "time": 56.7,
+        "cue": "Proporción según Corsair."
+      }
+    ],
+    "fullscreen": true,
+    "widths": [
+      390,
+      1440
+    ],
+    "pageErrors": []
+  },
+  {
+    "lang": "en",
+    "width": 1920,
+    "height": 1080,
+    "duration": 58.39,
+    "source": "http://127.0.0.1:3137/videos/corsair-proceso-1080p.mp4",
+    "samples": [
+      {
+        "time": 1,
+        "cue": "CORSAIR · CHEMICAL RECYCLING OF PLASTIC How Corsair's plastic recycling works."
+      },
+      {
+        "time": 6,
+        "cue": "STEP 1 · COLLECTION AND SORTING Plastic is collected and prepared."
+      },
+      {
+        "time": 12,
+        "cue": "It comes from household waste, landfills and collection networks."
+      },
+      {
+        "time": 18,
+        "cue": "STEP 2 · PYROLYSIS Heat without oxygen."
+      },
+      {
+        "time": 27,
+        "cue": "STEP 4 · PYROLYSIS OIL A new raw material emerges."
+      },
+      {
+        "time": 38,
+        "cue": "Chemical recycling of plastic · Corsair"
+      },
+      {
+        "time": 49,
+        "cue": "Each credit is a digital receipt for the work carried out."
+      },
+      {
+        "time": 56.7,
+        "cue": "Ratio according to Corsair."
+      }
+    ],
+    "fullscreen": true,
+    "widths": [
+      390,
+      1440
+    ],
+    "pageErrors": []
+  }
+]

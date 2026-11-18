@@ -6,3 +6,8 @@
 
 /* CSR visual accents sampled approximately from the supplied reference, not official brand values. */
 :root{--csr-red:#e43e50;--csr-fuchsia:#ad217d;--csr-violet:#74269f}
+
+/* Text-only Corsair name: local Montserrat subset, matching the reference letter weights. */
+@font-face{font-family:CorsairName;src:url(/fonts/montserrat-corsair-300.ttf) format("truetype");font-weight:300;font-display:swap}
+@font-face{font-family:CorsairName;src:url(/fonts/montserrat-corsair-700.ttf) format("truetype");font-weight:700;font-display:swap}
+.corsair-name{font-family:CorsairName,Arial,sans-serif;font-weight:300;letter-spacing:.015em;white-space:nowrap}.corsair-name strong{font-weight:700}

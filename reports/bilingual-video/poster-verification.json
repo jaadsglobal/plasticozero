@@ -1,0 +1,38 @@
+[
+  {
+    "lang": "es",
+    "viewportWidth": 390,
+    "posterAtStart": true,
+    "posterAtEnd": true,
+    "replay": true,
+    "posterPixelDifference": 0.6922291235334713,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "viewportWidth": 390,
+    "posterAtStart": true,
+    "posterAtEnd": true,
+    "replay": true,
+    "posterPixelDifference": 1.1102606882168926,
+    "errors": []
+  },
+  {
+    "lang": "es",
+    "viewportWidth": 1440,
+    "posterAtStart": true,
+    "posterAtEnd": true,
+    "replay": true,
+    "posterPixelDifference": 0.017230833682446586,
+    "errors": []
+  },
+  {
+    "lang": "en",
+    "viewportWidth": 1440,
+    "posterAtStart": true,
+    "posterAtEnd": true,
+    "replay": true,
+    "posterPixelDifference": 0.036503281664571986,
+    "errors": []
+  }
+]

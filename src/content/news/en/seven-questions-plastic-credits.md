@@ -10,7 +10,7 @@ sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
 readingMinutes: 3
 ---
 
-A first conversation works better when you bring specific questions. This checklist is our own editorial tool for preparing that meeting. It does not rank programmes or replace their terms: it helps you identify which answers you need and which questions remain open.
+Before choosing a plastic credit service, understand its scope, terms and how the work can be checked. These seven questions help you compare proposals using the same information.
 
 ## 1. Which activity am I supporting?
 
@@ -39,8 +39,6 @@ Request instructions for a beginner: where to go, which information to enter and
 ## 7. How will I describe my participation?
 
 Before drafting a post, write down the activity, quantity and period you intend to communicate, then connect each element to its evidence. A specific commitment is easier to understand when readers can see its scope. Request a review if the wording will appear on a product or in a campaign.
-
-Take this list to your conversation with Núria and mark each point as answered, pending or not applicable. You do not need every answer to begin: you need to know what is missing before deciding.
 
 ## Sources
 

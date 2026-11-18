@@ -1,7 +1,7 @@
 ---
 id: "claims"
 title: "Directiva 2024/825: preparar una afirmación ambiental con pruebas"
-description: "Una guía de lectura y un método editorial para precisar actividad, periodo y evidencia en la comunicación empresarial."
+description: "Qué revisar antes de comunicar una actuación ambiental: alcance, datos y respaldo documental."
 date: "2026-11-17"
 tagKey: "regulation"
 tag: "Normativa"
@@ -10,13 +10,13 @@ sourceUrl: "https://eur-lex.europa.eu/eli/dir/2024/825/oj"
 readingMinutes: 3
 ---
 
-Antes de describir una actuación ambiental conviene hacerse una pregunta: ¿qué entenderá una persona que lea esta frase sin conocer el proyecto? Una comunicación clara tiene que poder explicarse a partir de datos y documentos, y también respetar el alcance real de la actuación.
+Una afirmación ambiental debe permitir entender qué actividad se ha realizado, a quién corresponde y con qué pruebas se respalda. El alcance del mensaje debe coincidir con el de la actuación documentada.
 
 ## El marco europeo que estamos leyendo
 
 La Directiva (UE) 2024/825 modifica normas de protección de consumidores. Refuerza, entre otros aspectos, el tratamiento de afirmaciones ambientales genéricas y de mensajes que extienden a toda una empresa o producto un beneficio limitado. Su artículo 4 fija el 27 de septiembre de 2026 para aplicar las medidas nacionales.
 
-La Comisión Europea ofrece información y preguntas frecuentes sobre ese marco. Para una comunicación concreta debe revisarse también la normativa nacional aplicable; este artículo propone una preparación editorial, no determina el cumplimiento de una campaña.
+La Comisión Europea ofrece información y preguntas frecuentes sobre ese marco. Para una comunicación concreta debe revisarse también la normativa nacional aplicable; la revisión debe ajustarse al alcance y al uso concreto del mensaje.
 
 ## Un método para revisar tu frase
 

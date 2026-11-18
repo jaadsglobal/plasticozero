@@ -1,0 +1,38 @@
+[
+  {
+    "lang": "es",
+    "width": 390,
+    "legacyReactorAnchor": true,
+    "reactorButtons": true,
+    "individualsAnchor": true,
+    "relatedArticles": 2,
+    "collaborationTopics": 3
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "legacyReactorAnchor": true,
+    "reactorButtons": true,
+    "individualsAnchor": true,
+    "relatedArticles": 2,
+    "collaborationTopics": 3
+  },
+  {
+    "lang": "es",
+    "width": 1440,
+    "legacyReactorAnchor": true,
+    "reactorButtons": true,
+    "individualsAnchor": true,
+    "relatedArticles": 2,
+    "collaborationTopics": 3
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "legacyReactorAnchor": true,
+    "reactorButtons": true,
+    "individualsAnchor": true,
+    "relatedArticles": 2,
+    "collaborationTopics": 3
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "source": "https://claude.ai/artifact/2kbPUogRxv4NRroU3ZxGbK",
+  "status": "replaced-with-local-bilingual-video",
+  "date": "2026-11-18",
+  "verified": "The shared URL returns an HTML artifact shell, not a playable video. Content loading encounters HTTP 403 security verification. Response CSP allows framing only by Claude and its extensions, excluding the local site.",
+  "reference": "https://support.claude.com/en/articles/9547008-share-artifacts",
+  "publicDisplay": "Self-hosted bilingual video on the process pages only; no external artifact URL or embed is displayed.",
+  "previousFiles": "source-assets/videos/retirados",
+  "component": "src/components/VideoBilingue.astro",
+  "publicMedia": {
+    "es": {
+      "video": "/video/como-funciona-corsair-es.mp4",
+      "poster": "/video/poster-es.jpg"
+    },
+    "en": {
+      "video": "/video/como-funciona-corsair-en.mp4",
+      "poster": "/video/poster-en.jpg"
+    }
+  },
+  "providedTemplate": "VideoBilingue.html",
+  "implementation": "Scoped player and native controls. Video source, poster and accessible text are selected by the Astro lang prop in static HTML. No in-video language buttons, translation overlays, localStorage override or inline switching script. Language follows the page automatically.",
+  "localSources": {
+    "es": "/Users/juanguillermomarquezperez/Downloads/como-funciona-corsair-es (1).mp4",
+    "en": "/Users/juanguillermomarquezperez/Downloads/como-funciona-corsair-en (1).mp4"
+  },
+  "posters": "Full-resolution pyrolysis frames at exactly 20 seconds, extracted from each final MP4 (zero frame tolerance), matching the supplied Spanish/English cover references. JPEG quality 0.92.",
+  "verification": "reports/bilingual-video/verification.json",
+  "build": "PASS: 37 outputs; SEO 36 bilingual pages; typecheck 77 files, zero errors/warnings",
+  "latestMedia": [
+    {
+      "audioTracks": 1,
+      "duration": 68,
+      "height": 1080,
+      "lang": "es",
+      "path": "public/video/como-funciona-corsair-es.mp4",
+      "poster": "public/video/poster-es.jpg",
+      "width": 1920
+    },
+    {
+      "audioTracks": 1,
+      "duration": 68,
+      "height": 1080,
+      "lang": "en",
+      "path": "public/video/como-funciona-corsair-en.mp4",
+      "poster": "public/video/poster-en.jpg",
+      "width": 1920
+    }
+  ],
+  "visualReview": "Both latest MP4s show the supplied CSR26 sample certificate at 64 seconds, with appropriate Spanish/English explanatory text. Reviewed extracted frames at exact timestamps.",
+  "mediaSha256": {
+    "como-funciona-corsair-es.mp4": "e2ba4e7a025b85cc8daadc45df76f4c117779cc54f5a5161f766b19fc84ac822",
+    "como-funciona-corsair-en.mp4": "48355ee9ab40a3a68e8135c69fa9f58b1086ee1aeab12b21afe377e2c60b1e07"
+  },
+  "endOfPlayback": "The native player reloads on its ended event, displaying its language-specific poster and allowing playback again from the start.",
+  "posterVerification": "reports/bilingual-video/poster-verification.json",
+  "latestReplacement": {
+    "previous": {
+      "es": "c67a87536d9e9e74fb2d7d01a6ac12bcb9e30dd54796d2016b0a04409be1160c",
+      "en": "a9d81cdb68d1695a052d15b862ba3e02fdd2c319de6deae76c665b4ccbc2c882"
+    },
+    "replacement": {
+      "es": {
+        "source": "/Users/juanguillermomarquezperez/Downloads/como-funciona-corsair-es (1).mp4",
+        "destination": "public/video/como-funciona-corsair-es.mp4",
+        "sha256": "e2ba4e7a025b85cc8daadc45df76f4c117779cc54f5a5161f766b19fc84ac822",
+        "bytes": 14297849
+      },
+      "en": {
+        "source": "/Users/juanguillermomarquezperez/Downloads/como-funciona-corsair-en (1).mp4",
+        "destination": "public/video/como-funciona-corsair-en.mp4",
+        "sha256": "48355ee9ab40a3a68e8135c69fa9f58b1086ee1aeab12b21afe377e2c60b1e07",
+        "bytes": 14307734
+      }
+    }
+  },
+  "latestVerification": "reports/video-replacement-csr26/verification.json",
+  "layoutUnchanged": {
+    "dist/index.html": true,
+    "dist/en.html": true,
+    "src/components/VideoBilingue.astro": true
+  }
+}

@@ -14,6 +14,7 @@ export const photos:Record<PhotoKey,{src:string;alt:{es:string;en:string}}>={
 export const programmeImages={
  reactor:{src:'',alt:{es:'Reactor horizontal de pirólisis y sus componentes',en:'Horizontal pyrolysis reactor and its components'}},
  csrBadge:{src:'/images/brand/csr26-transparent.png',alt:{es:'Distintivo de créditos de plástico CSR26',en:'CSR26 plastic credit badge'}},
+ certificate:{src:'/images/certificates/csr26/certificado-csr26.png',alt:{es:'Modelo de certificado CSR26 de retirada de residuos plásticos',en:'CSR26 plastic waste retirement certificate sample'}},
 };
 export const csrBadgeSeries=[
  {key:'csr',label:'CSR',src:'/images/brand/csr/badge-small.webp'},
@@ -23,11 +24,12 @@ export const csrBadgeSeries=[
  {key:'csr24',label:'CSR24',src:'/images/brand/csr24/badge-small.webp'},
  {key:'csr25',label:'CSR25',src:'/images/brand/csr25/badge-small.webp'},
 ] as const;
-export const programmeMedia={processVideo:'/videos/corsair-proceso.mp4',processPoster:'/videos/corsair-proceso-poster.webp'};
+// Awaiting the supplied artifact's official embed code or a playable media file.
+export const programmeMedia={processVideo:'',processPoster:''};
 export type CompanyMediaKey='intro'|'bangkok'|'kaipola'|'shell';
 // Replace illustrations with owned photos or authorised videos. Set the source and both alt texts.
 export const companyMedia:Record<CompanyMediaKey,{src:string;kind:'image'|'video';poster:string;alt:{es:string;en:string}}>={
- intro:{src:'',kind:'image',poster:'',alt:{es:'',en:''}},
+ intro:{src:'/images/company/fabrica-corsair.gif',kind:'image',poster:'',alt:{es:'Vista aérea de un complejo industrial, imagen facilitada para la presentación de Corsair',en:'Aerial view of an industrial complex, image supplied for the Corsair introduction'}},
  bangkok:{src:'',kind:'image',poster:'',alt:{es:'',en:''}},
  kaipola:{src:'',kind:'image',poster:'',alt:{es:'',en:''}},
  shell:{src:'',kind:'image',poster:'',alt:{es:'',en:''}},

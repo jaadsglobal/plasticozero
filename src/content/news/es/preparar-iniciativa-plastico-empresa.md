@@ -10,7 +10,7 @@ sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
 readingMinutes: 3
 ---
 
-Un proyecto empieza mejor con una pregunta concreta que con una cifra elegida de antemano. Esta guía propone una forma de preparar la conversación interna y la solicitud de información. Es un método de organización propio, adaptable al tamaño de tu empresa y a la información que ya tienes.
+Antes de solicitar una propuesta, reúne los datos de tu iniciativa en una ficha. Así podrás comparar el objetivo de tu empresa con el alcance y las condiciones del servicio.
 
 ## Define una actuación que puedas explicar
 
@@ -35,10 +35,6 @@ La jerarquía europea de residuos da prioridad a prevenir residuos. Por eso la f
 Solicita el alcance del servicio, la cantidad, el periodo, las condiciones económicas, el calendario y los documentos previstos. Pide que se identifique qué información está confirmada y qué depende de actividad futura. Después compara la propuesta con tu ficha inicial: ¿responde al objetivo o lo cambia?
 
 Antes de aprobar una comunicación, prepara una carpeta con los documentos que sostienen cada frase. Una redacción de trabajo puede seguir esta estructura: actividad apoyada, cantidad documentada, periodo y referencia consultable. No debe rellenarse con cifras ficticias como si fueran resultados reales.
-
-## La conversación con Núria
-
-Puedes empezar con una ficha incompleta. Lo útil es que refleje tu situación real y permita ordenar las preguntas pendientes. El siguiente paso será estudiar las condiciones del servicio y decidir con tu equipo qué encaja en el proyecto, sin ampliar el alcance de lo que puedes documentar.
 
 ## Fuentes consultadas
 

@@ -7,16 +7,14 @@ tagKey: "guides"
 tag: "Practical guides"
 source: "Verra · European Commission · Corsair Connect"
 sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
-readingMinutes: 3
+readingMinutes: 2
 ---
 
-A project starts better with a specific question than with a quantity chosen in advance. This guide suggests a way to prepare the internal conversation and request information. It is our own organisational method, adaptable to the size of your business and the information you already hold.
+Before requesting a proposal, bring your initiative’s information together in a project sheet. You can then compare your business objective with the service scope and terms.
 
 ## Define an action you can explain
 
 First choose the scope: a packaging brand, a product line, a workplace or an annual initiative. Then write down what you want to understand or support. Another department should be able to understand that sentence without reconstructing the whole conversation.
-
-As preparation examples, a brand might gather packaging specifications; a supplier might organise a customer’s ESG questionnaire; and a business preparing its report might identify where the action will be documented. These are illustrative situations, not customer cases or achieved results.
 
 ## Prepare an information sheet
 
@@ -35,10 +33,6 @@ The European waste hierarchy prioritises waste prevention. Your project sheet ca
 Ask for the service scope, quantity, period, financial terms, schedule and planned documents. Request a distinction between confirmed information and elements depending on future activity. Then compare the proposal with your initial information sheet: does it answer your goal or change it?
 
 Before approving a communication, prepare a folder containing the evidence for each statement. A working sentence can follow this structure: activity supported, documented quantity, period and a reference readers can consult. It should not be filled with fictional figures presented as real results.
-
-## The conversation with Núria
-
-You can start with an incomplete information sheet. What matters is that it reflects your real situation and helps organise unanswered questions. The next step is to study the service terms and decide with your team what fits the project, without extending the scope of what you can document.
 
 ## Sources
 

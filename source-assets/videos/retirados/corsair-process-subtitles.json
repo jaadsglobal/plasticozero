@@ -1,0 +1,44 @@
+{
+  "source": "public/videos/corsair-proceso.mp4",
+  "durationSeconds": 58.39,
+  "tracks": {
+    "es": "public/videos/corsair-proceso.es.vtt",
+    "en": "public/videos/corsair-proceso.en.vtt"
+  },
+  "scope": "Transcription and English translation of the visible Spanish titles. Original audio and burned-in Spanish graphics are unchanged. These are subtitles, not a verified speech transcript or a dubbed video.",
+  "review": "Timed against video frames using local AVFoundation and Vision OCR; manually translated and reviewed. The source labels pyrolysis oil STEP 4; this numbering is preserved. A descriptive cue covers the text-free industrial scene at 35.4–45.6s.",
+  "date": "2026-11-18",
+  "enhancedVideo": "public/videos/corsair-proceso-1080p.mp4",
+  "processing": {
+    "sourceResolution": "1018×576",
+    "outputResolution": "1920×1080",
+    "scale": "Lanczos, aspect ratio preserved with navy side padding",
+    "sharpening": "Unsharp mask: radius 1.1; intensity 0.32",
+    "encoding": "H.264 High, 3.6 Mbps; original audio retained; fast start",
+    "limit": "Interpolated upscale, not native 1080p capture or recovered missing detail",
+    "script": "scripts/enhance-process-video.swift"
+  },
+  "presentation": "Dedicated responsive subtitle panel; native subtitles hidden during inline playback; custom full-screen player includes the same panel. Native subtitles retained for no-JS and iOS fallback.",
+  "browserChecks": {
+    "report": "reports/personal-update/video-professional-check.json",
+    "languages": [
+      "es",
+      "en"
+    ],
+    "viewportWidths": [
+      390,
+      1440
+    ],
+    "checks": [
+      "16 synchronised cues per language",
+      "1080p playback and seeking",
+      "Subtitle panel does not overlap the image or controls",
+      "Fullscreen entry and exit with subtitles visible",
+      "Native subtitle fallback without JavaScript",
+      "No browser errors"
+    ],
+    "build": "PASS",
+    "seo": "PASS: 36 bilingual pages",
+    "typecheck": "PASS: 76 files, zero errors/warnings/hints"
+  }
+}

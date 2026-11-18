@@ -7,10 +7,10 @@ tagKey: "industry"
 tag: "Industria"
 source: "Corsair · Shell · Comisión Europea"
 sourceUrl: "https://corsairgroup.com/pyrolysis/"
-readingMinutes: 3
+readingMinutes: 2
 ---
 
-Una explicación industrial resulta más útil cuando permite seguir el material. Decir que algo se recicla no aclara qué entró en la instalación, qué tratamiento recibió ni qué salió de ella. Para entender la propuesta de Corsair conviene ordenar esas preguntas antes de hablar del crédito digital.
+El recorrido industrial une la preparación del residuo, su transformación térmica y el tratamiento de lo que sale del reactor. El aceite obtenido es una materia prima intermedia, no un producto terminado.
 
 ## Lo que describe la empresa
 
@@ -20,23 +20,15 @@ Corsair presenta la pirólisis como parte de su proceso: el plástico preparado 
 
 Una primera ficha debería permitir distinguir origen, tipo de residuo y preparación. Podemos preguntar quién entrega el material, cómo se identifica el lote y qué registro conserva su peso. Si una explicación empieza directamente en el reactor, queda sin resolver la parte anterior del recorrido.
 
-También conviene separar una imagen ilustrativa de un registro de actividad. Una fotografía ayuda a comprender el trabajo, mientras que una referencia de lote permite pedir la documentación correspondiente. Son recursos que cumplen funciones distintas.
-
 ## Dentro de la línea: entender las conexiones
 
-El reactor no explica por sí solo toda la instalación. En el esquema de esta web se distinguen la carga, el cuerpo calentado, las conducciones y la recuperación de productos. La ilustración es conceptual: sirve para formular preguntas sobre una planta concreta, no para certificar su configuración.
-
-Una lectura práctica consiste en marcar qué información conocemos y cuál falta. ¿Tenemos una descripción del tratamiento? ¿Se identifica la instalación? ¿Podemos consultar el periodo del trabajo? Así evitamos convertir una explicación general en una afirmación sobre operaciones que todavía no hemos comprobado.
+El reactor forma parte de una línea que incluye alimentación, tuberías, condensación y recuperación de productos. La configuración y los controles deben identificarse para la instalación concreta.
 
 ## Después: el aceite sigue su recorrido
 
-Shell explica que el aceite de pirólisis puede necesitar un tratamiento de mejora antes de utilizarse como materia prima química. Por tanto, el aceite no debe mostrarse como un envase terminado. En una presentación clara conviene representar también ese paso posterior y enlazar la fuente que lo describe.
+Shell explica que el aceite de pirólisis puede necesitar un tratamiento de mejora antes de utilizarse como materia prima química. Esa etapa posterior permite distinguir el aceite intermedio de los materiales y productos que puedan fabricarse después.
 
 La jerarquía europea de residuos sitúa la prevención por delante de la gestión del residuo. En una iniciativa empresarial, nuestra propuesta es mantener visibles también las decisiones sobre reducción y reutilización, sin atribuir al tratamiento una solución para todos los usos del plástico.
-
-## De la explicación a una aportación documentada
-
-Al conversar con Núria puedes llevar tres preguntas: qué actividad apoya el servicio, cómo se identifica la cantidad y qué documentos podrás consultar. El objetivo es construir un recorrido comprensible entre material, trabajo y evidencias, con las condiciones de tu propuesta por escrito.
 
 ## Fuentes consultadas
 

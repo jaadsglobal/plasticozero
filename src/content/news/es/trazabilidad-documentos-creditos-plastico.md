@@ -7,10 +7,10 @@ tagKey: "transparency"
 tag: "Transparencia"
 source: "Corsair · ISCC · EUR-Lex"
 sourceUrl: "https://corsairgroup.com/csr-plastic-credit/"
-readingMinutes: 3
+readingMinutes: 2
 ---
 
-La palabra trazabilidad puede parecer una respuesta completa. Para quien estudia un servicio de créditos de plástico, resulta más útil convertirla en preguntas: qué actividad se documenta, de qué periodo hablamos, quién la revisa y dónde puede consultarse. Este artículo propone una forma de ordenar los documentos, no valida una aportación concreta.
+Una aportación documentada debe poder seguirse desde la actividad física hasta el certificado. Cada evidencia responde a una parte de ese recorrido: trabajo, cadena industrial, sustancias, aportación y registro digital.
 
 ## 1. Informe de actividad y verificación externa
 
@@ -30,15 +30,13 @@ REACH tiene un objeto distinto al de los créditos de plástico: regula sustanci
 
 ## 4. Certificado de aportación
 
-Pide una muestra con los datos privados ocultos. Comprueba qué campos aparecen: destinatario, cantidad, periodo, referencia y forma de consulta. Si el ejemplo que ves en esta web lleva la marca «EJEMPLO», es una ilustración didáctica con datos ficticios, no un certificado emitido.
+Comprueba destinatario, cantidad, periodo, referencia y forma de consulta. Relaciona esos campos con la propuesta y con los documentos del servicio.
 
-Compara después esos campos con la documentación prevista en tu propuesta. Una imagen atractiva sirve para comprender el formato, pero no acredita por sí sola que el servicio se haya realizado.
+Una muestra ilustra el formato; la evidencia de tu aportación debe corresponder al documento emitido para tu servicio.
 
 ## 5. Registro digital
 
 Corsair indica que los movimientos CSR se registran públicamente en blockchain. Para leer una referencia, conviene pedir instrucciones: qué identificador buscar, qué evento debería aparecer y cómo relacionarlo con los documentos recibidos. Una transacción necesita contexto para resultar comprensible.
-
-La carpeta final debería permitir pasar de una pregunta al documento que la responde. Núria puede ayudarte a preparar esa lista y a distinguir la documentación disponible de la que todavía debes solicitar.
 
 ## Fuentes consultadas
 

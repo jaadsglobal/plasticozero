@@ -1,0 +1,36 @@
+[
+  {
+    "lang": "es",
+    "duration": 58.39,
+    "tracks": [
+      {
+        "language": "es",
+        "mode": "showing",
+        "cues": 15
+      },
+      {
+        "language": "en",
+        "mode": "disabled"
+      }
+    ],
+    "count": 1,
+    "activeCue": "Cada crédito es un recibo digital\ndel trabajo realizado."
+  },
+  {
+    "lang": "en",
+    "duration": 58.39,
+    "tracks": [
+      {
+        "language": "es",
+        "mode": "disabled"
+      },
+      {
+        "language": "en",
+        "mode": "showing",
+        "cues": 15
+      }
+    ],
+    "count": 1,
+    "activeCue": "Each credit is a digital receipt\nfor the work carried out."
+  }
+]

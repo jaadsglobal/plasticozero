@@ -4,7 +4,7 @@ const {lang,page,metaOverride,articleDate}=Astro.props as {lang:Locale;page:Page
 const schema:Record<string,unknown>[]=[];
 if(page==='home')schema.push({'@type':'WebSite',url,name:'Núria Gelabert',inLanguage:lang},{'@type':'ProfessionalService',url,name:'Núria Gelabert',description:meta.description,availableLanguage:['es','en'],areaServed:['ES','EU'],...(site.email?{email:site.email}:{}),sameAs:[site.linkedin]});
 if(page!=='home'&&!noindex)schema.push({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:l.home,item:site.origin+routes.home[lang]},{'@type':'ListItem',position:2,name:meta.title.split(' | ')[0],item:url}]});
-if(['businesses','individuals','article'].includes(page)||page.startsWith('article_'))schema.push({'@type':'Article',headline:meta.title.split(' | ')[0],inLanguage:lang,mainEntityOfPage:url,author:{'@type':'Person',name:'Núria Gelabert'},datePublished:articleDate||'2026-11-17',dateModified:'2026-11-17'});
+if(['businesses','individuals','article'].includes(page)||page.startsWith('article_'))schema.push({'@type':'Article',headline:meta.title.split(' | ')[0],inLanguage:lang,mainEntityOfPage:url,author:{'@type':'Person',name:'Núria Gelabert'},datePublished:articleDate||'2026-11-17',dateModified:'2026-11-18'});
 if(page==='corsair')schema.push({'@type':'AboutPage',url,inLanguage:lang,about:{'@type':'Organization',name:'Corsair Group',url:'https://corsairgroup.com/'}});
 if(page==='home')schema.push({'@type':'FAQPage','@id':url+'#preguntas',url:url+'#preguntas',inLanguage:lang,mainEntity:getCopy(lang).faq.items.map(item=>({'@type':'Question',name:item.q,acceptedAnswer:{'@type':'Answer',text:item.a}}))});
 ---
@@ -18,7 +18,7 @@ if(page==='home')schema.push({'@type':'FAQPage','@id':url+'#preguntas',url:url+'
 {key:'individuals',label:es?'Para particulares':'For individuals'},
 {key:'businesses',label:es?'Guía para empresas':'Business guide'},
 {key:'news',label:es?'Noticias y análisis':'News and insights'},
-{key:'community',label:es?'Voces de nuestra comunidad':'Voices from our community'}
+{key:'community',label:es?'Colaboraciones':'Collaborations'}
 ].map((item,i)=><li><a href={routes[item.key as PageKey][lang]} aria-current={page===item.key?'page':undefined}><span class="menu-index">0{i+1}</span><span>{item.label}</span><span aria-hidden="true">{item.key==='home'?'↓':'↗'}</span></a></li>)}</ol><div class="menu-sheet-bottom"><div class="menu-person"><p>Núria Gelabert<span>{es?'Tu contacto en Barcelona':'Your contact in Barcelona'}</span></p></div><div class="menu-secondary"><a href={routes.documentation[lang]}>{l.documentation} ↗</a></div></div></div></div></header>
 <main id="contenido"><slot/>{page!=='home'&&page!=='notFound'&&<PageNotice lang={lang}/>}</main>
 {!['home','thanks','notFound','legal','privacy','cookies'].includes(page)&&<section class="final-cta" id="siguiente-paso"><div class="container"><div class="personal-cta-identity"><span>Núria Gelabert</span></div><p class="eyebrow">{es?'EL SIGUIENTE PASO':'THE NEXT STEP'}</p><h2>{es?'Hablemos de tu proyecto':'Let’s talk about your project'}</h2><p>{es?'Cuéntame qué te gustaría hacer. Te explicaré cómo funciona el servicio y qué documentación puedes recibir, sin presión.':'Tell me what you would like to do. I’ll explain how the service works and which documentation you can receive, with no pressure.'}</p><a class="button" href={sectionLinks.contact[lang]}>{es?'Hablar con Núria ↗':'Talk to Núria ↗'}</a></div></section>}

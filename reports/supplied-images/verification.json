@@ -1,0 +1,86 @@
+[
+  {
+    "name": "home",
+    "lang": "es",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "company",
+    "lang": "es",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "certificate",
+    "lang": "es",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/certificates/csr26/certificado-csr26.png"
+  },
+  {
+    "name": "home",
+    "lang": "en",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "company",
+    "lang": "en",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "certificate",
+    "lang": "en",
+    "width": 390,
+    "loaded": true,
+    "src": "/images/certificates/csr26/certificado-csr26.png"
+  },
+  {
+    "name": "home",
+    "lang": "es",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "company",
+    "lang": "es",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "certificate",
+    "lang": "es",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/certificates/csr26/certificado-csr26.png"
+  },
+  {
+    "name": "home",
+    "lang": "en",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "company",
+    "lang": "en",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/company/fabrica-corsair.gif"
+  },
+  {
+    "name": "certificate",
+    "lang": "en",
+    "width": 1440,
+    "loaded": true,
+    "src": "/images/certificates/csr26/certificado-csr26.png"
+  }
+]

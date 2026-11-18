@@ -1,5 +1,5 @@
 ---
-import CarbonContext from './CarbonContext.astro';import Chapter from './Chapter.astro';import {individualCopy} from './guide-content';import {sectionLinks} from './routes';import type {Locale} from './routes';
+import CarbonContext from './CarbonContext.astro';import Chapter from './Chapter.astro';import {individualCopy} from './guide-content';import {sectionLinks,routes} from './routes';import type {Locale} from './routes';
 const {lang}=Astro.props as {lang:Locale};const c=individualCopy[lang];const es=lang==='es';
 ---
 <Chapter id="que-contratas" label={es?'01 — EL PUNTO DE PARTIDA':'01 — THE STARTING POINT'} title={c.contractTitle}>
@@ -9,13 +9,10 @@ const {lang}=Astro.props as {lang:Locale};const c=individualCopy[lang];const es=
  <p>{c.journeyIntro}</p><ol class="individual-milestones">{c.milestones.map(([title,body],index)=><li><span class="card-index">0{index+1}</span><h3>{title}</h3><p>{body}</p></li>)}</ol><p>{c.journeyEnd}</p>
 </Chapter>
 <Chapter id="documentacion-recibida" label={es?'03 — LO QUE RECIBES':'03 — WHAT YOU RECEIVE'} title={c.documentsTitle}>
- <p>{c.documentsIntro}</p><div class="individual-document-list">{c.documents.map(([title,body],index)=><article><span class="card-index">0{index+1}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div><a class="arrow-link" href={es?'/documentacion#ejemplo-certificado':'/en/documentation#ejemplo-certificado'}>{es?'Ver qué contiene un certificado ↗':'See what a certificate contains ↗'}</a>
+ <p>{c.documentsIntro}</p><div class="individual-document-list">{c.documents.map(([title,body],index)=><article><span class="card-index">0{index+1}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div><span class="anchor-target" id="consulta" aria-hidden="true"></span><p class="body-context">{c.consultIntro}</p><a class="arrow-link" href={routes.documentation[lang]+'#ejemplo-certificado'}>{es?'Ver qué contiene un certificado ↗':'See what a certificate contains ↗'}</a>
 </Chapter>
-<Chapter id="consulta" label={es?'04 — CÓMO SE COMPRUEBA':'04 — HOW TO CHECK'} title={c.consultTitle}>
- <p>{c.consultIntro}</p><div class="consultation-steps">{c.consult.map(([title,body],index)=><article><span class="card-index">0{index+1}</span><h3>{title}</h3><p>{body}</p></article>)}</div><p>{c.consultEnd}</p>
-</Chapter>
-<Chapter id="antes-de-decidir" label={es?'05 — ANTES DE DECIDIR':'05 — BEFORE DECIDING'} title={c.checklistTitle} dark>
- <div class="individual-checklist-grid"><p>{c.checklistIntro}</p><ol class="individual-checklist">{c.checklist.map((question,index)=><li><span>0{index+1}</span>{question}</li>)}</ol></div><a class="arrow-link" href={sectionLinks.contact[lang]}>{es?'Resolver mis dudas con Núria ↗':'Ask Núria my questions ↗'}</a>
+<Chapter id="antes-de-decidir" label={es?'04 — ANTES DE DECIDIR':'04 — BEFORE DECIDING'} title={c.checklistTitle} dark>
+ <div class="individual-checklist-grid"><p>{c.checklistIntro}</p><ol class="individual-checklist">{c.checklist.map((question,index)=><li><span>0{index+1}</span>{question}</li>)}</ol></div><div class="inline-links"><a class="arrow-link" href={sectionLinks.contact[lang]}>{es?'Resolver mis dudas con Núria ↗':'Ask Núria my questions ↗'}</a><a class="arrow-link" href={routes.article_checklist[lang]}>{es?'Ver las siete preguntas en detalle ↗':'Explore the seven questions in detail ↗'}</a></div>
 </Chapter>
 <CarbonContext lang={lang}/>
 <Chapter id="fuentes" label={c.sources}>

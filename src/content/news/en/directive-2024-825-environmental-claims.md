@@ -1,16 +1,16 @@
 ---
 id: "claims"
 title: "Directive 2024/825: preparing an environmental claim with evidence"
-description: "A reading guide and editorial method for specifying activity, period and evidence in business communication."
+description: "What to check before making an environmental claim: scope, data and supporting documents."
 date: "2026-11-17"
 tagKey: "regulation"
 tag: "Regulation"
 source: "EUR-Lex · European Commission"
 sourceUrl: "https://eur-lex.europa.eu/eli/dir/2024/825/oj"
-readingMinutes: 2
+readingMinutes: 3
 ---
 
-Before describing an environmental action, ask what someone would understand from the sentence without knowing the project. Clear communication should be explainable through data and documents, while respecting the actual scope of the action.
+An environmental claim should make clear which activity took place, who it concerns and which evidence supports it. The message should match the scope of the documented action.
 
 ## The European framework being discussed
 

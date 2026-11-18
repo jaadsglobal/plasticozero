@@ -10,7 +10,7 @@ sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
 readingMinutes: 3
 ---
 
-Una primera conversación funciona mejor si llevas preguntas concretas. Esta lista es una herramienta editorial propia para preparar ese encuentro. No puntúa programas ni sustituye la lectura de sus condiciones: te ayuda a identificar qué respuestas necesitas y cuáles siguen abiertas.
+Antes de elegir un servicio de créditos de plástico, necesitas conocer su alcance, sus condiciones y la forma de comprobar el trabajo. Estas siete preguntas te ayudan a comparar propuestas con la misma información.
 
 ## 1. ¿Qué actividad estoy apoyando?
 
@@ -39,8 +39,6 @@ Solicita instrucciones pensadas para alguien que empieza: dónde entrar, qué da
 ## 7. ¿Cómo describiré mi participación?
 
 Antes de preparar una publicación, escribe qué actividad, cantidad y periodo quieres comunicar, y vincula cada parte con su evidencia. Un compromiso concreto se entiende mejor cuando el lector puede conocer su alcance. Pide revisión de la redacción si va a utilizarse en un producto o una campaña.
-
-Lleva esta lista a tu conversación con Núria y marca cada punto como respondido, pendiente o no aplicable. No hace falta tener todas las respuestas para empezar: hace falta saber cuáles faltan antes de decidir.
 
 ## Fuentes consultadas
 

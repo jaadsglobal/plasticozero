@@ -1,0 +1,33 @@
+---
+interface Props { lang: 'es' | 'en'; }
+const {lang}=Astro.props;
+const es=lang==='es';
+const src={es:'/video/como-funciona-corsair-es.mp4',en:'/video/como-funciona-corsair-en.mp4'};
+const poster={es:'/video/poster-es.jpg',en:'/video/poster-en.jpg'};
+---
+<figure class="vbi" data-default-lang={lang}>
+  <div class="vbi__frame">
+    <video class="vbi__video" controls playsinline preload="metadata"
+      src={src[lang]} poster={poster[lang]}
+      aria-label={es?'Vídeo: cómo funciona el reciclaje de plástico de Corsair':'Video: how Corsair’s plastic recycling works'}>
+      {es?'Tu navegador no admite este vídeo.':'Your browser does not support this video.'}
+    </video>
+  </div>
+  <figcaption class="vbi__caption">{es?'Recreación ilustrativa del proceso.':'Illustrative recreation of the process.'}</figcaption>
+</figure>
+<style>
+.vbi{width:min(100%,1100px);margin-inline:auto}
+.vbi__frame{position:relative;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(7,26,43,.25);aspect-ratio:16/9}
+.vbi__frame video{width:100%;height:100%;display:block;background:#000}
+.vbi__caption{margin:14px 4px 0;font-size:14px;color:var(--muted,#56636c)}
+</style>
+<script is:inline>
+(function () {
+  document.querySelectorAll('.vbi__video').forEach(function (video) {
+    if (video.dataset.posterResetReady) return;
+    video.dataset.posterResetReady = 'true';
+    // Reset the native player to its language-specific poster after playback.
+    video.addEventListener('ended', function () { video.load(); });
+  });
+})();
+</script>
