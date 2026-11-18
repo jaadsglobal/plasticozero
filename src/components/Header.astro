@@ -1,0 +1,20 @@
+---
+import {getSections} from '../i18n/sections';
+import {getCopy} from '../i18n';import {navigationRoutes as routes,type Locale,type PageKey} from '../i18n/routes';import Icon from './Icon.astro';
+const {lang,page}=Astro.props as {lang:Locale;page:PageKey|'notFound'};const c=getCopy(lang);
+
+const sections=getSections(page,lang);
+const websiteLinks=[{key:'home',label:c.ui.home},{key:'journey',label:c.journey.seo.title.split(' | ')[0]}] as const;
+const primary=page==='home'?sections.filter(section=>['inicio','proyecto','nuria','csr26','como-funciona','preguntas','contacto'].includes(section.id)):sections;
+const shortLabels:Record<string,string>=page==='journey'?(lang==='es'?{inicio:'Inicio',proyecto:'Historia',carbono:'Carbono',csr26:'CSR26','como-funciona':'Tu recorrido',transparencia:'El valor',preguntas:'Preguntas',contacto:'Contacto'}:{inicio:'Home',proyecto:'History',carbono:'Carbon',csr26:'CSR26','como-funciona':'Your journey',transparencia:'Value',preguntas:'Questions',contacto:'Contact'}):{};
+const headerSections=page==='journey'?primary.filter(section=>!['inicio','contacto'].includes(section.id)):primary;
+---
+<a class="skip-link" href="#contenido">{c.ui.skip}</a><header class="header"><div class="header-inner">
+<a class="brand" href={routes.home[lang]}><span>NÚRIA GELABERT<span class="brand-dot">.</span></span><small>CORSAIR GROUP · CSR26</small></a>
+<nav class="desktop-nav" aria-label={lang==='es'?'Secciones de esta página':'Sections on this page'}>{headerSections.map(section=><a href={'#'+section.id} data-section-link>{shortLabels[section.id]||section.label}</a>)}</nav>
+<a class="header-cta" href={routes.contact[lang]}>{c.ui.book}<Icon/></a>
+<nav class="language-selector" aria-label={c.ui.language}>{(['es','en'] as const).map(locale=><a href={page==='notFound'?routes.home[locale]:routes[page][locale]} lang={locale} hreflang={locale} aria-current={lang===locale?'page':undefined} data-language={locale}>{locale.toUpperCase()}</a>)}</nav>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label={c.ui.menuOpen} data-open-label={c.ui.menuOpen} data-close-label={c.ui.menuClose}><Icon name="menu" size={24}/></button>
+</div><nav id="mobile-menu" class="mobile-menu page-menu" hidden aria-label={lang==='es'?'Páginas de la web':'Website pages'}>
+<div class="page-menu-inner"><p class="page-menu-title">{lang==='es'?'Páginas de la web':'Website pages'}</p><ul class="website-page-links">{websiteLinks.map(item=><li><a href={routes[item.key][lang]} aria-current={page===item.key?'page':undefined}>{item.label}<Icon/></a></li>)}</ul></div>
+</nav></header>

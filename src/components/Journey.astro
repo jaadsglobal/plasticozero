@@ -1,0 +1,83 @@
+---
+import PageSections from './PageSections.astro';
+import Layout from '../layouts/Layout.astro';import Hero from './Hero.astro';import CarbonChart from './CarbonChart.astro';import ContactForm from './ContactForm.astro';import ProfessionalLinks from './ProfessionalLinks.astro';import Eyebrow from './Eyebrow.astro';import Button from './Button.astro';import LegacyImage from './LegacyImage.astro';import CopyParagraphs from './CopyParagraphs.astro';import ExternalLink from './ExternalLink.astro';import Icon from './Icon.astro';
+import copy from '../i18n/journey-content.json';import es from '../i18n/journey-es.json';import en from '../i18n/journey-en.json';import type {Locale} from '../i18n/routes';
+const {lang}=Astro.props as {lang:Locale};const d:Record<string,string>=lang==='es'?es:en;const t=(key:string)=>d[key]||key;
+const timeline=[8,11,14];const stepIcons=['waves','building','check','check'];const faqTargets=['#carbono','#transparencia','#como-funciona'];const faqLabels=[copy['4'][0],copy['10'][0],copy['6'][0]];
+---
+<Layout lang={lang} page="journey">
+   <Hero lang={lang} narrative/>
+   <PageSections lang={lang} page="journey"/>
+   <section class="intro-strip" aria-labelledby="questions-title"><div class="container narrative-intro">
+    <h2 class="eyebrow" id="questions-title">{t(copy['2'][0])}</h2>
+    <div>{[1,3,5].map(index=><a href={index===1?'#proyecto':index===3?'#organizaciones':'#transparencia'}><span>{t(copy['2'][index])}</span>{t(copy['2'][index+1])}</a>)}</div>
+    <p>{t(copy['2'][7])}</p>
+   </div></section>
+
+   <section id="proyecto" data-narrative-section="01" class="section project project-overview" aria-labelledby="project-title"><div class="container">
+    <div class="project-layout"><div class="project-copy">
+     <Eyebrow>{t(copy['3'][0])}</Eyebrow><h2 id="project-title">{t(copy['3'][1])}<br />{t(copy['3'][2])}</h2>
+     <CopyParagraphs lines={copy['3'].slice(3,8)} lang={lang}/>
+    </div><figure class="challenge-image project-photo">
+     <LegacyImage src="/images/plastic.webp" alt={t('Personas recogiendo residuos en una playa')} fill sizes="(max-width: 1023px) calc(100vw - 40px), 592px" />
+     <div class="image-label"><span class="tiny-dot" />{t('RECUPERACIÓN DE RESIDUOS PLÁSTICOS')}</div>
+     <figcaption>{t('Fotografía ilustrativa · no corresponde a una actuación de Corsair.')}</figcaption>
+    </figure></div>
+    <div class="project-pillars narrative-timeline">{timeline.map(index=><article><div><span>{t(copy['3'][index])}</span></div><h3>{t(copy['3'][index+1])}</h3><p>{t(copy['3'][index+2])}</p></article>)}</div>
+    <p class="fine-print">{t(copy['3'][17])}</p>
+   </div></section>
+
+   <section id="carbono" data-narrative-section="02" class="section carbon-section" aria-labelledby="market-title"><div class="container narrative-copy">
+    <Eyebrow>{t(copy['4'][0])}</Eyebrow><h2 id="market-title">{t(copy['4'][1])}<br />{t(copy['4'][2])}</h2>
+    <CopyParagraphs lines={copy['4'].slice(3,6)} lang={lang}/>
+    <div class="narrative-chart-heading"><Eyebrow>{t(copy['4'][6])}</Eyebrow><h3>{t(copy['4'][7])}</h3><CopyParagraphs lines={copy['4'].slice(8,10)} lang={lang}/></div>
+    <CarbonChart lang={lang} embedded/>
+    <dl class="narrative-chart-meta">{[10,12,14].map(index=><div><dt>{t(copy['4'][index])}</dt><dd>{t(copy['4'][index+1])}</dd></div>)}</dl>
+    <p class="fine-print">{t('La gráfica ampliada incluye los demás años disponibles y el dato puntual de 2026, diferenciado de las medias anuales.')}</p>
+    <article class="credit-card narrative-start"><span>{t(copy['4'][16])}</span><h3>{t(copy['4'][17])}</h3><p>{t(copy['4'][18])}</p><h3>{t(copy['4'][19])}</h3><p>{t(copy['4'][20])}</p></article>
+    <CopyParagraphs lines={copy['4'].slice(21,25)} lang={lang}/>
+    <ExternalLink href="https://tradingeconomics.com/commodity/carbon" label={copy['4'][25]} lang={lang}/>
+    <details class="narrative-source-note"><summary>{t(copy['4'][26])}</summary><p>{t('Los datos de 2013 a 2024 se han contrastado con el informe ETC CM 2025/06, sección 1.2. El valor de 2026 (88,09 €) procede de la imagen facilitada y está pendiente de verificación con una fuente de mercado.')}</p></details>
+   </div></section>
+
+   <section id="csr26" data-narrative-section="03" class="section credits-section" aria-labelledby="credits-title"><div class="container narrative-copy">
+    <Eyebrow>{t(copy['5'][0])}</Eyebrow><h2 id="credits-title">{t(copy['5'][1])}</h2>
+    <CopyParagraphs lines={copy['5'].slice(2,6)} lang={lang}/>
+    <div class="credit-grid narrative-credits">
+     <article class="credit-card"><Eyebrow>{t(copy['5'][6])}</Eyebrow><h3>{t(copy['5'][7])}</h3><CopyParagraphs lines={copy['5'].slice(8,10)} lang={lang}/></article>
+     <article class="credit-card"><Eyebrow>{t(copy['5'][10])}</Eyebrow><h3>{t(copy['5'][11])}</h3><p>{t(copy['5'][12])}</p></article>
+     <article class="credit-card"><Eyebrow>{t(copy['5'][13])}</Eyebrow><h3>{t(copy['5'][14])}</h3><p>{t(copy['5'][15])}</p></article>
+    </div>
+    <ExternalLink href="https://corsairgroup.com/pyrolysis/" label={copy['5'][16]} lang={lang}/>
+   </div></section>
+
+   <section id="como-funciona" data-narrative-section="04" class="section process process-optimized" aria-labelledby="process-title"><div class="container narrative-copy">
+    <Eyebrow>{t(copy['6'][0])}</Eyebrow><h2 id="process-title">{t(copy['6'][1])}</h2>
+    <CopyParagraphs lines={copy['6'].slice(2,4)} lang={lang}/>
+    <ol class="steps narrative-steps">{[4,6,8,10].map((index,i)=>{return <li class="step"><div class="step-top"><Icon name={stepIcons[i]} size={25} aria-hidden="true" /></div><div class="step-line" aria-hidden="true"><span /></div><h3>{t(copy['6'][index])}</h3><p>{t(copy['6'][index+1])}</p></li>;})}</ol>
+    <div id="organizaciones" class="narrative-uses"><Eyebrow>{t(copy['7'][0])}</Eyebrow><h3>{t(copy['7'][1])}</h3><p>{t(copy['7'][2])}</p><Eyebrow>{t(copy['7'][3])}</Eyebrow><CopyParagraphs lines={copy['7'].slice(4)} lang={lang}/></div>
+    <div class="credit-grid narrative-use-grid">
+     <article class="credit-card"><Eyebrow>{t(copy['8'][0])}</Eyebrow><h3>{t(copy['8'][1])}</h3><CopyParagraphs lines={copy['8'].slice(2)} lang={lang}/></article>
+     <article class="credit-card"><Eyebrow>{t(copy['9'][0])}</Eyebrow><h3>{t(copy['9'][1])}</h3><CopyParagraphs lines={copy['9'].slice(2,5)} lang={lang}/><h3>{t(copy['9'][5])}</h3><h4>{t(copy['9'][6])}</h4><p>{t(copy['9'][7])}</p><ExternalLink href="https://www.lbank.com/" label={copy['9'][8]} lang={lang}/></article>
+    </div>
+   </div></section>
+
+   <section id="transparencia" data-narrative-section="05" class="section documentation" aria-labelledby="value-title"><div class="container narrative-copy">
+    <Eyebrow light>{t(copy['10'][0])}</Eyebrow><h2 id="value-title">{t(copy['10'][1])}</h2><CopyParagraphs lines={copy['10'].slice(2)} lang={lang}/>
+    <div class="document-grid narrative-value-grid">{(['11','12','13'] as const).map(group=><article class="document-card"><Eyebrow light>{t(copy[group][0])}</Eyebrow><h3>{t(copy[group][1])}</h3><CopyParagraphs lines={copy[group].slice(2)} lang={lang}/></article>)}</div>
+    <aside class="narrative-warning" aria-labelledby="warning-title"><h3 id="warning-title">{t(copy['14'][0])}</h3><CopyParagraphs lines={copy['14'].slice(1)} lang={lang}/></aside>
+   </div></section>
+
+   <section id="preguntas" data-narrative-section="06" class="section faq" aria-labelledby="faq-title"><div class="container faq-layout">
+    <div><Eyebrow>{t(copy['15'][0])}</Eyebrow><h2 id="faq-title">{t(copy['15'][1])}</h2></div>
+    <div class="faq-list">{copy['15'].slice(2).map((question,index)=><details><summary><span class="faq-number">0{index+1}</span><span>{t(question)}</span><span class="faq-toggle" aria-hidden="true">+</span></summary><p><a class="text-link" href={faqTargets[index]}>{t(faqLabels[index])}<Icon size={16}/></a></p></details>)}</div>
+   </div></section>
+
+   <section id="contacto" class="section contact contact-optimized" aria-labelledby="contact-title"><div class="container contact-layout">
+    <div class="contact-copy"><Eyebrow>{t(copy['16'][0])}</Eyebrow><h2 id="contact-title">{t(copy['16'][1])}</h2><CopyParagraphs lines={copy['16'].slice(2,4)} lang={lang}/>
+     <div class="about-actions"><Button>{t(copy['16'][4])}</Button><ProfessionalLinks lang={lang}/></div>
+     <figure class="portrait-panel journey-portrait" id="nuria"><LegacyImage src="/images/ocean.webp" alt="" fill sizes="(max-width: 900px) calc(100vw - 44px), 500px" /><div class="portrait-overlay" /><div class="portrait-person"><LegacyImage src="/images/nuria-cutout.webp" alt={t('Núria Gelabert sonriendo y aplaudiendo')} fill sizes="(max-width: 900px) calc(100vw - 44px), 500px" /></div><figcaption class="portrait-identity"><strong>Núria Gelabert</strong><span>Senior Coordinator | Corsair Group</span></figcaption></figure>
+     <p>{t(copy['17'][0])}</p>
+    </div><ContactForm lang={lang}/>
+   </div></section>
+  </Layout>

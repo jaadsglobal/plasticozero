@@ -1,0 +1,15 @@
+---
+import type {Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const fields=es?[['Titular ficticio','Organización de ejemplo'],['Cantidad ilustrativa','250 kg de plástico'],['Periodo ficticio','1–31 de octubre de 2026'],['Referencia ficticia','EJEMPLO-0001']]:[['Fictional holder','Example organisation'],['Illustrative quantity','250 kg of plastic'],['Fictional period','1–31 October 2026'],['Fictional reference','EXAMPLE-0001']];
+---
+<figure class="doc-certificate" aria-labelledby="certificate-example-title">
+ <div class="doc-certificate-sheet">
+  <div class="doc-certificate-top"><span class="doc-example-badge">{es?'EJEMPLO':'EXAMPLE'}</span><svg width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M15 6h22l9 9v39H15zM37 6v12h9M22 25h17M22 31h17M22 37h10"/><circle cx="37" cy="43" r="7"/><path d="m34 43 2 2 4-4"/></svg></div>
+  <p class="eyebrow">{es?'MUESTRA DIDÁCTICA · DATOS FICTICIOS':'EDUCATIONAL SAMPLE · FICTIONAL DATA'}</p>
+  <h3 id="certificate-example-title">{es?'Certificado de aportación':'Contribution certificate'}</h3>
+  <p>{es?'Cantidad, periodo y referencia de la aportación.':'Contribution quantity, period and reference.'}</p>
+  <dl class="doc-certificate-fields">{fields.map(([label,value])=><div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+  <div class="doc-certificate-bottom"><span aria-hidden="true">EX / 0001</span><p>{es?'Ejemplo con datos ficticios.':'Example with fictional data.'}</p></div>
+ </div>
+</figure>

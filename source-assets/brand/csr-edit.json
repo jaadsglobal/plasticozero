@@ -1,0 +1,6 @@
+{
+  "mode": "built-in image_gen",
+  "source": "csr-original.jpeg",
+  "output": "public/images/brand/csr-transparent.png",
+  "prompt": "Use case: background-extraction. Edit target: the supplied CSR hexagonal badge image. Remove ONLY the flat white exterior background outside the hexagonal badge, replacing it with true fully transparent alpha. Preserve the badge itself EXACTLY: its original red, fuchsia and violet gradients, dark purple double border, shape, proportions, edges, white CSR lettering, intricate white circular geometric flower pattern and the white text 'Certified Plastic Neutral'. The white lettering and white geometric lines INSIDE the badge must remain opaque white, not removed. Do not redesign, redraw, recolor, replace text, add text or change the logo. Keep the entire badge uncropped with small transparent margins. Output a transparent PNG suitable as a website asset."
+}

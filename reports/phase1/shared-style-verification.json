@@ -1,0 +1,102 @@
+[
+  {
+    "page": "credits",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "individuals",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "businesses",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "documentation",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "news",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "article",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "community",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "faq",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "contact",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "legal",
+    "width": 390,
+    "sharedChrome": true
+  },
+  {
+    "page": "credits",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "individuals",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "businesses",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "documentation",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "news",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "article",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "community",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "faq",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "contact",
+    "width": 1440,
+    "sharedChrome": true
+  },
+  {
+    "page": "legal",
+    "width": 1440,
+    "sharedChrome": true
+  }
+]

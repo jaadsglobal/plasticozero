@@ -1,0 +1,9 @@
+{
+  "mode": "built-in image_gen",
+  "source": "source-assets/brand/csr26-original.png",
+  "output": "public/images/brand/csr26-transparent.png",
+  "prompts": [
+    "Use case: background-extraction. Edit target: the supplied square CSR26 badge image. Remove ONLY the black exterior background outside the luminous hexagonal badge and replace it with true transparent alpha. Keep the full badge uncut, centered, with a small transparent margin so all its points are visible. Preserve its exact design and original vibrant colors: red left side, hot pink and fuchsia outline, violet right side, dark purple interior gradients and inset border, all white curved geometric floral lines and the exact central white digits '26'. Keep black/dark purple areas INSIDE the badge opaque. Do not redesign, redraw, recolor, add elements, add lettering, simplify the geometric pattern or replace the digits. Produce a clean PNG with fully transparent exterior and crisp antialiased edges.",
+    "Use case: background-extraction cleanup. Edit target: the attached transparent CSR26 hexagonal badge PNG. Keep the entire badge artwork unchanged. Clean ONLY the transparent exterior: remove every detached colored speck, dot, edge streak and stray pink/purple pixel outside the continuous outer hexagonal outline, especially near the far right, top and bottom margins. The transparent background must be perfectly empty alpha zero, with no colored dirt or shadow. Preserve the continuous outer pink/violet/red badge border, internal dark gradients, intricate white curves and central white '26' exactly. Do not redraw, recolor or change the interior. Leave a small clean transparent margin around all six badge corners, with no clipping. PNG with true transparency."
+  ]
+}

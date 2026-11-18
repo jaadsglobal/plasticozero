@@ -1,0 +1,26 @@
+/* Generated from data/brand-colors.json by scripts/export-palette.mjs. */
+:root {
+  --brand-navy: #071D36;
+  --brand-white: #FFFFFF;
+  --brand-green: #49A87B;
+  --brand-blue: #168DB0;
+  --brand-ink: #252D35;
+  --brand-blue-text: #126F8A;
+  --brand-green-text: #2D7554;
+  --brand-surface: #F5F8FA;
+  --brand-line: #E2E8EE;
+  --ocean: var(--brand-navy);
+  --white: var(--brand-white);
+  --ink: var(--brand-ink);
+  --teal: var(--brand-green);
+  --teal-dark: var(--brand-green-text);
+  --blue: var(--brand-blue);
+  --blue-text: var(--brand-blue-text);
+  --muted: var(--brand-ink);
+  --line: var(--brand-line);
+  --paper: var(--brand-surface);
+  --on-dark-muted: color-mix(in srgb, var(--white) 80%, var(--ocean));
+  --on-dark-accent: color-mix(in srgb, var(--teal) 45%, var(--white));
+  --navy-surface: color-mix(in srgb, var(--ocean) 92%, var(--white));
+  --button-hover: color-mix(in srgb, var(--blue) 85%, var(--ocean));
+}

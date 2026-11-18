@@ -1,0 +1,24 @@
+{
+  "measuredAt": "2026-11-17T21:32:33.713Z",
+  "local": true,
+  "categories": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1051.7386,
+      "unit": "millisecond"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "unit": "unitless"
+    },
+    "total-blocking-time": {
+      "value": 2.5,
+      "unit": "millisecond"
+    }
+  }
+}

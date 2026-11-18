@@ -1,0 +1,74 @@
+[
+  {
+    "path": "/",
+    "videos": 0,
+    "nuria": "preserved",
+    "viewport": 390
+  },
+  {
+    "path": "/en",
+    "videos": 0,
+    "nuria": "preserved",
+    "viewport": 390
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "videos": 1,
+    "duration": 58.39,
+    "src": "http://127.0.0.1:3137/videos/corsair-proceso.mp4",
+    "caption": "DEL MATERIAL AL REGISTRORecogida · preparación · pirólisis · aceite · documentación",
+    "playback": "passed",
+    "seeking": "passed",
+    "viewport": 390,
+    "videoWidth": 1018,
+    "videoHeight": 576
+  },
+  {
+    "path": "/en/plastic-credits",
+    "videos": 1,
+    "duration": 58.39,
+    "src": "http://127.0.0.1:3137/videos/corsair-proceso.mp4",
+    "caption": "FROM MATERIAL TO RECORDCollection · preparation · pyrolysis · oil · documentation",
+    "playback": "passed",
+    "seeking": "passed",
+    "viewport": 390,
+    "videoWidth": 1018,
+    "videoHeight": 576
+  },
+  {
+    "path": "/",
+    "videos": 0,
+    "nuria": "preserved",
+    "viewport": 1440
+  },
+  {
+    "path": "/en",
+    "videos": 0,
+    "nuria": "preserved",
+    "viewport": 1440
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "videos": 1,
+    "duration": 58.39,
+    "src": "http://127.0.0.1:3137/videos/corsair-proceso.mp4",
+    "caption": "DEL MATERIAL AL REGISTRORecogida · preparación · pirólisis · aceite · documentación",
+    "playback": "passed",
+    "seeking": "passed",
+    "viewport": 1440,
+    "videoWidth": 1018,
+    "videoHeight": 576
+  },
+  {
+    "path": "/en/plastic-credits",
+    "videos": 1,
+    "duration": 58.39,
+    "src": "http://127.0.0.1:3137/videos/corsair-proceso.mp4",
+    "caption": "FROM MATERIAL TO RECORDCollection · preparation · pyrolysis · oil · documentation",
+    "playback": "passed",
+    "seeking": "passed",
+    "viewport": 1440,
+    "videoWidth": 1018,
+    "videoHeight": 576
+  }
+]

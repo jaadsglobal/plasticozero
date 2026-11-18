@@ -1,0 +1,17 @@
+{
+  "source": "Second chart supplied by the user: Evolución histórica del precio del carbono en Europa, 2013–2026",
+  "historicalSource": "https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06",
+  "historicalPdf": "https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06/@@download/file/ETS-Report_2025_final.pdf",
+  "method": "2013–2024 annual values transcribed from the supplied image and verified against ETC CM Report 2025/06 section 1.2, printed page 7. The 2026 point is transcribed from the user's image, labelled 14 September 2026, and is not verified by that 2025 report. Selected years have equal spacing, as in the reference; the x-axis is categorical.",
+  "points": [
+    { "year": 2013, "price": 4.33, "kind": "annual" },
+    { "year": 2017, "price": 5.76, "kind": "annual" },
+    { "year": 2018, "price": 15.50, "kind": "annual" },
+    { "year": 2019, "price": 24.72, "kind": "annual" },
+    { "year": 2021, "price": 54.15, "kind": "annual" },
+    { "year": 2022, "price": 80.18, "kind": "annual" },
+    { "year": 2023, "price": 83.60, "kind": "annual" },
+    { "year": 2024, "price": 64.76, "kind": "annual" },
+    { "year": 2026, "price": 88.09, "kind": "snapshot", "date": "2026-09-14" }
+  ]
+}

@@ -1,172 +1,28 @@
-import { chromium } from '@playwright/test';
-import AxeBuilder from '@axe-core/playwright';
-import assert from 'node:assert/strict';
+import assert from 'node:assert/strict';import {writeFile,mkdir} from 'node:fs/promises';import {chromium} from '@playwright/test';import AxeBuilder from '@axe-core/playwright';import {routes} from '../src/editorial/routes.ts';import {legacyRedirects} from '../src/config/redirects.mjs';
+await mkdir('reports/personal-update',{recursive:true});const captures=[];
+const origin=process.env.TEST_URL||'http://127.0.0.1:3137';const errors=[];const report={pages:0,viewports:[360,390,768,1024,1440],accessibility:[],globe:{},form:'mocked; no real contact sent'};
+for(const [path,to]of Object.entries(legacyRedirects)){const res=await fetch(origin+path+'?utm_source=test',{redirect:'manual'});assert.equal(res.status,301,path);const [pathname,hash]=to.split('#');assert.equal(res.headers.get('location'),pathname+'?utm_source=test'+(hash?'#'+hash:''),path)}
+for(const path of ['/en/','/creditos-de-plastico/empresas/','/creditos-de-plastico/empresas.html']){const res=await fetch(origin+path,{redirect:'manual'});assert.equal(res.status,301,path)}assert.equal((await fetch(origin+'/missing-page')).status,404);
+const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+try{
+ const nojs=await browser.newContext({javaScriptEnabled:false});const staticPage=await nojs.newPage();for(const lang of ['es','en'])for(const [key,pair]of Object.entries(routes)){await staticPage.goto(origin+pair[lang]);assert.equal(await staticPage.locator('h1').count(),1);assert.equal(await staticPage.locator('html').getAttribute('lang'),lang);if(key==='individuals')assert.ok(await staticPage.locator('main h2').count()>=6);assert.ok(!(await staticPage.locator('main').textContent()).match(/\[VERIFICAR|\[VERIFY|\{FECHA\}|\{DATE\}|\{RELATION/));report.pages++}await nojs.close();
+ for(const width of report.viewports){const context=await browser.newContext({viewport:{width,height:950},reducedMotion:'reduce'});const page=await context.newPage();page.on('pageerror',error=>errors.push(error.message));for(const lang of ['es','en'])for(const [key,pair]of Object.entries(routes)){
+ await page.goto(origin+pair[lang]);await page.evaluate(()=>document.fonts.ready);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,`${key} ${lang} ${width} overflow`);
+ const boxes=await page.locator('.header-inner>.brand,.header .language-selector,.header .motion-toggle,.header .menu-toggle,.header .desktop-nav').evaluateAll(nodes=>nodes.map(node=>({name:node.className,box:node.getBoundingClientRect()})).filter(n=>n.box.width&&n.box.height).map(n=>({name:n.name,left:n.box.left,right:n.box.right,top:n.box.top,bottom:n.box.bottom})));for(let i=0;i<boxes.length;i++)for(let j=i+1;j<boxes.length;j++){const a=boxes[i],b=boxes[j];assert.ok(a.right<=b.left+1||b.right<=a.left+1||a.bottom<=b.top+1||b.bottom<=a.top+1,`${key} ${lang} ${width} header overlap: ${a.name}/${b.name}`)}
+ if(width===390){const other=lang==='es'?'en':'es';assert.equal(new URL(await page.locator(`[data-language="${other}"]`).getAttribute('href'),origin).pathname,pair[other]);await page.locator('.menu-toggle').click();assert.equal(await page.locator('#mobile-menu').isVisible(),true);assert.equal(await page.locator('#mobile-menu .menu-destinations a').count(),7);await page.keyboard.press('Escape');assert.equal(await page.locator('#mobile-menu').isVisible(),false);assert.equal(await page.locator('[data-cookie-banner]').isVisible(),false)}
+ if((width===390||width===1440)&&['home','credits','businesses','individuals','documentation','community','corsair','news','article','images'].includes(key)){const violations=(await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag22aa']).analyze()).violations.map(v=>({id:v.id,nodes:v.nodes.map(n=>n.target)}));assert.deepEqual(violations,[],`${key} ${lang} ${width}: accessibility`);report.accessibility.push(`${key}/${lang}/${width}`)}
+ if(['home','credits','businesses','individuals','documentation','news','corsair'].includes(key)&&lang==='es'&&(width===390||width===1440)){
+ const file=`${key}-${width}.png`;await page.screenshot({path:`reports/personal-update/${file}`,fullPage:false});captures.push(file);
+ if(key==='individuals'){await page.locator('#carbono').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`reports/personal-update/carbon-${width}.png`});captures.push(`carbon-${width}.png`);await page.locator('#carbono-plastico').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`reports/personal-update/comparison-${width}.png`});captures.push(`comparison-${width}.png`);}
+ if(key==='credits'){await page.locator('#reactor').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`reports/personal-update/reactor-${width}.png`});captures.push(`reactor-${width}.png`);}
+ if(key==='home'){await page.locator('#quien').evaluate(el=>el.scrollIntoView({block:'start',behavior:'instant'}));await page.screenshot({path:`reports/personal-update/nuria-${width}.png`});captures.push(`nuria-${width}.png`);assert.ok((await page.locator('#quien').textContent()).includes('28 años'));await page.locator('.menu-toggle').click();await page.screenshot({path:`reports/personal-update/menu-${width}.png`});captures.push(`menu-${width}.png`);await page.keyboard.press('Escape');}
+ }
 
-const origin = process.env.TEST_URL || 'http://127.0.0.1:3137';
-const browser = await chromium.launch({ executablePath: process.env.CHROME_EXECUTABLE || (process.platform === 'darwin' ? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' : undefined), headless: true });
-const errors = [];
-try {
-  for (const [width, height] of [[320, 740], [390, 844], [430, 932], [768, 1024], [820, 1180], [844, 390], [1024, 768], [1440, 1000], [1920, 1080]]) {
-    const context = await browser.newContext({ viewport: { width, height }, hasTouch: width < 1280, reducedMotion: 'reduce' });
-    const page = await context.newPage();
-    page.on('pageerror', error => errors.push(error.message));
-    const response = await page.goto(origin, { waitUntil: 'networkidle' });
-    assert.equal(response.status(), 200);
-    assert.equal(await page.locator('h1').count(), 1);
-    assert.equal(await page.locator('.mobile-bottom-cta').count(), 0, 'No debe existir un botón flotante de reserva');
-    const smallBodyText = await page.locator('.project-copy>p:not(.eyebrow), .credit-card p, .audience-card p, .document-card>p, .faq-list details>p, .form-grid input, .form-grid select, .form-grid textarea').evaluateAll(nodes => nodes.filter(el => parseFloat(getComputedStyle(el).fontSize) < 16).map(el => el.className || el.tagName));
-    assert.deepEqual(smallBodyText, [], 'El contenido y los campos deben tener al menos 16 px');
-    assert.equal(await page.locator('.form-submit').evaluate(el => getComputedStyle(el).justifyContent), 'center');
-    assert.equal(await page.locator('.cta-pulse').count(), 2);
-    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'none');
-    await page.emulateMedia({reducedMotion:'no-preference'});
-    assert.equal(await page.locator('.cta-pulse').first().evaluate(el => getComputedStyle(el).animationName), 'cta-pulse');
-    await page.emulateMedia({reducedMotion:'reduce'});
-    assert.ok(await page.locator('.hero-note').isVisible());
-    assert.equal(await page.locator('.hero-note').evaluate(el => getComputedStyle(el).backgroundImage), 'none');
-    assert.ok(await page.locator('.hero-note strong').evaluate(el => parseFloat(getComputedStyle(el).fontSize)) >= 16);
-    const headerBoxes = await page.locator('.header .brand, .header-cta, .menu-toggle').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width).map(el => { const r = el.getBoundingClientRect(); return {left:r.left,right:r.right,top:r.top,bottom:r.bottom}; }));
-    for (let i=0;i<headerBoxes.length;i++) for(let j=i+1;j<headerBoxes.length;j++) { const a=headerBoxes[i],b=headerBoxes[j]; assert.ok(a.right<=b.left || b.right<=a.left || a.bottom<=b.top || b.bottom<=a.top, 'La cabecera no debe solaparse'); }
-    const badTargets = await page.locator('.button, .header-cta, .menu-toggle, .professional-links>a').evaluateAll(nodes => nodes.filter(el => el.getBoundingClientRect().width && el.getBoundingClientRect().height < 44).map(el => el.className));
-    assert.deepEqual(badTargets, [], 'Los controles principales deben medir al menos 44 px');
-    assert.ok(await page.locator('.hero .eyebrow').evaluate(el => el.getBoundingClientRect().top) < 175, 'El contenido del hero debe empezar arriba');
-    assert.ok(await page.locator('.hero-description').evaluate(el => Number.parseFloat(getComputedStyle(el).fontSize)) >= 14, 'El texto del hero debe ser legible');
-    assert.equal(await page.locator('.hero h1').textContent(), 'Financia el reciclaje del plástico de tu organización. Con certificado auditado.');
-    assert.equal(await page.locator('.hero-lead').textContent(), 'Un dato concreto y verificable para tu información de sostenibilidad.');
-    assert.equal(await page.locator('.hero-description').textContent(), 'Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.');
-    assert.equal(await page.locator('a[href="https://www.linkedin.com/in/nuria-gelabert/"]').count(), 2);
-    assert.equal(await page.locator('html').getAttribute('lang'), 'es');
-    assert.equal(await page.locator('.hero .eyebrow').textContent(), 'Empresas · Fundaciones · Asociaciones · Despachos');
-    assert.equal(await page.locator('.hero-small').textContent(), ' Llamada sin compromiso para empresas, entidades y despachos profesionales.');
-    assert.equal(await page.locator('.hero-bottom a').getAttribute('href'), '#proyecto');
-    assert.equal(await page.locator('#como-funciona .fine-print').textContent(), 'El certificado indica los kilos retirados y reciclados a nombre de tu organización.');
-    assert.equal(await page.locator('#nuria h2 em').textContent(), 'Tu contacto en Barcelona.');
-    assert.ok((await page.locator('#nuria .about-copy').textContent()).includes('empresas, fundaciones, asociaciones y despachos profesionales'));
-    assert.ok((await page.locator('.credits-intro').textContent()).startsWith('Al asignar los créditos'));
-    assert.ok((await page.locator('#csr26 .credit-card').last().textContent()).includes('Asignar los créditos'));
-    assert.equal(await page.locator('#transparencia .document-pending').count(), 0);
-    assert.equal(await page.getByRole('link', {name: 'Visitar la web oficial', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
-    assert.equal(await page.getByRole('link', {name: 'Web oficial de Corsair Group', exact: false}).getAttribute('href'), 'https://corsairgroup.com');
-    assert.deepEqual(await page.locator('main > section').evaluateAll(sections => sections.map(section => section.id)), ['inicio', 'proyecto', 'nuria', 'csr26', 'como-funciona', 'organizaciones', 'transparencia', 'preguntas', 'contacto']);
-    assert.equal(await page.locator('#transparencia .document-link').count(), 2);
-    assert.equal(await page.locator('#transparencia .document-card').last().locator('a').count(), 0);
-    assert.equal(await page.locator('input[name="organization"]').evaluate(input => input.required), true);
-    assert.equal(await page.locator('input[name="role"]').count(), 0);
-    assert.equal(await page.locator('select[name="organizationType"]').evaluate(select => select.required), true);
-    const faqData = await page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.map(script => JSON.parse(script.textContent)).find(data => data['@type'] === 'FAQPage'));
-    assert.equal(faqData.mainEntity.length, await page.locator('#preguntas details').count());
-    for (const [index, faq] of faqData.mainEntity.entries()) {
-      assert.equal(await page.locator('#preguntas details').nth(index).locator('p').textContent(), faq.acceptedAnswer.text);
-    }
-    if (width <= 650) {
-      const stepBoxes = await page.locator('.process-optimized .step').evaluateAll(steps => steps.map(step => ({top: step.getBoundingClientRect().top, left: step.getBoundingClientRect().left})));
-      assert.ok(stepBoxes.every((box, index) => !index || (box.top > stepBoxes[index - 1].top && box.left === stepBoxes[index - 1].left)), 'El proceso debe ser vertical en móvil');
-    }
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Overflow at ${width}px`);
-    assert.ok(await page.locator('link[rel="canonical"]').getAttribute('href'));
-    assert.equal(await page.locator('a[href*="corsairnow.com"], a[href*="csrnow.com"]').count(), 0);
-    const menuRight = await page.locator('.menu-toggle').evaluate(el => el.getBoundingClientRect().right);
-    if (width <= 1120) assert.ok(menuRight <= width, 'El menú debe quedar dentro de la pantalla');
-    const mainButtons = await page.locator('a.button, a.header-cta, a.mobile-bottom-cta').evaluateAll(links => links.map(link => ({text: link.getAttribute('aria-label') || link.textContent.trim(), href: link.getAttribute('href')})));
-    assert.ok(mainButtons.every(link => link.text === 'Reserva 15 minutos' && link.href === '#contacto'));
-    const organizationOptions = await page.locator('select[name="organizationType"] option:not([disabled])').allTextContents();
-    assert.deepEqual(organizationOptions, ['Empresa', 'Fundación', 'Asociación', 'Despacho profesional / autónomo', 'Otra organización']);
-    assert.deepEqual(await page.locator('select[name="interest"] option:not([disabled])').allTextContents(), ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro']);
-    const badLinks = await page.locator('a[href^="#"]').evaluateAll(links => links.map(link => link.getAttribute('href')).filter(href => href.length > 1 && !document.getElementById(href.slice(1))));
-    assert.deepEqual(badLinks, []);
-    await page.screenshot({ path: `/tmp/nuria-${width}.png`, fullPage: true });
-    await page.screenshot({ path: `/tmp/nuria-hero-${width}.png` });
-    await page.locator('.contact-form').screenshot({path:`/tmp/nuria-form-${width}.png`});
-    await page.locator('#nuria').screenshot({ path: `/tmp/nuria-portrait-${width}.png` });
-    if (width === 390) {
-      await page.getByRole('button', { name: 'Abrir menú' }).click();
-      await page.getByRole('navigation', { name: 'Navegación móvil' }).getByRole('link', { name: 'Sobre Núria' }).click();
-      assert.equal(await page.getByRole('button', { name: 'Abrir menú' }).getAttribute('aria-expanded'), 'false');
-      await page.locator('#preguntas details').first().locator('summary').click();
-      assert.notEqual(await page.locator('#preguntas details').first().getAttribute('open'), null);
-      await page.locator('#contacto').scrollIntoViewIfNeeded();
-      await page.waitForTimeout(150);
-      assert.equal(await page.locator('.mobile-bottom-cta').count(), 0);
-      const form = page.locator('form');
-      await form.locator('button[type="submit"]').click();
-      assert.equal(await form.locator('.form-success').count(), 0);
-      await page.getByLabel('Nombre completo *', { exact: true }).fill('Persona de prueba');
-      await page.getByLabel('Correo electrónico *').fill('prueba@example.com');
-      await page.getByLabel('Empresa u organización *').fill('Organización de prueba');
-      await page.getByLabel('Tipo de organización *').selectOption('Empresa');
-      await page.getByLabel('¿Qué te interesa conocer? *').selectOption({ label: 'Créditos CSR26 y certificado' });
-      const privacy = form.locator('input[name="privacy"]');
-      const marketing = form.locator('input[name="marketing"]');
-      assert.equal(await privacy.isChecked(), false);
-      assert.equal(await marketing.isChecked(), false);
-      await privacy.check();
-      const submissions = [];
-      page.on('request', req => { if (req.method() === 'POST') submissions.push(req.url()); });
-      await page.getByLabel('Nombre completo *', { exact: true }).fill('  ');
-      await form.locator('button[type="submit"]').click();
-      assert.equal(await form.locator('.form-success').count(), 0);
-      assert.equal(await form.locator('input[name="name"]').evaluate(input => input.checkValidity()), false);
-      await page.getByLabel('Nombre completo *', { exact: true }).fill('Persona de prueba');
-      await form.locator('input[name="website"]').evaluate(input => { input.value = 'spam'; input.dispatchEvent(new Event('input', {bubbles: true})); });
-      await form.locator('button[type="submit"]').click();
-      assert.equal(await form.locator('.form-success').count(), 0, 'El honeypot debe impedir una confirmación');
-      assert.equal(await page.evaluate(() => window.dataLayer?.length || 0), 0);
-      await form.locator('input[name="website"]').evaluate(input => { input.value = ''; input.dispatchEvent(new Event('input', {bubbles: true})); });
-      await form.locator('button[type="submit"]').click();
-      await page.waitForURL('**/gracias/');
-      await page.getByRole('heading', { name: 'Gracias por dar el siguiente paso.' }).waitFor();
-      assert.ok(await page.getByText('Esta es una prueba del formulario:', {exact:false}).count());
-      assert.deepEqual(submissions, []);
-      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
-      await page.screenshot({path:'/tmp/nuria-gracias-390.png',fullPage:true});
-      assert.deepEqual((await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag22aa']).analyze()).violations.map(item => item.id), []);
-      await page.getByRole('link', {name:'Volver a la landing'}).click();
-      await page.waitForURL(origin + '/');
-    }
-    const accessibility = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
-    const violations = accessibility.violations.map(item => ({ id: item.id, impact: item.impact, nodes: item.nodes.map(node => node.target) }));
-    console.log(JSON.stringify({ width, accessibility: violations }));
-    assert.deepEqual(violations, [], `Accessibility violations at ${width}px`);
-    await context.close();
-  }
-  const page = await browser.newPage();
-  for (const route of ['/gracias/', '/aviso-legal/', '/privacidad/', '/cookies/', '/sitemap.xml', '/robots.txt', '/llms.txt', '/index.md', '/opengraph-image']) {
-    const response = await page.goto(origin + route);
-    assert.equal(response.status(), 200, route);
-  }
-  await page.goto(origin + '/cookies/');
-  await page.getByRole('button', { name: 'Permitir analítica' }).click();
-  assert.equal(await page.evaluate(() => localStorage.getItem('ng-analytics-consent')), 'accepted');
-  await page.getByRole('button', { name: 'Rechazar analítica' }).click();
-  assert.equal(await page.evaluate(() => localStorage.getItem('ng-analytics-consent')), 'rejected');
-  await page.goto(origin);
-  const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
-  assert.equal(await page.locator('link[rel="alternate"][type="text/markdown"]').getAttribute('href'), new URL('/index.md',canonical).href);
-  const schemas=await page.locator('script[type="application/ld+json"]').evaluateAll(nodes=>nodes.map(node=>JSON.parse(node.textContent)));
-  assert.deepEqual(schemas.find(item=>item['@graph'])['@graph'].map(item=>item['@type']),['Person','WebSite','WebPage','Service']);
-  const robots=await (await page.request.get(origin+'/robots.txt')).text();
-  const sitemap=await (await page.request.get(origin+'/sitemap.xml')).text();
-  assert.ok(sitemap.includes(canonical));
-  assert.ok(!sitemap.includes('/gracias'));
-  if((await page.locator('meta[name="robots"]').getAttribute('content')).includes('noindex')) assert.ok(robots.includes('Disallow: /'));
-  const markdown=await page.request.get(origin+'/index.md');
-  assert.match(markdown.headers()['content-type'], /text\/markdown/);
-  const markdownText=await markdown.text();
-  for(const faq of schemas.find(item=>item['@type']==='FAQPage').mainEntity) assert.ok(markdownText.includes(faq.acceptedAnswer.text));
-  assert.ok((await (await page.request.get(origin+'/llms.txt')).text()).includes('/index.md'));
-  assert.ok(await page.locator('meta[http-equiv="Content-Security-Policy"]').count());
-  await page.goto(origin+'/gracias/');
-  assert.match(await page.locator('meta[name="robots"]').getAttribute('content'),/noindex/);
-  const deniedContext=await browser.newContext();
-  await deniedContext.addInitScript(()=>{Storage.prototype.getItem=()=>{throw new DOMException('Storage blocked','SecurityError');};Storage.prototype.setItem=()=>{throw new DOMException('Storage blocked','SecurityError');};});
-  const deniedPage=await deniedContext.newPage();
-  deniedPage.on('pageerror',error=>errors.push(error.message));
-  await deniedPage.goto(origin+'/cookies/');
-  await deniedPage.getByRole('button',{name:'Permitir analítica'}).click();
-  await deniedPage.getByRole('status').filter({hasText:'Tu navegador no permite guardar'}).waitFor();
-  await deniedPage.goto(origin);
-  await deniedPage.locator('input[name="name"]').focus();
-  await deniedContext.close();
-  assert.deepEqual(errors, []);
-  console.log('PASS: navegación, responsive, formulario, consentimiento, SEO y accesibilidad automática.');
-} finally { await browser.close(); }
+ }await context.close();console.log(`PASS: all routes ES/EN at ${width}px`)}
+ const context=await browser.newContext({viewport:{width:1440,height:1000}});const page=await context.newPage();page.on('pageerror',error=>errors.push(error.message));await page.goto(origin+'/');await page.locator('[data-csr-hero]').waitFor();report.hero={visual:'CSR',referenceImageReady:await page.locator('[data-csr-hero]').getAttribute('data-image-ready')==='true'};assert.equal(await page.locator('[data-globe]').count(),0);assert.equal(await page.locator('[data-motion-toggle]').count(),0);assert.equal(await page.locator('html').getAttribute('data-motion'),'running');assert.ok(await page.locator('.csr-hero-art').evaluate(el=>el.getAnimations().some(animation=>animation.playState==='running')));await page.evaluate(()=>localStorage.setItem('ng-motion','paused'));await page.reload();assert.equal(await page.locator('html').getAttribute('data-motion'),'running');assert.equal(await page.evaluate(()=>localStorage.getItem('ng-motion')),null);
+ await page.goto(origin+routes.credits.es);await page.locator('[data-reactor-button="3"]').click();await page.waitForFunction(()=>document.querySelector('[data-reactor]')?.getAttribute('data-active-step')==='3');assert.equal(await page.locator('.reactor-art').evaluate(el=>getComputedStyle(el).position),'sticky');assert.equal(await page.locator('[data-reactor-point]').count(),4);
+ await page.goto(origin+routes.individuals.es);assert.equal(await page.locator('[data-carbon-index]').count(),9);await page.locator('[data-carbon-index="8"]').focus();assert.equal(await page.locator('.carbon-tooltip').isVisible(),true);assert.ok((await page.locator('.carbon-tooltip').textContent()).includes('pendiente de verificación'));await page.keyboard.press('ArrowLeft');assert.equal(await page.locator('[data-carbon-index="7"]').evaluate(el=>el===document.activeElement),true);await page.keyboard.press('Escape');assert.equal(await page.locator('.carbon-tooltip').isVisible(),false);assert.equal(await page.locator('.carbon-comparison thead th').count(),4);
+ await page.goto(origin+routes.news.es);await page.locator('[data-news-filter="regulation"]').click();assert.equal(await page.locator('[data-news-tag]:visible').count(),1);assert.equal(await page.locator('[data-news-empty]').isVisible(),false);await page.locator('[data-news-filter=all]').click();assert.equal(await page.locator('[data-news-tag]:visible').count(),6);
+ await page.goto(origin+'/?utm_source=linkedin#contacto');const form=page.locator('form');await form.locator('[name=type][value=business]').check();assert.equal(await form.locator('[name=company]').getAttribute('required'),'');assert.equal(await form.locator('[name=role]').getAttribute('required'),'');await form.locator('[name=type][value=individual]').check();assert.equal(await form.locator('[name=company]').getAttribute('required'),null);const payloads=[];await page.route('https://example.test/contact',async route=>{payloads.push(route.request().postDataJSON());await route.fulfill({status:200,contentType:'application/json',body:'{"success":true}'})});await form.evaluate(el=>{el.dataset.endpoint='https://example.test/contact';el.querySelector('[type=submit]').disabled=false});await form.locator('[name=name]').fill('Test Contact');await form.locator('[name=email]').fill('test@example.com');await form.locator('[name=privacy]').check();await form.locator('[type=submit]').click();await page.waitForURL(origin+routes.thanks.es);assert.equal(payloads[0].type,'individual');assert.equal(payloads[0].company,'');assert.equal(payloads[0].utm_source,'linkedin');assert.ok(await page.locator('[data-thanks-heading]').textContent().then(value=>value.includes('Test Contact')));await context.close();
+ const reduced=await browser.newContext({reducedMotion:'reduce'});const rp=await reduced.newPage();await rp.goto(origin+'/');assert.equal(await rp.locator('.csr-hero-art').evaluate(el=>getComputedStyle(el).animationName),'none');report.hero.reducedMotion='static';await reduced.close();assert.deepEqual(errors,[]);await writeFile('/tmp/nuria-editorial-verification.json',JSON.stringify(report,null,2));await writeFile('reports/personal-update/verification.json',JSON.stringify(report,null,2));await writeFile('reports/personal-update/index.html','<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Revisión de la web personal de Núria</title><style>body{font:16px system-ui;color:#071d36;margin:32px;background:#eff4f7}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}img{width:100%;max-height:520px;object-fit:cover;object-position:top;background:white}a{color:inherit}figure{margin:0}h1{max-width:30ch}</style><h1>Web personal de Núria: revisión visual</h1><p>Capturas actuales a 390 y 1440 px. Portadas, sección de Núria, menú y reactor en sus tamaños reales.</p><main>'+captures.map(file=>`<figure><a href="${file}"><img src="${file}" loading="lazy"><figcaption>${file}</figcaption></a></figure>`).join('')+'</main></html>');console.log('PASS: static content, navigation, translations, 301 redirects, responsive, axe, CSR hero automatic animation/reduced motion, reactor, news filters and mocked individual form.');
+}finally{await browser.close()}

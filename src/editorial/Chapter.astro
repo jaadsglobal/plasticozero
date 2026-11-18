@@ -1,0 +1,4 @@
+---
+const {id,label,title,dark=false}=Astro.props;
+---
+<section id={id} class:list={['chapter',{'dark':dark}]} data-reveal><div class="container"><p class="eyebrow">{label}</p>{title&&<h2>{title}</h2>}<slot/></div></section>

@@ -1,0 +1,44 @@
+{
+  "redirects": [
+    "/preguntas-frecuentes",
+    "/preguntas-frecuentes/",
+    "/preguntas-frecuentes.html",
+    "/es/preguntas-frecuentes",
+    "/en/faq",
+    "/en/faq/"
+  ],
+  "pages": [
+    {
+      "lang": "es",
+      "width": 390,
+      "questions": 7,
+      "accordion": "keyboard passed",
+      "footerLink": "passed",
+      "schema": "passed"
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "questions": 7,
+      "accordion": "keyboard passed",
+      "footerLink": "passed",
+      "schema": "passed"
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "questions": 7,
+      "accordion": "keyboard passed",
+      "footerLink": "passed",
+      "schema": "passed"
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "questions": 7,
+      "accordion": "keyboard passed",
+      "footerLink": "passed",
+      "schema": "passed"
+    }
+  ]
+}

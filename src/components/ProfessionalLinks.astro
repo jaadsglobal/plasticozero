@@ -1,0 +1,4 @@
+---
+import {site} from '../config/site';import Icon from './Icon.astro';const {lang}=Astro.props;
+---
+<div class="professional-links"><a href={site.linkedin} target="_blank" rel="noopener noreferrer"><img src="/images/linkedin-original.png" alt="" width="26" height="22" loading="lazy"/>{lang==='es'?'Ver perfil de LinkedIn':'View LinkedIn profile'}<Icon/></a>{site.email&&<a href={`mailto:${site.email}`}>{site.email}</a>}</div>

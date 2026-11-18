@@ -1,0 +1,8 @@
+{
+  "src/editorial/Home.astro": "34cf1c489a80829374c7b7ffda8b0bdcd4509149d51c57bd48ea7d71b1d3e9f4",
+  "src/editorial/Layout.astro": "f5111226ae3ad7d2b7c7bdfa744fcc99e44ca67416477c10a137471bc2d3725a",
+  "src/editorial/global.css": "49a860e3ccc414a03ac2bd5749d448b4a6f7da2f9809c0347c1e847cf5c82365",
+  "src/editorial/Globe.astro": "62beb5aa6b042a547f92ada84689bd367883cbf358d8e3afb20aa773a82ff40b",
+  "src/editorial/content.json": "8412184da3b997950ff0d41a1bd0e2b1fba261b88eea5db89ada8ae959d4e7ac",
+  "src/editorial/PageIntro.astro": "1b8ce585ad442d0e1f21489999edd82ed2a00c8e36cf9f58a43c0d6640e01300"
+}

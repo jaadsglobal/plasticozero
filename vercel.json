@@ -1,0 +1,145 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.(?<domain>.+)"
+        }
+      ],
+      "destination": "https://:domain/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/contacto",
+      "destination": "/#contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/contacto",
+      "destination": "/#contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/en#contacto",
+      "statusCode": 301
+    },
+    {
+      "source": "/preguntas-frecuentes",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/preguntas-frecuentes",
+      "destination": "/#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/faq",
+      "destination": "/en#preguntas",
+      "statusCode": 301
+    },
+    {
+      "source": "/creditos-de-imagenes",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/image-credits",
+      "destination": "/en",
+      "statusCode": 301
+    },
+    {
+      "source": "/es",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/como-funciona",
+      "destination": "/creditos-de-plastico",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/how-it-works",
+      "destination": "/en/plastic-credits",
+      "statusCode": 301
+    },
+    {
+      "source": "/sobre-mi",
+      "destination": "/#quien",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/about",
+      "destination": "/en#quien",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/del-carbono-al-plastico",
+      "destination": "/creditos-de-plastico/particulares",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/del-carbono-al-plastico",
+      "destination": "/en/plastic-credits/individuals",
+      "statusCode": 301
+    },
+    {
+      "source": "/del-carbono-al-plastico",
+      "destination": "/creditos-de-plastico/particulares",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/aviso-legal",
+      "destination": "/aviso-legal",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/privacidad",
+      "destination": "/privacidad",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/cookies",
+      "destination": "/cookies",
+      "statusCode": 301
+    },
+    {
+      "source": "/es/gracias",
+      "destination": "/gracias",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/aviso-legal",
+      "destination": "/en/legal-notice",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/privacidad",
+      "destination": "/en/privacy",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/gracias",
+      "destination": "/en/thank-you",
+      "statusCode": 301
+    }
+  ]
+}

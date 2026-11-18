@@ -1,0 +1,7 @@
+---
+const {src,alt='',sizes='100vw',fill=false}=Astro.props;
+const name=String(src).split('/').pop()?.replace('.webp','');
+const responsive=['waves','ocean','plastic','nuria-cutout'].includes(name||'');
+const widths=name==='nuria-cutout'||name==='plastic'?[480,768,1000]:[480,768,1024,1600];
+---
+<img src={src} alt={alt} sizes={sizes} srcset={responsive?widths.map(width=>`/images/responsive/${name}-${width}.webp ${width}w`).join(','):undefined} width="1200" height="900" loading="lazy" decoding="async" style={fill?'position:absolute;inset:0;width:100%;height:100%;':undefined}/>

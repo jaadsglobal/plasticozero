@@ -1,0 +1,7 @@
+---
+import {getCopy} from '../i18n';import type {Locale} from '../i18n/routes';const {lang}=Astro.props as {lang:Locale};const c=getCopy(lang);
+---
+<section class="cookie-banner" aria-labelledby="cookie-title" data-cookie-banner hidden>
+<div class="container cookie-inner"><div><h2 id="cookie-title">{c.ui.cookieTitle}</h2><p>{c.ui.cookieBody}</p></div><div class="cookie-actions"><button type="button" data-consent="accept">{c.ui.accept}</button><button type="button" data-consent="reject">{c.ui.reject}</button><button type="button" data-consent="configure">{c.ui.configure}</button></div>
+<div class="cookie-options" hidden><label><input type="checkbox" name="analytics" />{c.ui.analytics}</label><label><input type="checkbox" name="ads" />{c.ui.ads}</label><label><input type="checkbox" name="external" />{c.ui.external}</label><button type="button" data-consent="save">{c.ui.save}</button></div><p class="cookie-status" role="status" data-saved-label={c.ui.consentSaved}></p></div>
+</section>

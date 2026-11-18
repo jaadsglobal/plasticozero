@@ -1,0 +1,18 @@
+---
+import '../styles/restore-globals.css';
+import '../styles/hero-trial.css';
+import '../styles/optimization.css';
+import '../styles/responsive.css';
+import '../styles/restoration.css';
+import SEOHead from '../components/SEOHead.astro';import Schema from '../components/Schema.astro';import Header from '../components/Header.astro';import Footer from '../components/Footer.astro';import CookieBanner from '../components/CookieBanner.astro';import FinalCTA from '../components/FinalCTA.astro';
+import {getCopy} from '../i18n';import {routes,type Locale,type PageKey} from '../i18n/routes';import {site} from '../config/site';
+interface Props{lang:Locale;page:PageKey|'notFound'}
+const {lang,page}=Astro.props;const c=getCopy(lang);const conversionPage=page==='contact'||page==='thanks';
+---
+<!doctype html><html lang={lang}><head><SEOHead lang={lang} page={page}/><Schema lang={lang} page={page}/></head>
+<body data-lang={lang} data-page={page} data-gtm={site.gtm}>
+<Header lang={lang} page={page}/><main id="contenido"><slot />{!conversionPage&&page!=='notFound'&&page!=='home'&&page!=='journey'&&<FinalCTA lang={lang}/>}</main>
+<Footer lang={lang} compact={page==='contact'}/><CookieBanner lang={lang}/>
+{false&&<aside class="mobile-booking"><a class="button" href={routes.contact[lang]}>{c.ui.book}<span aria-hidden="true">↗</span></a></aside>}
+<script>import '../scripts/client';</script>
+</body></html>

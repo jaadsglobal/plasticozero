@@ -1,0 +1,165 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "width": 360,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en",
+      "width": 360,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 360,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 360,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en",
+      "width": 390,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 390,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 390,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en",
+      "width": 768,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 768,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 768,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en",
+      "width": 1024,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 1024,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 1024,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en",
+      "width": 1440,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 1440,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 1440,
+      "button": "removed",
+      "motion": "automatic",
+      "header": "no overlaps",
+      "menu": "passed"
+    }
+  ],
+  "reducedMotion": "respected, including live changes"
+}

@@ -1,0 +1,13 @@
+---
+import {getSections} from '../i18n/sections';
+import type {Locale,PageKey} from '../i18n/routes';
+import Icon from './Icon.astro';
+const {lang,page}=Astro.props as {lang:Locale;page:PageKey};
+const sections=getSections(page,lang);
+---
+<nav class="section-navigation" aria-label={lang==='es'?'Secciones de esta página':'Sections on this page'}>
+ <div class="container"><details class="section-navigation-details">
+  <summary>{lang==='es'?'Secciones de esta página':'Sections on this page'}<Icon name="down" size={18}/></summary>
+  <ul class="page-section-links">{sections.map(section=><li><a href={'#'+section.id} data-section-link>{section.label}<Icon size={16}/></a></li>)}</ul>
+ </details></div>
+</nav>

@@ -1,0 +1,4 @@
+---
+import es from '../i18n/journey-es.json';import en from '../i18n/journey-en.json';const {lines,lang}=Astro.props as {lines:string[];lang:'es'|'en'};const d:Record<string,string>=lang==='en'?en:es;
+---
+{lines.map(line=><p>{d[line]||line}</p>)}

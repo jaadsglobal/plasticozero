@@ -6,3 +6,6 @@ out/
 *.tsbuildinfo
 .DS_Store
 .openai/*.tar.gz
+
+dist/
+.astro/

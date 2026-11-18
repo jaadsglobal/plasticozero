@@ -1,0 +1,5 @@
+---
+import Eyebrow from './Eyebrow.astro';
+const {number,label,description}=Astro.props;
+---
+<div class="section-head"><div><Eyebrow>{number} / {label}</Eyebrow><h2><slot/></h2></div>{description&&<p class="section-description">{description}</p>}</div>

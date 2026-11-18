@@ -1,0 +1,62 @@
+[
+  {
+    "key": "csr",
+    "label": "CSR",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-65ceb368-bb98-43b1-9c9b-348f30dd32a7.png",
+    "png": "public/images/brand/csr/badge.png",
+    "web": "public/images/brand/csr/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly 'CSR'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text 'CSR', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  },
+  {
+    "key": "csr21",
+    "label": "21",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr21.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-14f4cccd-a85b-45e1-ad7f-e33fdd48e6fd.png",
+    "png": "public/images/brand/csr21/badge.png",
+    "web": "public/images/brand/csr21/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '21'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '21', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  },
+  {
+    "key": "csr22",
+    "label": "22",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr22.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-f0c070fe-325b-41c5-b792-947b8cf955c6.png",
+    "png": "public/images/brand/csr22/badge.png",
+    "web": "public/images/brand/csr22/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '22'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '22', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  },
+  {
+    "key": "csr23",
+    "label": "23",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr23.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-138eb74a-3345-48fc-8f24-3a374594c98b.png",
+    "png": "public/images/brand/csr23/badge.png",
+    "web": "public/images/brand/csr23/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '23'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '23', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  },
+  {
+    "key": "csr24",
+    "label": "24",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr24.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-bbb68dd4-d234-4ff5-94bc-49ac9f441087.png",
+    "png": "public/images/brand/csr24/badge.png",
+    "web": "public/images/brand/csr24/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '24'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '24', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  },
+  {
+    "key": "csr25",
+    "label": "25",
+    "original": "/Users/juanguillermomarquezperez/Downloads/image_csr25.png",
+    "generated": "/Users/juanguillermomarquezperez/.codex/generated_images/01a1e386-b03e-76e0-b8b0-ce9257afbace/exec-32c3d6bb-e097-4b4b-b33c-1519427150dc.png",
+    "png": "public/images/brand/csr25/badge.png",
+    "web": "public/images/brand/csr25/badge-small.webp",
+    "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '25'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '25', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+    "mode": "built-in image_gen"
+  }
+]

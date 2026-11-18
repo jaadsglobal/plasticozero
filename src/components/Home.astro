@@ -1,0 +1,142 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Hero from './Hero.astro';import PageSections from './PageSections.astro';import LegacyImage from './LegacyImage.astro';import CarbonChart from './CarbonChart.astro';import ContactForm from './ContactForm.astro';import ProfessionalLinks from './ProfessionalLinks.astro';import Eyebrow from './Eyebrow.astro';import Icon from './Icon.astro';import Button from './ReferenceButton.astro';import SectionHead from './ReferenceSectionHead.astro';
+import {routes,type Locale} from '../i18n/routes';import es from '../i18n/journey-es.json';import en from '../i18n/journey-en.json';import {site} from '../config/site';
+const {lang}=Astro.props as {lang:Locale};const dictionary:Record<string,string>=lang==='es'?es:en;const t=(key:string)=>dictionary[key]||key;
+const pillars = [
+  { icon: 'waves', title: t("Medir"), text: t("Saber cuántos kilos de plástico mueve tu organización al año.") },
+  { icon: 'recycle', title: t("Actuar"), text: t("Financiar la retirada y el reciclaje de esa cantidad.") },
+  { icon: 'fingerprint', title: t("Demostrar"), text: t("Un certificado auditado que puedes incluir en tu información de sostenibilidad.") },
+];
+const credits = [
+  { icon: 'waves', title: t("100 g por crédito"), text: t("Cada crédito corresponde a 100 g de plástico retirado y reciclado.") },
+  { icon: 'check', title: t("10 créditos por kilo"), text: t("Diez créditos corresponden a un kilo de plástico retirado y reciclado.") },
+  { icon: 'building', title: t("Registro a tu nombre"), text: t("Asignar los créditos a nombre de tu organización evita que otra organización contabilice esa misma cantidad.") },
+];
+const steps = [
+  { icon: 'recycle', title: t("Calculamos tu huella"), text: t("En una llamada de 15 minutos estimamos cuántos kilos de plástico mueve tu organización al año.") },
+  { icon: 'factory', title: t("Te preparo la propuesta"), text: t("Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.") },
+  { icon: 'scan', title: t("Se retira y se recicla"), text: t("Corsair Group retira y recicla esa cantidad de plástico, y los créditos se asignan a tu organización.") },
+  { icon: 'check', title: t("Recibes tu certificado"), text: t("Con los kilos retirados y reciclados y la verificación independiente, para tu información de sostenibilidad.") },
+];
+const audiences = [
+  { icon: 'building', title: t("Empresas"), text: t("Producto envasado, hostelería, comercio electrónico, servicios y despachos profesionales: un dato verificable para clientes y memoria de sostenibilidad.") },
+  { icon: 'factory', title: t("Fundaciones"), text: t("Un indicador concreto para memorias anuales, financiadores y patronato.") },
+  { icon: 'scan', title: t("Responsables ESG"), text: t("Kilos certificados y documentación auditada para tu informe.") },
+  { icon: 'users', title: t("Asociaciones"), text: t("Para eventos, campañas y actividades que generan plástico.") },
+];
+const documents = [
+  { icon: 'building', title: t("Reciclaje industrial"), text: t("Operaciones de reciclaje en Tailandia desde 2020, con sede en Bangkok."), href: 'https://corsairgroup.com/', label: t("Web institucional de Corsair Group") },
+  { icon: 'file', title: t("Acuerdo con Shell"), text: t("Acuerdo de suministro con Shell Chemicals Europe, anunciado en septiembre de 2024."), href: 'https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812', label: t("Nota de prensa del acuerdo con Shell") },
+  { icon: 'check', title: t("Certificación y auditoría"), text: t("Certificación ISCC de trazabilidad. Verificación del programa CSR por Control Union."), href: '', label: '' },
+];
+
+const faqs = [
+  { q: '¿Qué es Corsair Group?', a: 'Una empresa de reciclaje que convierte residuos plásticos en aceite de pirólisis, materia prima para fabricar plástico nuevo. Desarrolla operaciones de reciclaje en Tailandia y tiene certificación ISCC.' },
+  { q: '¿Qué son los créditos de plástico CSR26?', a: 'Cada crédito corresponde a 100 g de plástico retirado y reciclado (10 créditos por kilo). Cuando los créditos se asignan de forma definitiva a tu organización, esa cantidad queda registrada a tu nombre y ninguna otra organización puede contabilizarla.' },
+  { q: '¿Cómo se relacionan con la recuperación de plástico?', a: 'Los créditos se generan después de que el plástico se haya reciclado. Las cantidades las verifica Control Union, una certificadora independiente, según el estándar CPRS del programa.' },
+  { q: '¿Qué organizaciones pueden solicitar información?', a: 'Empresas, fundaciones, asociaciones, despachos profesionales, autónomos y particulares pueden solicitar información. No es un producto de inversión.' },
+  { q: '¿Los créditos CSR26 son una inversión financiera?', a: 'No. Los ofrezco como un servicio ambiental para organizaciones: financiar la retirada y el reciclaje de una cantidad concreta de plástico. Una vez asignados a tu organización, los créditos quedan retirados de forma definitiva y no pueden venderse ni transferirse. No deben adquirirse con expectativa de rentabilidad.' },
+  { q: '¿Comprar créditos garantiza la neutralidad plástica?', a: 'No automáticamente. El certificado acredita los kilos retirados y reciclados a nombre de tu organización. Lo que comuniquéis debe ser concreto y verificable; te oriento con ejemplos, y la versión final conviene revisarla con vuestro asesor.' },
+  { q: '¿Cómo puedo hablar con Núria?', a: 'Reserva 15 minutos en el calendario o escríbeme desde el formulario. Respondo en menos de 24 horas laborables. También puedes escribirme por LinkedIn.' },
+];
+const localizedFaqs=faqs.map(faq=>({q:t(faq.q),a:t(faq.a)}));
+---
+<Layout lang={lang} page="home">
+      <Hero lang={lang}/><PageSections lang={lang} page="home"/>
+
+      <section id="proyecto" class="section project project-overview" aria-labelledby="project-title">
+        <div class="container">
+          <div class="project-layout">
+            <div class="project-copy">
+              <Eyebrow>{t("01 / Quién recicla el plástico")}</Eyebrow>
+              <h2 id="project-title">{t("Corsair Group.")}<br />{t("Reciclaje industrial de plástico")}<span class="accent">.</span></h2>
+              <p>{t("Corsair Group convierte")} <strong>{t("residuos plásticos")}</strong> {t("en")} <strong>{t("aceite de pirólisis")}</strong>{t(", una materia prima que la industria petroquímica usa para fabricar plástico nuevo.")}</p>
+              <p>{t("Reciclaje en Tailandia desde 2020, con sede en Bangkok. ·")} <a href="https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812" target="_blank" rel="noopener noreferrer">{t("Acuerdo de suministro con Shell Chemicals Europe (septiembre de 2024)")}</a>.</p>
+              <p>{t("Certificación ISCC de trazabilidad. · Verificación de cantidades por Control Union dentro del programa CSR.")}</p>
+              <a href="https://corsairgroup.com" class="text-link" target="_blank" rel="noopener noreferrer">{t("Visitar la web oficial")} <Icon name="arrow" size={18} /><span class="sr-only"> {t("(web oficial, se abre en otra pestaña)")}</span></a>
+              <span class="source-note">{t("Fuentes: web de Corsair Group y nota de prensa del acuerdo con Shell · octubre de 2026.")}</span>
+            </div>
+            <figure class="challenge-image project-photo">
+              <LegacyImage src="/images/plastic.webp" alt={t("Personas recogiendo residuos en una playa")} fill sizes="(max-width: 1023px) calc(100vw - 40px), (max-width: 1312px) calc((100vw - 128px) / 2), 592px" />
+              <div class="image-label"><span class="tiny-dot" /> {t("RECUPERACIÓN DE RESIDUOS PLÁSTICOS")}</div>
+              <figcaption>{t("Fotografía ilustrativa · no corresponde a una actuación de Corsair.")}</figcaption>
+            </figure>
+          </div>
+          <div class="project-pillars">{pillars.map((item, index) => <article><div><Icon name={item.icon} size={25} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+        </div>
+      </section>
+
+      <section id="nuria" class="section about about-optimized" aria-labelledby="nuria-title">
+        <div class="container about-layout">
+          <figure class="portrait-panel">
+            <LegacyImage src="/images/ocean.webp" alt="" fill sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 540px, (max-width: 1312px) calc((100vw - 128px) / 2), 592px" />
+            <div class="portrait-overlay" />
+            <div class="portrait-person"><LegacyImage src="/images/nuria-cutout.webp" alt={t("Núria Gelabert sonriendo y aplaudiendo")} fill sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1023px) 540px, (max-width: 1312px) calc((100vw - 128px) / 2), 592px" /></div>
+            <figcaption class="portrait-identity"><strong>{t("Núria Gelabert")}</strong><span>{t("Senior Coordinator | Corsair Group")}</span></figcaption>
+          </figure>
+          <div class="about-copy">
+            <Eyebrow>{t("02 / Sobre Núria")}</Eyebrow>
+            <h2 id="nuria-title">{t("Conoce a Núria Gelabert.")}<br /><em>{t("Tu contacto en Barcelona.")}</em></h2>
+            <p class="about-role">{t("Senior Coordinator")} <span>|</span> {t("Corsair Group")}</p>
+            <p>{t("Soy Núria Gelabert, Senior Coordinator en Corsair Group.")}</p>
+            <p>{t("Llevo 28 años conectando empresarios en Barcelona y Girona.")}</p>
+            <p>{t("Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR26.")}</p>
+            <p>{t("Mi trabajo es darte la información clara y documentada para que decidas con criterio, sin presión.")}</p>
+            <div class="about-actions"><Button>{t("Reserva 15 minutos")}</Button><ProfessionalLinks lang={lang}/></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="csr26" class="section credits-section" aria-labelledby="credits-title">
+        <div class="container">
+          <SectionHead number="03" label={t("Comprender CSR26")} description={t("Cada crédito corresponde a 100 g de plástico retirado y reciclado (10 créditos por kilo).")}><span id="credits-title">{t("¿Qué son los créditos de plástico CSR26?")}</span></SectionHead>
+          <p class="credits-intro">{t("Al asignar los créditos")} <strong>{t("a nombre de tu organización")}</strong>{t(", esa cantidad queda registrada y se evita que otra organización la contabilice de nuevo.")}</p>
+          <div class="credit-grid">{credits.map((item, index) => <article class="credit-card"><div class="credit-card-top"><Icon name={item.icon} size={27} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{item.title}</h3><p>{item.text}</p></article>)}</div>
+          <p class="narrative-page-link"><a class="text-link" href={routes.journey[lang]}>{t("Del carbono al plástico.")} <Icon name="arrow" size={18} aria-hidden="true" /></a></p>
+          <div class="credit-bottom"><Button>{t("Reserva 15 minutos")}</Button><p><Icon name="info" size={19} aria-hidden="true" /><span>{t("La adquisición de créditos no implica automáticamente neutralidad plástica ni cumplimiento de obligaciones ambientales.")}</span></p></div>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="section process process-optimized" aria-labelledby="process-title">
+        <div class="container">
+          <SectionHead number="04" label={t("Cómo funciona")} description={t("Sin compromiso hasta que tengas todos los datos.")}><span id="process-title">{t("Cuatro pasos,")}<br />{t("de la llamada al certificado.")}</span></SectionHead>
+          <ol class="steps">{steps.map((step, index) => <li class="step"><div class="step-top"><span>0{index + 1}</span><Icon name={step.icon} size={25} aria-hidden="true" /></div><div class="step-line" aria-hidden="true"><span /></div><h3>{step.title}</h3><p>{step.text}</p></li>)}</ol>
+          <div class="process-bottom"><p><Icon name="check" size={20} aria-hidden="true" /><span>{t("Cada afirmación ambiental necesita documentación que la respalde.")}</span></p><a href={'#contacto'} class="text-link" data-cta={t("Reserva 15 minutos")}>{t("Reserva 15 minutos")} <Icon name="arrow" size={18} /></a></div>
+          <p class="fine-print">{t("El certificado indica los kilos retirados y reciclados a nombre de tu organización.")}</p>
+        </div>
+      </section>
+
+      <section id="organizaciones" class="section audiences audiences-optimized" aria-labelledby="audience-title">
+        <div class="container">
+          <SectionHead number="05" label={t("A quién nos dirigimos")}><span id="audience-title">{t("Un dato verificable")}<br />{t("para tu organización.")}</span></SectionHead>
+          <div class="audience-grid">{audiences.map((audience, index) => <a href="#contacto" class="audience-card" data-cta={`${t("Escribir a Núria")}: ${audience.title}`}><div class="audience-card-top"><Icon name={audience.icon} size={28} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{audience.title}</h3><p>{audience.text}</p><span class="card-arrow" aria-hidden="true"><Icon name="arrow" size={21} /></span></a>)}</div>
+          <div class="section-action"><Button secondary>{t("Reserva 15 minutos")}</Button></div>
+        </div>
+      </section>
+
+      <section id="transparencia" class="section documentation" aria-labelledby="documentation-title">
+        <div class="container">
+          <div class="section-head"><div><Eyebrow light>{t("06 / Información y transparencia")}</Eyebrow><h2 id="documentation-title">{t("Información clara para tomar")}<br />{t("decisiones con criterio.")}</h2></div><p class="section-description">{t("Corsair Group realiza el reciclaje industrial. Estos documentos permiten contrastar su actividad, el acuerdo de suministro y la trazabilidad.")}</p></div>
+          <p class="documentation-intro">{t("Reciclaje industrial, trazabilidad y")} <strong>{t("verificación independiente")}</strong>{t(": las pruebas que respaldan el servicio.")}</p>
+          <div class="document-grid">{documents.map((doc, index) => <article class="document-card"><div class="document-card-top"><Icon name={doc.icon} size={26} aria-hidden="true" /><span>0{index + 1}</span></div><h3>{doc.title}</h3><p>{doc.text}</p>{doc.href ? <><span class="document-source">{doc.label}</span><a class="document-link" href={doc.href} target="_blank" rel="noopener noreferrer">{t("Consultar documentación")} <Icon name="arrow" size={17} aria-hidden="true" /><span class="sr-only">: {doc.title} {t("(se abre en otra pestaña)")}</span></a></> : null}</article>)}</div>
+          <p class="documentation-note">{t("La certificación ISCC y la verificación por Control Union se describen en la")} <a href="https://corsairgroup.com/csr-plastic-credit/" target="_blank" rel="noopener noreferrer">{t("web oficial")} <Icon name="arrow" size={13} class="inline" aria-hidden="true" /><span class="sr-only"> {t("(se abre en otra pestaña)")}</span></a>{t(". El acuerdo con Shell Chemicals Europe se anunció en septiembre de 2024.")}</p>
+        </div>
+      </section>
+
+      <CarbonChart lang={lang}/>
+
+      <section id="preguntas" class="section faq" aria-labelledby="faq-title">
+        <div class="container faq-layout">
+          <div><Eyebrow>{t("07 / Preguntas frecuentes")}</Eyebrow><h2 id="faq-title">{t("Preguntas importantes.")}<br />{t("Respuestas claras.")}</h2><p>{t("Consulta cómo se retira y recicla el plástico, qué acredita el certificado y cómo hablar con Núria.")}</p><a href="#contacto" class="text-link" data-cta={t("Escribir a Núria")}>{t("Escribir a Núria")} <Icon name="arrow" size={18} /></a></div>
+          <div class="faq-list">{localizedFaqs.map((faq, index) => <details><summary><span class="faq-number">0{index + 1}</span><span>{faq.q}</span><span class="faq-toggle" aria-hidden="true">+</span></summary><p>{faq.a}</p></details>)}</div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact contact-optimized" aria-labelledby="contact-title">
+        <div class="container contact-layout">
+          <div class="contact-copy"><Eyebrow>{t("08 / Contacto")}</Eyebrow><h2 id="contact-title">{t("El siguiente paso:")}<br />{t("saber cuánto plástico mueves.")}</h2><p>{t("Reserva 15 minutos y lo calculamos juntos.")}</p><p>{t("En la llamada calculamos tu huella plástica y te explico, con documentación, qué recibirías. Sin presión.")}</p><div class="contact-detail"><Icon name="message" size={23} aria-hidden="true" /><div><strong>{t("15 minutos. Una cifra clara.")}</strong><p>{t("Mi trabajo es que tengas un dato claro, con sus pruebas, antes de decidir.")}</p></div></div><p class="contact-signature">{t("Núria Gelabert")}<span>{t("Senior Coordinator | Corsair Group")}</span></p>{site.calendar && <p class="calendar-hint">{t("Reserva 15 minutos en el calendario de Núria.")}</p>}</div>
+          <ContactForm lang={lang}/>
+        </div>
+      </section>
+</Layout>

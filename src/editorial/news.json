@@ -1,0 +1,44 @@
+[
+  {
+    "id": "industry",
+    "es": "proceso-industrial-corsair",
+    "en": "corsair-industrial-process",
+    "tagKey": "industry",
+    "cover": 0
+  },
+  {
+    "id": "traceability",
+    "es": "trazabilidad-documentos-creditos-plastico",
+    "en": "plastic-credit-traceability-documents",
+    "tagKey": "transparency",
+    "cover": 1
+  },
+  {
+    "id": "checklist",
+    "es": "siete-preguntas-creditos-plastico",
+    "en": "seven-questions-plastic-credits",
+    "tagKey": "guides",
+    "cover": 2
+  },
+  {
+    "id": "businesses",
+    "es": "preparar-iniciativa-plastico-empresa",
+    "en": "preparing-business-plastic-initiative",
+    "tagKey": "guides",
+    "cover": 3
+  },
+  {
+    "id": "shell",
+    "es": "acuerdo-corsair-shell",
+    "en": "corsair-shell-agreement",
+    "tagKey": "industry",
+    "cover": 4
+  },
+  {
+    "id": "claims",
+    "es": "directiva-2024-825-afirmaciones-ambientales",
+    "en": "directive-2024-825-environmental-claims",
+    "tagKey": "regulation",
+    "cover": 5
+  }
+]

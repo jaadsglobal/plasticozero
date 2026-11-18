@@ -1,0 +1,10 @@
+---
+const {step=0}=Astro.props as {step?:number};
+---
+<svg viewBox="0 0 280 180" aria-hidden="true" class="process-step-visual"><g fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+{step===0&&<><path d="M25 135h230M40 130V90h120v40m0-35h35l28 25v15m-37-40v25h37M55 75l18-32 48 14-17 32z"/><circle cx="77" cy="135" r="16" fill="var(--sand)"/><circle cx="190" cy="135" r="16" fill="var(--sand)"/><path d="m75 60 14 5m5 0 12 4M47 101h94m-94 10h94" stroke="var(--green)"/><path d="m194 36 13 10-13 10m-38-10h51" stroke="var(--blue)"/></>}
+{step===1&&<><path d="M25 126h230m-212-15h194v15H43zm15 16-10 30m172-30 10 30M90 111V86h27v25m40 0V78h30v33"/><path d="m74 47 18-12 21 16-18 16zM146 44l31-9 17 25-30 10zM206 70l17-16 18 10-16 18z" fill="var(--sage)"/><path d="m43 59 11 12 22-27m44 18 11 12 22-27" stroke="var(--green)"/></>}
+{step===2&&<><path d="M74 67h139a35 35 0 0 1 0 70H74z" fill="var(--sand)"/><ellipse cx="74" cy="102" rx="25" ry="35" fill="var(--white)"/><path d="M65 94h18v18H65m42-45v70m25-70v70m38-70v70m25-70v70M99 137v16m104-16v16m-49-86V39h74v28"/><path d="m119 153 9-13 9 13m13 0 9-13 9 13m13 0 9-13 9 13" stroke="var(--blue)"/></>}
+{step===3&&<><path d="M70 62v78c0 23 74 23 74 0V62" fill="var(--sand)"/><ellipse cx="107" cy="62" rx="37" ry="15" fill="var(--white)"/><path d="M95 45V25h111v40m-112 36h27m-27 10h27"/><path d="M205 68c-6 11-24 31-24 46a24 24 0 0 0 48 0c0-15-18-35-24-46z" fill="var(--sage)"/><path d="M193 111q-5 15 7 19" stroke="var(--green)"/></>}
+{step===4&&<><path d="M73 23h105l24 26v106H73z" fill="var(--white)"/><path d="M178 23v26h24M94 62h78m-78 15h78m-78 15h53m-53 37h37"/><circle cx="179" cy="124" r="29" fill="var(--sage)"/><path d="m166 124 9 9 18-21" stroke="var(--green)" stroke-width="3"/></>}
+</g></svg>

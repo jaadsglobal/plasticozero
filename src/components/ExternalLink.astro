@@ -1,0 +1,4 @@
+---
+import es from '../i18n/journey-es.json';import en from '../i18n/journey-en.json';const {href,label,lang}=Astro.props;const d:Record<string,string>=lang==='en'?en:es;
+---
+<a class="text-link" href={href} target="_blank" rel="noopener noreferrer">{d[label]}<span class="sr-only"> {d['(se abre en otra pestaña)']}</span></a>

@@ -1,0 +1,28 @@
+---
+import {programmeMedia} from '../config';
+import type {Locale} from './routes';
+const {lang,imageSrc='',imageAlt=''}=Astro.props as {lang:Locale;imageSrc?:string;imageAlt?:string};const es=lang==='es';
+---
+<figure class="industrial-media" data-industrial-media data-media-kind={programmeMedia.processVideo?'video':imageSrc?'photograph':'original-illustration'}>
+{programmeMedia.processVideo?<video controls playsinline preload="metadata" poster={programmeMedia.processPoster||undefined} aria-label={es?'Cómo funciona Corsair: el proceso de reciclaje de plástico':'How Corsair works: the plastic recycling process'}><source src={programmeMedia.processVideo} type="video/mp4"/>{es?'Tu navegador no admite este vídeo.':'Your browser does not support this video.'}<a href={programmeMedia.processVideo}>{es?'Ver vídeo':'Watch video'}</a></video>:imageSrc?<img src={imageSrc} alt={imageAlt} width="1400" height="700" loading="lazy" decoding="async"/>:<svg viewBox="0 0 1200 580" role="img" aria-label={es?'Ilustración conceptual propia de una línea de reciclaje: material preparado, reactor, refrigeración y almacenamiento de aceite':'Original conceptual illustration of a recycling line: prepared material, reactor, cooling and oil storage'}>
+<defs><linearGradient id="factory-floor" x2="0" y2="1"><stop stop-color="var(--sand)"/><stop offset="1" stop-color="var(--white)"/></linearGradient><linearGradient id="factory-steel" x2="0" y2="1"><stop stop-color="var(--white)"/><stop offset=".5" stop-color="var(--sand)"/><stop offset="1" stop-color="var(--line)"/></linearGradient><pattern id="factory-grid" width="40" height="24" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)"><path d="M0 24V0h40" fill="none" stroke="var(--line)" stroke-width=".6"/></pattern></defs>
+<rect width="1200" height="580" fill="var(--sand)"/><path d="m0 390 430-160 770 190v160H0z" fill="url(#factory-floor)"/><path d="M0 400h1200v180H0z" fill="url(#factory-grid)"/>
+<g fill="none" stroke="var(--line)" stroke-width="2"><path d="M250 343V151l330-62 371 87v218M250 151l370 86 331-61M620 237v224M250 151l370 310M580 89v283M951 176 620 461"/><path d="M250 205l370 86 331-61M250 260l370 86 331-61"/></g>
+<g stroke="var(--navy)" stroke-width="1.6" stroke-linejoin="round">
+<g fill="var(--sage)">{[0,1,2].map(i=><g transform={`translate(${65+i*47} ${365-i*9})`}><path d="m0 0 36-12 36 14-36 13zM0 0v48l36 14V15m36-13v47L36 62"/><path d="m8 12 9 3m12-9 9 3m8 18 14-4M9 32l15 5m20 11 14-5" fill="none" stroke="var(--green)"/></g>)}</g>
+<path d="m194 391 100-139 28 14-100 139z" fill="var(--line)"/><path d="m198 388 98-135m-72 147 98-135" fill="none"/><path d="m279 240 45-13 32 17-45 15zM279 240l13 46 24 11 40-53" fill="var(--sage)"/>
+<path d="m330 309 208-49 102 29v105l-208 48-102-30z" fill="url(#factory-steel)"/><path d="m330 309 102 29 208-49M432 338v104" fill="none"/><path d="M356 405v35l20 5v-35m192-17v35l20-5v-35" fill="var(--navy)"/>
+<path d="m350 300 200-45c34-7 70 26 72 59 3 27-8 46-27 51l-200 45z" fill="url(#factory-steel)"/>
+<ellipse cx="371" cy="354" rx="36" ry="57" transform="rotate(-19 371 354)" fill="var(--white)"/><ellipse cx="371" cy="354" rx="26" ry="45" transform="rotate(-19 371 354)" fill="var(--sand)"/><path d="m361 343 20-4 7 26-20 4z" fill="var(--line)"/>
+<g fill="none">{[0,1,2,3,4].map(i=><path d={`M${403+i*37} ${288-i*8}q42 14 41 103`}/>)}<path d="m422 295-6-60 175-41 21 87m-16-74 145 33v94m-277-66 11 68m-5-104 112-27" stroke="var(--blue)" stroke-width="4"/></g>
+<g fill="var(--navy)">{[0,1,2].map(i=><path d={`m${445+i*45} ${390-i*10} 0 15 14-3v-15z`}/>)}</g>
+<path d="m672 282 94-22 91 23v112l-94 23-91-24z" fill="url(#factory-steel)"/><path d="m672 282 91 23 94-22M763 305v113" fill="none"/>
+<g stroke="var(--blue)" fill="none" stroke-width="2.5"><path d="m689 285 56 13m-56 0 56 13m-56 0 56 13m-56 0 56 13m-56 0 56 13m-56 0 56 13m-56 0 56 13M857 335h58v-63h94v70m-176 46h61v40h55"/><path d="M746 238v-71h198v110" stroke-dasharray="6 5"/></g>
+<g fill="url(#factory-steel)"><path d="M936 340v103c0 23 73 23 73 0V340"/><ellipse cx="972" cy="340" rx="36.5" ry="15"/><path d="M1030 365v90c0 22 73 22 73 0v-90"/><ellipse cx="1066" cy="365" rx="36.5" ry="15"/></g>
+<path d="M972 322v-44h95v69" fill="none" stroke="var(--blue)" stroke-width="3"/>
+<g fill="none" stroke="var(--green)" stroke-width="2"><path d="M954 383h36m-36 8h36m57 14h36m-36 8h36"/></g>
+<path d="m1033 211 57 10 1 76-57-11z" fill="var(--white)"/><path d="m1044 234 33 6m-33 9 33 6m-33 9 19 4" fill="none"/><circle cx="1101" cy="290" r="17" fill="var(--green)"/><path d="m1094 290 5 5 10-11" fill="none" stroke="var(--white)" stroke-width="3"/>
+</g><g fill="var(--blue)"><circle cx="294" cy="251" r="5"/><circle cx="477" cy="332" r="5"/><circle cx="763" cy="349" r="5"/><circle cx="974" cy="406" r="5"/></g>
+</svg>}
+<figcaption><span class="eyebrow">{es?'DEL MATERIAL AL REGISTRO':'FROM MATERIAL TO RECORD'}</span><span>{imageSrc&&!programmeMedia.processVideo?imageAlt:(es?'Recogida · preparación · pirólisis · aceite · documentación':'Collection · preparation · pyrolysis · oil · documentation')}</span></figcaption>
+</figure>

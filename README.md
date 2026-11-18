@@ -1,99 +1,61 @@
-# Núria Gelabert · Recuperación de plástico
+# Núria Gelabert · CSR
 
-Landing completa en español de España con Next.js App Router, TypeScript, Tailwind CSS 4 y componentes de servidor. Exportación estática para Sites u otro alojamiento estático. Los componentes interactivos se limitan al menú, formulario, preferencias y enlaces con analítica preparada.
+Web editorial bilingüe en Astro con HTML estático. Se implementa el brief de noviembre de 2026 y se conserva la paleta azul marino, blanca, verde y azul existente, por indicación posterior de la usuaria. No se ha hecho commit ni despliegue.
 
-## Desarrollo y validación
+## Local
 
 ```sh
-npm ci
-npm run dev -- --port 3137
-npm run typecheck
+npm install
 npm run build
+npm start
 ```
 
-El resultado de producción se genera en `out/`. `npm start` sirve ese resultado en `http://127.0.0.1:3137`. Es una vista local; no sustituye el alojamiento de producción. `PORT` permite cambiar el puerto.
+Abrir http://127.0.0.1:3137/. La raíz sirve español; `/en` sirve inglés. No hay detección automática que cambie estas URL. `npm run dev` ofrece recarga durante el desarrollo en el mismo puerto; detener primero la vista de producción si está activa.
 
-Con el servidor local activo, `npm run verify` comprueba la navegación, enlaces internos, formulario sin transmisión de datos, privacidad sin premarcar, consentimiento opcional, metadatos, rutas legales, ausencia de desbordamientos y reglas automáticas WCAG A/AA con axe a 1440, 1024, 768, 390 y 320 px. En macOS utiliza Chrome instalado. En otros sistemas se utiliza el navegador de Playwright; se puede configurar `CHROME_EXECUTABLE`. Las capturas de revisión se escriben en `/tmp/`.
+## Archivos actuales
 
-Las comprobaciones automáticas no equivalen a una certificación WCAG ni sustituyen una revisión con tecnologías de asistencia. No se ha realizado una auditoría legal ni una medición de campo de Core Web Vitals.
+- `src/editorial/routes.ts`: equivalencias de idioma, incluidas guías y noticias anidadas.
+- `src/editorial/content.json`: textos bilingües del documento. `copy.ts`: metadatos, etiquetas y formato.
+- `src/editorial/Home.astro`, `Detail.astro` y `Layout.astro`: composición, páginas, menús, SEO y datos estructurados.
+- `src/editorial/global.css`: estilos y tokens de la paleta conservada. Fraunces e Inter se sirven desde archivos woff2 locales.
+- `Globe.astro`, `Reactor.astro`, `Scopes.astro`: ilustraciones originales. `interactions.ts`: COBE 2, pausa persistente, teclado/arrastre, puntos del reactor y filtros de noticias.
+- El globo carga COBE mediante importación diferida y `requestIdleCallback` cuando al menos el 30% de su área entra en pantalla. Sin WebGL, sin JavaScript o con movimiento reducido conserva el SVG estático.
+- `src/content/news/{es,en}/*.md`: noticia original con fuente citada y su versión inglesa. La plantilla de página usa sus metadatos y contenido estático.
+- `src/config.ts`: configuración central; `src/config/site.ts` conserva compatibilidad con componentes reutilizados.
+- `src/components/ContactForm.astro`, `CookieBanner.astro`, `src/scripts/client.ts`: formulario, atribución, consentimiento e integraciones conservadas. El aviso de cookies no aparece automáticamente; puede abrirse desde el pie. Las tecnologías opcionales permanecen bloqueadas sin consentimiento.
+- `archive/astro-before-editorial/` y `archive/next-site/`: referencias previas, excluidas de las páginas generadas. No se reutilizan los textos antiguos de Tentoni en la web actual.
 
-## Configuración
+## Datos pendientes
 
-Copiar `.env.example` a `.env.local` y completar únicamente datos reales. Las variables `NEXT_PUBLIC_*` se incorporan al compilar: volver a ejecutar el build tras cambiarlas.
+Dominio definitivo, email, teléfono si procede, relación profesional con Corsair, datos legales, endpoint del formulario, calendario y GTM. Se configuran con `.env` y se validan en `src/config.ts`; los valores sin confirmar no se inventan. El formulario permanece desactivado hasta configurar un endpoint real. La reserva embebida necesita una URL real de calendario.
 
-- `NEXT_PUBLIC_SITE_URL`: origen HTTPS definitivo para canonical, sitemap y Open Graph.
-- `NEXT_PUBLIC_LINKEDIN_URL`: perfil profesional autorizado. Por defecto usa https://www.linkedin.com/in/nuria-gelabert/.
-- `NEXT_PUBLIC_CONTACT_EMAIL`: correo real. Vacío no crea enlaces ficticios.
-- `NEXT_PUBLIC_BOOKING_URL`: calendario autorizado. Vacío mantiene los CTA en el formulario.
-- `NEXT_PUBLIC_INDEXABLE`: `false` por defecto; genera `noindex, nofollow` y robots bloqueado. Cambiar a `true` solo tras la revisión editorial y legal.
+La interpretación del año de la marca CSR26 no se publica como hecho verificado: el párrafo pendiente se omite y se conserva la equivalencia documentada 1 kg = 10 CSR. Las fuentes contrastadas y límites de la revisión están en `source-assets/content/verification-notes.md`.
 
-`.openai/hosting.json` conserva la identidad del Site y declara `out` como contenido estático. La vista inicial es privada.
+## SEO y alojamiento
 
-## Contenido pendiente de entrega o aprobación
+Español sin prefijo; inglés con `/en`; sin barra final salvo `/`; sin `.html`. Canónicas absolutas propias, alternates recíprocos es/en/x-default, sitemap sin gracias, JSON-LD y un H1 por página. `vercel.json` configura URL limpias y redirecciones permanentes. `src/config/redirects.mjs` conserva los destinos antiguos; `scripts/preview.mjs` reproduce las redirecciones 301 localmente y conserva parámetros antes del fragmento.
 
-- Para futuras sustituciones, fotografía de mayor resolución. La sección actual incorpora el retrato facilitado por el usuario, con fondo eliminado mediante la herramienta integrada de imágenes, sobre el fondo marino original. El recorte reconstruye mínimamente las zonas ocultas por otra persona en el original; no es una fotografía de estudio.
-- Aprobación de la presentación en primera persona, enfoque editorial y cargo facilitado en el encargo.
-- Correo y calendario reales. El perfil de LinkedIn ha sido facilitado por el usuario e incorporado a la presentación, al pie de página y al marcado Person.
-- Identificación jurídica del responsable y textos legales definitivos.
-- Documentación vigente específica de CSR26: emisión, relación con las actuaciones, registros, retirada, límites, auditorías y alcance de certificados. No se incluyen ratios, precios, cifras de impacto o reconocimientos oficiales.
-- Logotipo y fotografías oficiales, con autorización de uso. No se han copiado imágenes corporativas sin autorización.
+`npm run build` ejecuta `scripts/check-seo.mjs` automáticamente después de generar HTML y sitemap. El chequeo incluye rutas anidadas, metadatos, JSON-LD, enlaces y anclas internas, placeholders y coherencia de idiomas.
 
-## Formulario e integración
+## Verificación
 
-El formulario **es demostrativo**. Valida en el navegador, incluye un honeypot y muestra una confirmación explícita de validación **sin envío**. No usa localStorage para guardar consultas ni hace peticiones con datos personales. El consentimiento comercial es independiente y opcional. No se inventa un backend operativo.
+```sh
+npm run typecheck
+npm run verify
+node scripts/lighthouse.mjs
+```
 
-Para integrar GoHighLevel, n8n, CRM o correo transaccional:
+La verificación usa Chrome local, recorre todas las páginas ES/EN en 360, 390, 768, 1024 y 1440 px, comprueba HTML sin JS, idiomas, menús, accesibilidad con axe, globo, reactor, filtros y formulario con envío simulado. No contacta con una integración real. Lighthouse genera `reports/lighthouse-mobile.html` y `.json`; los resultados dependen de la máquina y se informan como una medición local.
 
-1. Completar responsable, finalidades, bases jurídicas, proveedores, contratos, conservación y transferencias con revisión apropiada.
-2. Incorporar un endpoint de servidor propio; la exportación estática actual no ejecuta API Routes. Se puede usar un servicio separado con origen restringido o pasar a alojamiento Next.js con servidor. No exponer webhooks ni claves privadas con `NEXT_PUBLIC_*`.
-3. Validar y limitar en el servidor los campos `name`, `email`, `interest`, `organization`, `organizationType`, `phone?`, `message?`, `privacy`, `marketing` y `website` (honeypot). Aplicar límites de tamaño, rate limiting, protección del origen y controles antispam; el honeypot del cliente no basta como protección del servicio.
-4. Documentar y registrar el consentimiento necesario con versión del texto y fecha, sin incluir información personal en la analítica. Evitar retención y logs innecesarios.
-5. Sustituir la rama demostrativa de `components/contact-form.tsx` por una llamada al endpoint. Solo mostrar «Solicitud enviada» y emitir `generate_lead` después de confirmar recepción real. Conservar el contenido del formulario ante errores y permitir reintento sin duplicar solicitudes.
 
-## Analítica
+## Fase 1 · alcance final
 
-`lib/analytics.ts` define `cta_click`, `form_start`, `generate_lead`, `click_linkedin`, `click_email` y `click_calendar`. El formulario demostrativo **no emite `generate_lead`**. La cola local `dataLayer` solo recibe eventos tras una elección afirmativa en `/cookies/`; no contiene datos del formulario. No hay GA4/GTM ni scripts externos cargados. Antes de activarlos se requiere un gestor de consentimiento previo a la carga, inventario actualizado y retirada efectiva del consentimiento. La preferencia actual solo prepara el contrato de eventos, sin afirmar una integración activa.
+La portada `/` y `/en` permanece congelada: `Home.astro` no se ha modificado y las capturas ES/EN a 390 y 1440 px son idénticas fuera del área de enlaces nuevos del pie. El cambio posterior autorizado es la hamburguesa con siete destinos, marca y retrato de Núria, más enlaces de Documentación y Preguntas frecuentes. La sección Comunidad declara expresamente que todavía no hay testimonios publicados.
 
-## Fuentes y recursos
+El sistema visual de la portada se conserva en `src/editorial/tokens.css` y en los componentes compartidos `Layout`, `Chapter`, `PageIntro` y `ActionLink`. Se conserva Fraunces/Inter por la última instrucción; el cambio inicial a Manrope y la ampliación de Inicio quedaron cancelados. `phase1.css` añade las composiciones interiores y el menú abierto.
 
-Contenido institucional consultado el 18 de octubre de 2026:
+Se han incorporado la secuencia industrial de cinco pasos, el reactor técnico propio de cuatro puntos, particulares ampliado, tres casos empresariales ilustrativos, la página de Documentación, un certificado ficticio claramente marcado y seis artículos ES/EN. Las rutas de noticias se derivan de `src/editorial/news.json`; cada par de Markdown comparte identificador y el artículo Shell mantiene sus URL. Documentación ahora sirve una página propia y ya no redirige a Proceso.
 
-- https://corsairgroup.com/: descripción de actividad y pirólisis.
-- https://corsairgroup.com/csr-plastic-credit/: descripción general de créditos CSR. No se extrapolan a CSR26 equivalencias o garantías no documentadas específicamente.
+Los avisos de las páginas interiores se reúnen en `PageNotice.astro`, sin cajas grandes. Los campos reales del servicio y los documentos pendientes no se inventan. La portada queda fuera de este cambio de contenido por su congelación expresa.
 
-La sección de transparencia enlaza las páginas institucionales verificadas y señala expresamente que la documentación específica de CSR26 está pendiente. La información técnica de pirólisis se puede consultar en https://corsairgroup.com/pyrolysis/. Las descripciones atribuidas a Corsair no constituyen una verificación independiente. No se incluye marcado Organization porque no se han validado datos suficientes para ello. Person usa el nombre y cargo facilitados; FAQPage refleja exactamente el contenido visible.
-
-Fotografías ilustrativas de Unsplash, descargadas e incluidas localmente:
-
-- Olas: https://images.unsplash.com/photo-1500375592092-40eb2168fd21 (ID del recurso: `photo-1500375592092-40eb2168fd21`).
-- Océano: ID `photo-1518837695005-2083093ee35b`, https://images.unsplash.com/photo-1518837695005-2083093ee35b.
-- Recogida de residuos: ID `photo-1618477462146-050d2767eac4`, https://images.unsplash.com/photo-1618477462146-050d2767eac4.
-- Referencia de contenedores (no utilizada en la web): ID `photo-1611284446314-60a58ac0deb9`.
-
-Los originales se conservan en `source-assets/photos/`; los archivos WebP de producción están en `public/images/` (las tres fotografías ambientales originales suman aproximadamente 302 KB, además del retrato y la imagen de prueba). No se presentan como actuaciones de Corsair. Revisar el permiso de uso y cualquier derecho de terceros antes de una campaña pública. Manrope se sirve localmente mediante `@fontsource/manrope`; su licencia se incluye en el paquete. Iconos Lucide, sin logotipos o certificaciones inventados.
-
-`next/image` aporta dimensiones de contenedor, carga diferida y priorización del hero. La exportación estática usa imágenes preoptimizadas en lugar del optimizador de servidor. Open Graph se genera durante la compilación con `next/og`. Los fondos y fotografías decorativos tienen texto alternativo vacío, y la imagen informativa incluye descripción y atribución ilustrativa visible.
-
-## Retrato de Núria
-
-Recorte transparente de la imagen facilitada por el usuario, preparado con la herramienta integrada de edición de imágenes. PNG original del recorte: `source-assets/photos/nuria-cutout.png`. Versión WebP con alfa para la web: `public/images/nuria-cutout.webp`. Prompt utilizado: `source-assets/photos/nuria-cutout-prompt.txt`. La fotografía marina y su tonalidad original se conservan como capa de fondo en la sección Sobre Núria.
-
-## Prueba reversible de cabecera
-
-El diseño anterior del océano se conserva en `globals.css` y utiliza `waves.webp`. `lib/hero.ts` selecciona la variante: `ocean` utiliza la fotografía del océano y la paleta turquesa; `csr26` permite recuperar la composición de prueba inspirada en la referencia del usuario. La revisión editorial más reciente utiliza `ocean`, de acuerdo con la identidad azul océano, turquesa y blanco solicitada. Ambas comparten exactamente los textos y los CTA mediante `components/hero.tsx`. Los ajustes de la prueba están aislados en `app/hero-trial.css`. Para alternar la composición basta con cambiar `HERO_STYLE` y compilar; no es necesario revertir la fotografía de Núria ni otras mejoras. La imagen conceptual generada se conserva en `source-assets/photos/hero-csr26-trial.png`, y el WebP usado en la página en `public/images/hero-csr26-trial.webp`. Prompt: `source-assets/photos/hero-csr26-trial-prompt.txt`. No se incorporan el sello de certificación ni las afirmaciones de neutralidad de la referencia.
-
-## Optimización B2B de contenido y conversión
-
-Se conserva el proyecto, la arquitectura y los componentes existentes. La nueva estructura es: hero, Corsair Group, Núria, CSR26, proceso, organizaciones, transparencia, FAQ, contacto y footer. Se eliminan las secciones repetidas de desafío, conversación y CTA final. La foto de recogida de residuos se incorpora a la explicación del proyecto y el retrato mantiene su fondo marino.
-
-El contenido sigue el nuevo documento facilitado por el usuario. El hero explica la propuesta de valor, los CTA principales usan «Hablar con Núria» y apuntan al mismo formulario. La explicación específica de CSR26 conserva su CTA informativo al mismo destino. En móvil, el proceso pasa a una línea de tiempo vertical.
-
-El formulario exige nombre, correo, empresa u organización, tipo de organización e interés, además de la aceptación de privacidad. Teléfono y mensaje son opcionales. Se retiran cargo y tipo de organización para minimizar datos. El consentimiento comercial sigue sin premarcar y separado. La demostración valida el nombre sin espacios vacíos, los campos nativos y el honeypot; no realiza envíos ni genera leads ficticios. La integración real y la información legal definitiva siguen pendientes.
-
-Las tarjetas documentales enlazan la web corporativa y la información técnica de pirólisis. La tercera tarjeta indica que la documentación específica de CSR26 está pendiente de verificación, sin botón simulado. El enlace general del programa CSR se identifica expresamente como información general. No se incorporan ratios, certificaciones, reconocimiento oficial, precios ni promesas de neutralidad.
-
-Las pruebas de navegador verifican el nuevo orden, el texto del hero, el JSON-LD de FAQ frente al contenido visible, el proceso vertical móvil, la navegación, los campos opcionales vacíos, la protección frente a nombres vacíos y el honeypot, además de controles de accesibilidad automáticos. La metadata, Open Graph y la privacidad se actualizan al contenido y formulario actuales. El sitio permanece privado y sin indexación hasta completar la revisión legal y la activación de contacto.
-
-## Configuración de reservas y n8n
-
-`NEXT_PUBLIC_BOOKING_URL` configura el calendario y, si está vacía, las reservas llevan a `#contacto`. `NEXT_PUBLIC_N8N_WEBHOOK_URL` configura la recepción de consultas: sin URL se mantiene la demostración sin envío; con URL se envía POST JSON, consentimiento y los parámetros UTM. Las respuestas no satisfactorias no generan confirmación ni el evento `generate_lead`. El webhook debe aceptar CORS desde el dominio del sitio y validar de nuevo campos, consentimiento y controles antispam en su servidor. La URL es pública por definición de `NEXT_PUBLIC_*`; no incluir claves privadas. Ambos valores se fijan al compilar. El diseño, las imágenes y las hojas de estilo no se modifican en esta revisión de textos.
+`reports/phase1/index.html` reúne capturas de antes/después, menú e interiores. `home-comparison.json` guarda el recuento de píxeles y `shared-style-verification.json` la coherencia de cabecera, marca, pie y botón móvil. `npm run capture:phase1` repite las capturas y exige que se mantenga el checkpoint de portada guardado en `reports/phase1/before/`.

@@ -1,0 +1,46 @@
+{
+  "reference": "Existing Nuria homepage at phase start",
+  "homeSource": "src/editorial/Home.astro unchanged",
+  "tokens": "src/editorial/tokens.css",
+  "components": [
+    "Layout.astro",
+    "Chapter.astro",
+    "PageIntro.astro",
+    "ActionLink.astro"
+  ],
+  "palette": {
+    "--navy": "#071d36",
+    "--white": "#fff",
+    "--green": "#49a87b",
+    "--blue": "#168db0",
+    "--ink": "#252d35",
+    "--sand": "#eff4f7",
+    "--line": "#d8e1e6",
+    "--muted": "#56636c",
+    "--radius": "6px"
+  },
+  "type": {
+    "heading": {
+      "font": "500 42.12px / 45.0684px Fraunces, Georgia, serif",
+      "fontFamily": "Fraunces, Georgia, serif",
+      "fontWeight": "500",
+      "fontSize": "42.12px",
+      "letterSpacing": "-0.8424px",
+      "color": "rgb(7, 29, 54)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "body": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "0px 0px 78px",
+      "gap": "normal"
+    }
+  },
+  "composition": "Original container, section rhythm, arrow links, numbered cards and dark bands reused on interiors",
+  "allowedSharedChanges": "Hamburger redesigned by later instruction; documentation/community links added to footer without changing its height"
+}

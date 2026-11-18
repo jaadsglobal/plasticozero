@@ -1,0 +1,21 @@
+---
+import Chapter from './Chapter.astro';import ProcessVisual from './ProcessVisual.astro';import type {Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const steps=es?[
+['Recogida','Recuperar el plástico','El plástico procede de flujos de residuos y redes de recogida. Se reúne para su traslado y se registra su procedencia y cantidad antes de preparar el tratamiento.'],
+['Selección','Preparar lo que puede tratarse','El residuo se clasifica para separar materiales y elementos ajenos. Se prepara según los tipos de plástico y las condiciones que acepta cada línea industrial.'],
+['Tratamiento','La transformación por pirólisis','En la descripción pública de Corsair, el tratamiento térmico sin oxígeno descompone el plástico en fracciones de aceite, gas y residuo sólido. El reactor forma parte de una línea con alimentación, control y tratamiento de las salidas.'],
+['Aceite','Una materia prima intermedia','Los vapores se enfrían y parte de ellos se convierte en aceite. Esta materia prima intermedia puede incorporarse a la industria química tras los tratamientos y controles necesarios.'],
+['Documentación','Del trabajo a su registro','Las cantidades tratadas, el periodo y las verificaciones respaldan la actividad industrial. A esa información se vinculan los créditos emitidos y los documentos del servicio.']
+]:[
+['Collection','Recovering plastic','Plastic comes from waste streams and collection networks. It is gathered for transport, with its origin and quantity recorded before preparation for treatment.'],
+['Sorting','Preparing material for treatment','Waste is sorted to separate materials and foreign items. It is prepared according to the plastic types and conditions accepted by each industrial line.'],
+['Treatment','Transformation through pyrolysis','In Corsair’s public description, heating without oxygen breaks plastic down into oil, gas and solid residue fractions. The reactor is part of a line that includes feeding, control and treatment of the outputs.'],
+['Oil','An intermediate feedstock','Vapours are cooled and some become oil. This intermediate feedstock can enter the chemical industry after the necessary processing and checks.'],
+['Documentation','From work to its record','The quantities treated, period and checks support the industrial activity. Issued credits and service documents are linked to that information.']];
+---
+<Chapter id="proceso" label={es?'01 — EL RECORRIDO DEL MATERIAL':'01 — THE MATERIAL JOURNEY'} title={es?'Del residuo a una nueva materia prima.':'From waste to a new raw material.'}>
+<p class="section-lead">{es?'Comprender el crédito empieza por seguir el plástico: de su origen a la documentación del trabajo.':'Understanding a credit starts with following the plastic: from its origin to the records of the work.'}</p>
+<ol class="process-flow">{steps.map(([label,title,body],i)=><li><div class="process-flow-index"><span>0{i+1}</span><span>{label}</span></div><ProcessVisual step={i}/><div><h3>{title}</h3><p>{body}</p></div></li>)}</ol>
+<a class="arrow-link" href="https://corsairgroup.com/pyrolysis/" target="_blank" rel="noopener noreferrer">{es?'Fuente: descripción del proceso de Corsair ↗':'Source: Corsair’s process description ↗'}</a>
+</Chapter>

@@ -1,0 +1,4 @@
+---
+import {site} from '../config/site';import {routes} from '../i18n/routes';
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Núria Gelabert</title><meta name="robots" content="noindex, follow"/><link rel="canonical" href={site.origin+routes.home.es}/></head><body><main><h1>Núria Gelabert</h1><nav aria-label="Idioma / Language"><a href={routes.home.es} lang="es">Español</a> | <a href={routes.home.en} lang="en">English</a></nav></main><script is:inline>let lang=null;try{lang=localStorage.getItem('ng-language')}catch{}if(lang!=='es'&&lang!=='en')lang=navigator.language.toLowerCase().startsWith('es')?'es':'en';location.replace('/'+lang+'/'+location.search+location.hash);</script></body></html>

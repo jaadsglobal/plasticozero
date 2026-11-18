@@ -1,0 +1,162 @@
+{
+  "views": [
+    {
+      "path": "/",
+      "width": 360,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "motion": "preserved"
+    },
+    {
+      "path": "/en",
+      "width": 360,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "motion": "preserved"
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "motion": "preserved"
+    },
+    {
+      "path": "/en",
+      "width": 390,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        44,
+        44,
+        44,
+        44,
+        44,
+        44
+      ],
+      "motion": "preserved"
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56
+      ],
+      "motion": "preserved"
+    },
+    {
+      "path": "/en",
+      "width": 1440,
+      "order": [
+        "CSR",
+        "CSR21",
+        "CSR22",
+        "CSR23",
+        "CSR24",
+        "CSR25"
+      ],
+      "smallBadges": [
+        56,
+        56,
+        56,
+        56,
+        56,
+        56
+      ],
+      "motion": "preserved"
+    }
+  ],
+  "files": [
+    {
+      "key": "csr",
+      "png": 1557886,
+      "web": 9902
+    },
+    {
+      "key": "csr21",
+      "png": 1559505,
+      "web": 9626
+    },
+    {
+      "key": "csr22",
+      "png": 1547353,
+      "web": 9812
+    },
+    {
+      "key": "csr23",
+      "png": 1557551,
+      "web": 9944
+    },
+    {
+      "key": "csr24",
+      "png": 1609897,
+      "web": 9392
+    },
+    {
+      "key": "csr25",
+      "png": 1596643,
+      "web": 10008
+    }
+  ]
+}

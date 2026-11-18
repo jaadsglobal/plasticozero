@@ -1,0 +1,4 @@
+---
+const {href,variant='arrow',class:extra='',...attributes}=Astro.props as {href:string;variant?:'arrow'|'button';class?:string;[key:string]:unknown};
+---
+<a href={href} class:list={[variant==='button'?'button':'arrow-link',extra]} {...attributes}><slot/></a>

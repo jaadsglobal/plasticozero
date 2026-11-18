@@ -1,0 +1,16 @@
+---
+import {getCopy} from '../i18n';import {routes,type Locale} from '../i18n/routes';import {site} from '../config/site';
+const {lang}=Astro.props as {lang:Locale};const c=getCopy(lang);
+const fields=[['name',c.ui.name,'text','name'],['company',c.ui.company,'text','organization'],['role',c.ui.role,'text','organization-title'],['email',lang==='es'?'Correo electrónico':'Email address','email','email'],['phone',c.ui.phone,'tel','tel']] as const;
+---
+<form class="contact-form" data-contact-form data-endpoint={site.endpoint} data-thanks={routes.thanks[lang]} data-required={c.ui.required} data-email-error={c.ui.invalidEmail} data-send-error={`${c.ui.sendError}${site.email?` ${c.ui.orEmail} ${site.email}`:'.'}`} data-send-label={c.ui.send} data-sending-label={c.ui.sending}>
+<fieldset class="inquiry-type"><legend>{lang==='es'?'Tipo de consulta':'Inquiry type'}</legend><div class="inquiry-options">{(lang==='es'?['Particular','Empresa','Colaboración']:['Individual','Business','Partnership']).map((label,index)=><label><input type="radio" name="type" value={['individual','business','partnership'][index]} checked={index===0}/>{label}</label>)}</div></fieldset><div class="form-grid">{fields.map(([name,label,type,autocomplete])=><label>{label.replace(/ \((opcional|optional)\)/,'')}{['company','role'].includes(name)&&<span data-optional>{lang==='es'?' (opcional)':' (optional)'}</span>}<input name={name} type={type} autocomplete={autocomplete} required={name==='name'||name==='email'} maxlength={name==='email'?254:name==='phone'?30:160} /></label>)}
+<label>{c.ui.size}<select name="size"><option value="">{c.ui.choose}</option>{['1–10','11–50','51–250','250+'].map(value=><option value={value}>{value==='250+'?c.ui.sizeLast:value}</option>)}</select></label>
+<label class="full-width">{c.ui.message}<textarea name="message" maxlength="3000" rows="4"></textarea></label></div>
+<div class="honeypot" aria-hidden="true"><label>{c.ui.emptyField}<input name="website" tabindex="-1" autocomplete="off" /></label></div>
+{['utm_source','utm_medium','utm_campaign','utm_content','utm_term','li_fat_id','gclid','landing_page','lang'].map(name=><input type="hidden" name={name} value={name==='lang'?lang:''} />)}
+<label class="checkbox-label"><input type="checkbox" name="privacy" required /><span>{c.ui.privacyStart} <a href={routes.privacy[lang]} target="_blank" rel="noopener noreferrer">{c.ui.privacyLabel}</a>.</span></label>
+<p class="form-status" role="status" aria-live="polite">{!site.endpoint&&c.ui.formPending}</p>
+<button class="button button-primary form-submit" type="submit" disabled={!site.endpoint}>{c.ui.send}<span aria-hidden="true">↗</span></button><p class="form-data-use">{c.ui.dataUse}</p>
+</form>
+<p class="write-preference">{c.ui.prefer} {site.email&&<><a href={`mailto:${site.email}`}>{site.email}</a> · </>}<a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></p>

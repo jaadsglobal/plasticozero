@@ -1,0 +1,26 @@
+Fotografías propias o autorizadas
+
+Coloca aquí los archivos WebP, AVIF o JPG y asigna sus rutas en src/config.ts, en photos.
+Ejemplo de ruta: /images/own/reciclaje.webp
+Cada foto necesita descripción alt en español e inglés.
+
+Espacios previstos:
+- homeProcess: panorámica en la sección de proceso de Inicio (2:1).
+- processOverview: panorámica al inicio de El proceso (2:1).
+- businessPackaging, businessSupplier, businessReporting: imágenes para los tres casos de empresas (3:2).
+- community: encuentro o colaboración real (3:2).
+
+Mientras no haya foto y descripciones, se conserva la ilustración correspondiente.
+No se muestran avisos de imagen pendiente al visitante.
+
+Recursos indicados por el usuario, pendientes de recibir como archivos:
+- programmeImages.reactor en src/config.ts: imagen horizontal de reactor industrial con puntos 01–04.
+- programmeImages.csrBadge: distintivo hexagonal CSR Certified Plastic Neutral sobre fondo violeta.
+La imagen del reactor tendrá movimiento suave, flujo animado y puntos interactivos. El distintivo se muestra únicamente en el contexto del certificado, no como acreditación general de Núria.
+
+Corsair / empresa — espacios adicionales en companyMedia de src/config.ts:
+- intro: visual de introducción en Inicio.
+- bangkok: fotografía o vídeo autorizado de las instalaciones de Tailandia.
+- kaipola: fotografía o vídeo autorizado de Kaipola, Finlandia.
+- shell: material autorizado relacionado con el suministro industrial.
+Cada espacio admite kind=image o kind=video, src, poster opcional y descripción ES/EN. Mantener las ilustraciones hasta recibir material propio/autorizado. No reutilizar el vídeo de El proceso: debe seguir apareciendo únicamente allí.

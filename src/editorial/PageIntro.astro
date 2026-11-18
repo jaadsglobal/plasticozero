@@ -1,0 +1,5 @@
+---
+import {routes,type Locale} from './routes';import {labels} from './copy';
+const {lang,kicker,title,lead,sections=[]}=Astro.props as {lang:Locale;kicker?:string;title:string;lead?:string;sections?:{id:string;label:string}[]};
+---
+<section class="page-intro" id="top"><div class="container"><nav class="breadcrumb" aria-label={lang==='es'?'Ruta de navegación':'Breadcrumb'}><a href={routes.home[lang]}>{labels[lang].home}</a><span aria-hidden="true">/</span><span>{title}</span></nav>{kicker&&<p class="eyebrow">{kicker}</p>}<h1>{title}</h1>{lead&&<p class="intro-lead">{lead}</p>}{sections.length>0&&<nav class="section-links" aria-label={labels[lang].sections}>{sections.map(item=><a href={'#'+item.id}>{item.label} ↓</a>)}</nav>}</div></section>

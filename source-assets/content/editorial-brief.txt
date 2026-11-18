@@ -1,0 +1,441 @@
+# PROMPT PARA VS CODE — Web bilingüe de créditos de plástico CSR (estilo Tentoni Group, contenido propio)
+
+> **Copia todo este documento en el agente de VS Code.** Si tienes abierto el proyecto `nuria-web` (Astro), constrúyelo encima, porque ya tiene resueltos el SEO, las URL limpias, el formulario y las cookies. Si no, créalo desde cero con las mismas reglas (apartado 2).
+>
+> **Regla de contenido:** esta web reproduce la **estructura, la experiencia y los temas** de tentonigroup.com, pero **con textos, ilustraciones e imágenes propios**. No copies ni traduzcas literalmente frases, ilustraciones ni fotos de Tentoni Group: son suyas y, además, Google penaliza el contenido duplicado. Usa los textos de este documento tal cual; ya están revisados en español y en inglés.
+
+---
+
+## 0. Datos pendientes
+
+Todos en `src/config.ts`: dominio, email, LinkedIn, `RELATION` (cómo describe Núria su relación con Corsair), datos legales, `FORM_ENDPOINT`, `GTM_ID`.
+
+**Imágenes:** usa fotos de Corsair solo con permiso escrito de Corsair o Corsair Connect, y declara su origen en la página de créditos de imágenes. Mientras no haya permiso, usa las ilustraciones SVG propias que se describen aquí.
+
+---
+
+## 1. Qué hace que la web de Tentoni funcione (y hay que replicar)
+
+1. **Narrativa por capítulos numerados** (01, 02, 03…) con etiquetas en mayúsculas, titulares grandes y mucho espacio en blanco. Se lee como un reportaje, no como un folleto.
+2. **Un elemento interactivo potente en la portada:** un globo terráqueo 3D que se puede arrastrar, con un botón para pausar el movimiento.
+3. **Una ilustración técnica interactiva** del reactor de pirólisis, con 4 puntos que se activan al hacer scroll.
+4. **Tres públicos claros:** particulares, empresas e impacto. Cada uno tiene su propia guía.
+5. **Una guía normativa para empresas** (informes, afirmaciones ambientales, envases y emisiones) que da autoridad y atrae SEO.
+6. **Transparencia:** qué demuestra cada documento y qué no, con límites claros.
+7. **Enlaces con flechas** (↗ hacia otra página, ↓ dentro de la página, ↑ volver arriba) en lugar de botones genéricos.
+
+**Lo que haremos mejor que Tentoni:** versión en inglés, formulario con reserva de llamada, prueba social cuando la haya, H1 descriptivo para SEO, texto alternativo en todas las imágenes, datos de contacto en España y una página de preguntas frecuentes.
+
+---
+
+## 2. Reglas técnicas (obligatorias)
+
+- **Astro con HTML estático.** Todo el texto tiene que verse en «Ver código fuente». El JavaScript solo para el globo, el reactor, el menú, el formulario y las cookies.
+- **URL limpias:** sin barra final, sin `.html` y sin www. El español va sin prefijo y el inglés con `/en`. Configura `trailingSlash: 'never'`, `build.format: 'file'` y, en `vercel.json`, `cleanUrls: true` y `trailingSlash: false`.
+- **Canónica propia** en cada página: absoluta y sin parámetros. Además, hreflang `es`, `en` y `x-default` (que apunta a la versión ES), siempre recíprocos.
+- **Sitemap** con las alternativas de idioma, generado desde la tabla de rutas. Sin las páginas de gracias.
+- **Datos estructurados JSON-LD:** `WebSite` + `ProfessionalService` en el inicio, `Article` en las guías y noticias, `BreadcrumbList` en las páginas interiores y `FAQPage` en preguntas frecuentes.
+- **Un solo H1 por página**, y debe ser descriptivo (no el nombre de la marca).
+- **Comprobación automática al compilar** (el script `scripts/check-seo.mjs` del proyecto `nuria-web`). Hay que ampliarla para las URL anidadas.
+
+### Mapa de URL
+
+| Página | Español | Inglés |
+|---|---|---|
+| Inicio | `/` | `/en` |
+| Créditos de plástico (proceso) | `/creditos-de-plastico` | `/en/plastic-credits` |
+| Guía para empresas | `/creditos-de-plastico/empresas` | `/en/plastic-credits/businesses` |
+| Guía para particulares | `/creditos-de-plastico/particulares` | `/en/plastic-credits/individuals` |
+| Preguntas frecuentes | `/preguntas-frecuentes` | `/en/faq` |
+| Noticias | `/noticias` | `/en/news` |
+| Noticia (plantilla) | `/noticias/{slug}` | `/en/news/{slug}` |
+| Contacto | `/contacto` | `/en/contact` |
+| Gracias (noindex) | `/gracias` | `/en/thank-you` |
+| Créditos de imágenes | `/creditos-de-imagenes` | `/en/image-credits` |
+| Aviso legal · Privacidad · Cookies | `/aviso-legal` · `/privacidad` · `/cookies` | `/en/legal-notice` · `/en/privacy` · `/en/cookies` |
+
+Si el proyecto `nuria-web` ya tiene `/como-funciona`, `/documentacion` o `/sobre-mi`, **redirígelas con 301** a la página nueva equivalente: `/como-funciona` → `/creditos-de-plastico`, `/documentacion` → `/creditos-de-plastico#transparencia` y `/sobre-mi` → `/#quien`. Haz lo mismo con las versiones en inglés.
+
+---
+
+## 3. Diseño
+
+**Estilo:** editorial, sobrio y premium, como un informe de sostenibilidad bien maquetado. Fondo claro de color papel, secciones oscuras en verde profundo, tipografía serif grande para los titulares y etiquetas en mayúsculas con números.
+
+**Colores** (tokens en `global.css`; sustituir por los HEX del manual de Corsair cuando lo tengamos):
+
+```css
+--ink-green: #12352d;   /* fondo oscuro principal, theme-color */
+--forest:    #1f4d3f;
+--moss:      #3f7a5f;
+--sage:      #dfe9e2;
+--paper:     #f6f3ec;   /* fondo claro */
+--sand:      #e9e2d4;
+--copper:    #b0693a;   /* acento: enlaces ↗ y botón principal */
+--ink:       #15201c;   /* texto */
+--muted:     #5c6862;
+--line:      #d8d2c4;
+```
+
+**Tipografía:** Fraunces (serif, titulares, peso 400–600, `letter-spacing: -0.02em`) e Inter (texto). Etiquetas en Inter de 12–13 px, mayúsculas, `letter-spacing: 0.16em`. Fuentes autoalojadas en woff2.
+
+**Componentes:**
+- **Etiqueta de capítulo:** `01 — EL PROCESO`, en mayúsculas.
+- **Enlace con flecha:** texto + ↗ / ↓ / ↑ con un subrayado que crece al pasar el ratón. El botón principal es una píldora cobre.
+- **Tarjetas numeradas** (01 / 02 / 03) con borde fino y la flecha ↗ en la esquina.
+- **Bloques «Qué demuestra / Qué no demuestra»:** dos columnas, con ✓ en verde y ✕ en cobre oscuro.
+- **Línea de tiempo vertical** con años grandes en serif.
+- **Notas de límite:** caja gris con el icono ⓘ.
+
+**Movimiento:** aparición suave de las secciones al hacer scroll (opacidad y 12 px de desplazamiento). El botón «Pausar movimiento / Pause motion» en la cabecera detiene el globo y todas las animaciones, y se guarda la preferencia. Si el usuario tiene `prefers-reduced-motion`, todo queda estático por defecto.
+
+**Responsive:** diseño mobile-first, comprobado en 360, 390, 768, 1024 y 1440 px. Texto base de 17–18 px, botones de 48 px como mínimo y barra fija «Reservar llamada» en móvil. Ningún texto dentro de imágenes.
+
+---
+
+## 4. Componentes interactivos
+
+### 4.1 Globo terráqueo (portada)
+- **Librería:** `cobe` (WebGL, unos 5 KB) cargada de forma diferida tras `requestIdleCallback`. Fondo transparente, puntos del mapa en `--sage` y marcadores en `--copper`.
+- **Vista inicial:** centrada en España. **Marcadores:** España (Núria, punto de partida), Finlandia (planta de Corsair) y Tailandia (operaciones de Corsair) `[VERIFICAR con Núria]`.
+- **Interacción:** se puede arrastrar con el ratón o con el dedo y gira lentamente cuando nadie lo toca.
+- **Debajo del globo:** una leyenda de texto real con los tres puntos (accesible y legible por Google).
+- **Textos:**
+  - Mientras carga: «Preparando el planeta…» / «Loading the globe…».
+  - Indicación: «ARRASTRA PARA VER DÓNDE OCURRE ↔» / «DRAG TO SEE WHERE IT HAPPENS ↔».
+- **Alternativas:** si no hay WebGL o hay `prefers-reduced-motion`, se muestra un SVG estático del globo con los marcadores. `aria-label` ES: «Globo terráqueo con los lugares donde se desarrolla el proceso». EN: «Globe showing where the process takes place».
+
+### 4.2 Reactor de pirólisis (página de créditos)
+- **Ilustración SVG propia** de estilo técnico con trazo fino: un reactor horizontal con su puerta de carga, el cuerpo cilíndrico, las tuberías y la salida de gas. **No copies el dibujo de Tentoni.**
+- **Cuatro puntos numerados.** En escritorio, la ilustración queda fija (`position: sticky`) y cada punto se resalta al llegar a su texto con el scroll (IntersectionObserver). En móvil se muestra la ilustración arriba y los 4 textos como lista.
+
+---
+
+## 5. TEXTOS
+
+### 5.1 INICIO — `/` · `/en`
+
+**SEO**
+- ES title: `Créditos de plástico CSR para personas y empresas | Núria Gelabert`
+- ES description: `Descubre cómo funcionan los créditos de plástico CSR de Corsair: reciclaje industrial, trazabilidad y documentación para particulares y empresas.`
+- EN title: `CSR Plastic Credits for People and Businesses | Núria Gelabert`
+- EN description: `Learn how Corsair’s CSR Plastic Credits work: industrial recycling, traceability and documentation for individuals and businesses.`
+
+**Hero**
+
+| ES | EN |
+|---|---|
+| Etiqueta: `PERSONAS · EMPRESAS · IMPACTO` | Kicker: `PEOPLE · BUSINESSES · IMPACT` |
+| **H1:** Créditos de plástico CSR: del residuo al reciclaje, con pruebas | **H1:** CSR Plastic Credits: from waste to recycling, with evidence |
+| Te ayudo a entender y a dar el paso: cómo se recoge y se recicla el plástico, qué representa cada crédito y qué documentación lo respalda. | I help you understand it and take the next step: how plastic is collected and recycled, what each credit represents and what documentation backs it up. |
+| **Descubre cómo participar ↓** (→ `#recorrido`) · **Reserva una llamada ↗** (→ contacto) | **See how to take part ↓** · **Book a call ↗** |
+
+**Globo** (apartado 4.1)
+
+| ES | EN |
+|---|---|
+| **H2:** Un proceso que ocurre en el mundo real | **H2:** A process that happens in the real world |
+| El plástico se recoge, se clasifica y se transforma en plantas industriales. Cada crédito es la huella digital de ese trabajo. | Plastic is collected, sorted and processed in industrial plants. Each credit is the digital trace of that work. |
+
+**`#recorrido` — Qué puedo hacer por ti**
+
+| ES | EN |
+|---|---|
+| Etiqueta: `TU RECORRIDO` | Kicker: `YOUR PATH` |
+| **H2:** Tres pasos para decidir con criterio | **H2:** Three steps to decide with confidence |
+| **01 Entender.** Qué es el servicio, de dónde salen los créditos y qué representan. | **01 Understand.** What the service is, where the credits come from and what they represent. |
+| **02 Elegir.** Qué cantidad, en qué plazo y con qué condiciones. | **02 Choose.** How much, over what timeframe and on what terms. |
+| **03 Documentar.** Qué certificado recibes y cómo puedes comprobarlo. | **03 Document.** Which certificate you receive and how you can verify it. |
+| **Cómo funciona el proceso ↗** · **Guía para empresas ↗** | **How the process works ↗** · **Business guide ↗** |
+
+**Ecosistema — tres tarjetas**
+
+| ES | EN |
+|---|---|
+| **H2:** Un mismo proceso, tres formas de participar | **H2:** One process, three ways to take part |
+| **01 Personas.** Para quien quiere entender qué compra y apoyar el reciclaje real. ↗ | **01 People.** For those who want to understand what they are buying and support real recycling. ↗ |
+| **02 Empresas.** Para marcas que quieren documentar una acción concreta sobre el plástico. ↗ | **02 Businesses.** For brands that want to document a specific action on plastic. ↗ |
+| **03 Impacto.** Recogida, reciclaje y pruebas de cada paso. ↗ | **03 Impact.** Collection, recycling and evidence for every step. ↗ |
+
+**Personas**
+
+| ES | EN |
+|---|---|
+| **H2:** Tu aportación, explicada con claridad | **H2:** Your contribution, clearly explained |
+| De los créditos de carbono a los de plástico: qué representa un crédito CSR, cómo se libera y qué certificado puedes obtener. | From carbon credits to plastic credits: what a CSR credit represents, how it is released and which certificate you can obtain. |
+| **Ver la guía para particulares ↗** | **Read the guide for individuals ↗** |
+
+**Empresas**
+
+| ES | EN |
+|---|---|
+| **H2:** Una acción sobre el plástico, con objetivos claros | **H2:** Action on plastic, with clear goals |
+| Es una iniciativa voluntaria: puede apoyar tu informe de sostenibilidad, pero no sustituye tus obligaciones sobre envases ni tus declaraciones legales. | It is a voluntary initiative: it can support your sustainability report, but it does not replace your packaging obligations or legal disclosures. |
+| **Ver la guía para empresas ↗** | **Read the business guide ↗** |
+
+**Etiquetas:** `ECONOMÍA CIRCULAR` · `CRÉDITOS DE PLÁSTICO` · `TRAZABILIDAD` / `CIRCULAR ECONOMY` · `PLASTIC CREDITS` · `TRACEABILITY`
+
+**Impacto**
+
+| ES | EN |
+|---|---|
+| **H2:** Del plástico al reciclaje, con pruebas en cada paso | **H2:** From plastic to recycling, with evidence at every step |
+| El plástico se recupera, se selecciona y se transforma mediante pirólisis en un aceite que puede volver a la industria química. El crédito CSR es el registro digital de ese trabajo. | Plastic is recovered, sorted and turned into an oil through pyrolysis that can go back into the chemical industry. The CSR credit is the digital record of that work. |
+| **Ver el proceso y la documentación ↗** | **See the process and documentation ↗** |
+
+**`#quien` — Quién te acompaña**
+
+| ES | EN |
+|---|---|
+| **H2:** Una persona que te lo explica todo antes de decidir | **H2:** Someone who explains everything before you decide |
+| Soy Núria Gelabert, {RELATION.es}. Mi trabajo es que entiendas exactamente qué compras, por qué y cómo puedes explicarlo. | I’m Núria Gelabert, {RELATION.en}. My job is to make sure you understand exactly what you are buying, why and how to explain it. |
+
+**CTA final (también en todas las páginas)**
+
+| ES | EN |
+|---|---|
+| Etiqueta: `EL SIGUIENTE PASO` | Kicker: `THE NEXT STEP` |
+| **H2:** Hablemos de tu proyecto | **H2:** Let’s talk about your project |
+| Una primera conversación de 30 minutos, sin compromiso, para ver si esto encaja contigo o con tu empresa. | A first 30-minute conversation, with no commitment, to see whether this fits you or your company. |
+| **Reserva una llamada ↗** | **Book a call ↗** |
+
+---
+
+### 5.2 CRÉDITOS DE PLÁSTICO — `/creditos-de-plastico` · `/en/plastic-credits`
+
+**SEO**
+- ES: `Créditos de plástico CSR: qué son y cómo funcionan | Núria Gelabert` · `Qué es un crédito de plástico CSR, cómo funciona el reciclaje por pirólisis de Corsair y qué documentación respalda cada crédito.`
+- EN: `CSR Plastic Credits: What They Are and How They Work | Núria Gelabert` · `What a CSR Plastic Credit is, how Corsair’s pyrolysis recycling works and which documentation backs each credit.`
+
+**Hero**
+
+| ES | EN |
+|---|---|
+| Etiqueta: `CRÉDITOS DE PLÁSTICO CSR` | Kicker: `CSR PLASTIC CREDITS` |
+| **H1:** Qué es un crédito de plástico CSR y cómo funciona | **H1:** What a CSR Plastic Credit is and how it works |
+| Para entender un crédito hay que empezar por el trabajo industrial que lo respalda: recoger, transformar y documentar. | To understand a credit, you have to start with the industrial work behind it: collecting, processing and documenting. |
+
+**Puntos de partida (3 tarjetas):** **Primero, el proceso ↓** (`#proceso`) · **Para particulares ↗** · **Para empresas ↗** / **The process first ↓** · **For individuals ↗** · **For businesses ↗**
+
+**`#proceso` — 01 El trabajo industrial**
+
+| ES | EN |
+|---|---|
+| **H2:** Del plástico a la materia prima | **H2:** From plastic to raw material |
+| **Recuperar.** El plástico procede de flujos de residuos, vertederos y redes de recogida. Se selecciona y se prepara para el tratamiento. | **Recover.** Plastic comes from waste streams, landfills and collection networks. It is sorted and prepared for processing. |
+| **Transformar.** Se calienta sin oxígeno (pirólisis). El material se descompone en aceite, gas y residuo sólido. | **Transform.** It is heated without oxygen (pyrolysis). The material breaks down into oil, gas and solid residue. |
+| **Reintroducir.** Tras otros procesos industriales, el aceite puede volver a la cadena petroquímica como materia prima para nuevos polímeros. | **Reintroduce.** After further industrial processing, the oil can go back into the petrochemical chain as feedstock for new polymers. |
+
+**Reactor interactivo** (apartado 4.2) — H2: `Dentro del reactor de pirólisis` / `Inside the pyrolysis reactor`
+
+| ES | EN |
+|---|---|
+| **01 Puerta de carga.** Por aquí entra el material ya preparado. | **01 Loading hatch.** This is where the prepared material goes in. |
+| **02 Cuerpo cilíndrico.** El calor sin oxígeno descompone el plástico. | **02 Cylindrical body.** Heat without oxygen breaks the plastic down. |
+| **03 Tuberías.** Los vapores pasan a refrigeración, donde se recupera el aceite de pirólisis. | **03 Pipework.** The vapors move on to cooling, where the pyrolysis oil is recovered. |
+| **04 Recuperación del gas.** El gas que no condensa se trata y se usa como combustible para el propio proceso. | **04 Gas recovery.** Gas that does not condense is treated and used as fuel for the process itself. |
+| ⓘ La condensación, la recuperación de gases y el tratamiento de emisiones dependen de la configuración de cada planta. | ⓘ Condensation, gas recovery and emissions treatment depend on each plant’s configuration. |
+
+**02 El crédito CSR**
+
+| ES | EN |
+|---|---|
+| **H2:** Un recibo digital ligado a un trabajo real | **H2:** A digital receipt linked to real work |
+| Según Corsair, por cada kilo de plástico reciclado se emiten 10 créditos CSR. La marca anual (por ejemplo, CSR26 para 2026) indica el año en que se recicló el plástico asociado. `[VERIFICAR con Núria]` | According to Corsair, 10 CSR credits are issued for every kilogram of recycled plastic. The yearly mark (for example, CSR26 for 2026) shows the year in which the related plastic was recycled. `[VERIFY with Núria]` |
+| Destacado visual: **1 kg = 10 CSR** | Visual highlight: **1 kg = 10 CSR** |
+
+**03 Del mundo físico al registro digital**
+
+| ES | EN |
+|---|---|
+| **H2:** Cómo saber qué trabajo apoya tu aportación | **H2:** How to know what work your contribution supports |
+| Detrás de cada kilo hay personas, máquinas y un recorrido: recogida, selección, pesaje y reciclaje. La cadena de bloques registra cada movimiento de los créditos en un libro público y difícil de alterar; los documentos y las verificaciones del proceso aportan la prueba del trabajo físico. | Behind every kilo there are people, machines and a journey: collection, sorting, weighing and recycling. The blockchain records every credit movement in a public ledger that is hard to alter; documents and process checks provide evidence of the physical work. |
+| ⓘ Tener un crédito no da la propiedad de ninguna planta ni del aceite producido. Según los términos de Corsair Connect, los CSR son recibos de servicio, sin derechos sobre beneficios ni rentabilidad garantizada. | ⓘ Holding a credit does not give ownership of any plant or of the oil produced. Under Corsair Connect’s terms, CSRs are service receipts, with no rights to profits and no guaranteed return. |
+
+**`#transparencia` — 04 Qué demuestra cada documento** (4 tarjetas)
+
+| ES | EN |
+|---|---|
+| **CPRS y verificación independiente.** El estándar de Corsair para la retirada de residuos plásticos (CPRS) y las auditorías externas (la documentación del programa cita a Control Union) respaldan la trazabilidad. Comprueba en cada informe la cantidad, el periodo y el alcance verificado. `[VERIFICAR]` | **CPRS and independent verification.** Corsair’s Plastic Waste Removal Standard (CPRS) and external audits (the program documentation cites Control Union) support traceability. Check the quantity, period and verified scope in each report. `[VERIFY]` |
+| **ISCC PLUS.** Certifica actividades y cadena de custodia de plantas concretas. Comprueba el titular, el alcance y la vigencia en el registro público de ISCC. No es una verificación de los créditos CSR. | **ISCC PLUS.** It certifies activities and the chain of custody at specific plants. Check the holder, scope and validity in the public ISCC registry. It is not a verification of CSR credits. |
+| **REACH.** Es la normativa europea sobre sustancias químicas. Su registro afecta a una sustancia y a su responsable; no certifica por sí solo cantidades recicladas ni créditos digitales. | **REACH.** It is the EU regulation on chemical substances. Registration covers a substance and its responsible party; on its own, it does not certify recycled quantities or digital credits. |
+| **Certificado de aportación.** Recibes un certificado con la cantidad y el periodo, respaldado por registros públicos. Puede apoyar tu informe de sostenibilidad dentro de sus límites. | **Contribution certificate.** You receive a certificate with the quantity and period, backed by public records. It can support your sustainability report within its limits. |
+
+Enlaces externos (abrir en pestaña nueva, `rel="noopener"`): estándar CPRS (corsairgroup.com/csr-plastic-credit/), registro ISCC (iscc-system.org), registro REACH (echa.europa.eu).
+
+**05 Tu punto de partida** (dos columnas)
+
+| ES | EN |
+|---|---|
+| **Particulares.** Los créditos se liberan de forma progresiva a medida que se confirma el trabajo. Antes de decidir, conoce los plazos, las condiciones y la documentación. **Guía para particulares ↗** | **Individuals.** Credits are released gradually as the work is confirmed. Before deciding, understand the timing, terms and documentation. **Guide for individuals ↗** |
+| **Empresas y marcas.** Se parte del plástico que utilizas y de tus objetivos. Eliges cantidad y periodo y comunicas exactamente lo que has apoyado, sin exagerarlo. **Guía para empresas ↗** | **Businesses and brands.** We start from the plastic you use and your goals. You choose the quantity and period and communicate exactly what you supported, without overstating it. **Business guide ↗** |
+
+---
+
+### 5.3 GUÍA PARA EMPRESAS — `/creditos-de-plastico/empresas` · `/en/plastic-credits/businesses`
+
+**SEO**
+- ES: `Guía para empresas: sostenibilidad y normativa | Núria Gelabert` · `Informe de sostenibilidad, afirmaciones ambientales, envases y emisiones: qué normas pueden afectar a tu empresa y por dónde empezar.`
+- EN: `Business Guide: Sustainability and Regulations | Núria Gelabert` · `Sustainability reporting, environmental claims, packaging and emissions: which rules may apply to your company and where to start.`
+
+Cabecera:
+
+| ES | EN |
+|---|---|
+| **H1:** ¿Qué normas pueden afectar a tu empresa? | **H1:** Which rules may apply to your company? |
+| Una guía clara sobre cuatro temas: qué son, cuándo te afectan y cuál es el primer paso. Actualizada a `{FECHA}`, para empresas que operan en la UE y en España. | A clear guide to four topics: what they are, when they apply and what the first step is. Updated `{DATE}`, for companies operating in the EU and Spain. |
+
+Índice con 4 tarjetas (anclas `#informe`, `#afirmaciones`, `#envases`, `#emisiones`). Cada tema sigue la misma plantilla: **Qué es · Cuándo te afecta · Primer paso · Nota práctica · Límites de los créditos CSR**.
+
+**01 Informe de sostenibilidad y CSRD**
+
+| ES | EN |
+|---|---|
+| **Qué es:** información ambiental, social y de gobernanza respaldada por datos. | **What it is:** environmental, social and governance information backed by data. |
+| **Cuándo te afecta:** si tu empresa está obligada a informar o si tus clientes o tu banco te piden datos de sostenibilidad. | **When it applies:** if your company is required to report, or if customers or lenders ask for sustainability data. |
+| **Primer paso:** confirma el alcance con quien lleva tu información financiera y reúne los datos de energía, materiales, residuos y personal. | **First step:** confirm the scope with whoever handles your reporting and gather data on energy, materials, waste and staff. |
+| La reforma europea de 2026 redujo el alcance de la CSRD a las grandes empresas `[VERIFICAR umbrales vigentes: más de 1.000 empleados y más de 450 millones de euros de facturación neta]`. Las normas de referencia son las ESRS; para pymes que informan de forma voluntaria existe el estándar VSME. En España, revisa también la Ley 11/2018 de información no financiera `[VERIFICAR estado de la transposición]`. | The 2026 EU reform narrowed the CSRD to large companies `[VERIFY current thresholds: over 1,000 employees and over €450 million in net turnover]`. The reference standards are the ESRS; SMEs reporting voluntarily can use the VSME standard. In Spain, also check Law 11/2018 on non-financial reporting `[VERIFY transposition status]`. |
+| **Nota práctica:** aunque no estés obligada, un cliente grande puede pedirte datos de consumo y residuos. | **Practical note:** even if you are not required to report, a large customer may ask for your consumption and waste data. |
+
+**02 Afirmaciones ambientales (green claims)**
+
+| ES | EN |
+|---|---|
+| **Qué es:** cualquier mensaje ambiental en un producto, una web, un anuncio o una red social. Tiene que ser claro, preciso y demostrable. | **What it is:** any environmental message on a product, website, ad or social network. It must be clear, precise and provable. |
+| **Primer paso:** define a qué se refiere la afirmación, a qué periodo y con qué pruebas. | **First step:** define what the claim refers to, the period it covers and the evidence behind it. |
+| Desde el 27 de septiembre de 2026 se aplica la Directiva (UE) 2024/825: quedan prohibidas las afirmaciones ambientales genéricas sin pruebas y las que atribuyen a todo un producto un beneficio que solo afecta a una parte. | Since September 27, 2026, Directive (EU) 2024/825 has applied: unsubstantiated generic environmental claims, and claims that attribute to a whole product a benefit that applies only to part of it, are banned. |
+| **Límite:** un certificado CSR documenta una aportación concreta. No convierte automáticamente un producto ni una empresa en «sostenible» ni en «de impacto cero». | **Limit:** a CSR certificate documents a specific contribution. It does not automatically make a product or a company “sustainable” or “zero impact.” |
+| **Bien:** «En 2026 financiamos la recogida y el reciclaje de 5.000 kg de plástico a través del programa CSR de Corsair». | **Good:** “In 2026, we funded the collection and recycling of 5,000 kg of plastic through Corsair’s CSR program.” |
+
+**03 Envases: RAP y PPWR**
+
+| ES | EN |
+|---|---|
+| **Qué es:** la responsabilidad ampliada del productor (RAP) obliga a financiar la gestión de los envases al final de su vida útil. El Reglamento europeo de envases (PPWR) fija requisitos de prevención, reciclabilidad, reutilización y contenido reciclado. | **What it is:** extended producer responsibility (EPR) requires companies to fund end-of-life packaging management. The EU Packaging and Packaging Waste Regulation (PPWR) sets requirements on prevention, recyclability, reuse and recycled content. |
+| **Cuándo te afecta:** si fabricas, importas o vendes envases o productos envasados. | **When it applies:** if you produce, import or sell packaging or packaged products. |
+| **Primer paso:** haz una lista de tus envases, materiales y mercados, y revisa tus registros, declaraciones y contribuciones. | **First step:** list your packaging, materials and markets, and check your registrations, declarations and contributions. |
+| En España, revisa el Real Decreto 1055/2022 de envases, tu sistema de RAP (por ejemplo, Ecoembes) y el impuesto especial sobre envases de plástico no reutilizables de la Ley 7/2022 `[VERIFICAR]`. El PPWR se aplica con carácter general desde el 12 de agosto de 2026, con plazos distintos según el requisito. | In Spain, check Royal Decree 1055/2022 on packaging, your EPR scheme (for example, Ecoembes) and the special tax on non-reusable plastic packaging under Law 7/2022 `[VERIFY]`. The PPWR has applied generally since August 12, 2026, with different deadlines for each requirement. |
+| **Límite:** los créditos de plástico no sustituyen tus obligaciones de RAP ni demuestran por sí solos el contenido reciclado de un envase. | **Limit:** plastic credits do not replace your EPR obligations and do not, on their own, prove the recycled content of any packaging. |
+
+**04 Emisiones: alcances 1, 2 y 3**
+
+| ES | EN |
+|---|---|
+| **Qué es:** la forma de ordenar un inventario de gases de efecto invernadero según el GHG Protocol. | **What it is:** the way to organize a greenhouse gas inventory under the GHG Protocol. |
+| **Alcance 1:** emisiones directas de fuentes propias (calderas, vehículos de empresa, procesos, fugas de refrigerantes). **Alcance 2:** electricidad, calor, vapor y frío comprados. **Alcance 3:** el resto de emisiones indirectas de la cadena de valor, aguas arriba y aguas abajo. | **Scope 1:** direct emissions from owned sources (boilers, company vehicles, processes, refrigerant leaks). **Scope 2:** purchased electricity, heat, steam and cooling. **Scope 3:** all other indirect emissions across the value chain, upstream and downstream. |
+| **Diagrama propio (SVG):** tu empresa en el centro, con las categorías 1–8 a la izquierda (aguas arriba) y las 9–15 a la derecha (aguas abajo). | **Original diagram (SVG):** your company in the center, categories 1–8 on the left (upstream) and 9–15 on the right (downstream). |
+| **Límite:** plástico y CO₂ miden cosas distintas. Apoyar el reciclaje con créditos CSR no reduce automáticamente tus emisiones; cualquier beneficio climático necesita una evaluación específica. | **Limit:** plastic and CO₂ measure different things. Supporting recycling with CSR credits does not automatically reduce your emissions; any climate benefit needs a specific assessment. |
+
+Las 15 categorías del alcance 3:
+
+| ES | EN |
+|---|---|
+| Aguas arriba: 1 Bienes y servicios comprados · 2 Bienes de capital · 3 Actividades de combustible y energía · 4 Transporte y distribución · 5 Residuos generados · 6 Viajes de negocios · 7 Desplazamientos de empleados · 8 Activos arrendados | Upstream: 1 Purchased goods and services · 2 Capital goods · 3 Fuel- and energy-related activities · 4 Transportation and distribution · 5 Waste generated · 6 Business travel · 7 Employee commuting · 8 Leased assets |
+| Aguas abajo: 9 Transporte y distribución · 10 Transformación de productos vendidos · 11 Uso de productos vendidos · 12 Fin de vida de productos vendidos · 13 Activos arrendados · 14 Franquicias · 15 Inversiones | Downstream: 9 Transportation and distribution · 10 Processing of sold products · 11 Use of sold products · 12 End-of-life treatment of sold products · 13 Leased assets · 14 Franchises · 15 Investments |
+
+**De la norma a la acción**
+
+| ES | EN |
+|---|---|
+| **H2:** De la norma a la acción | **H2:** From rules to action |
+| 1 Define objetivos, cantidad y periodo. · 2 Documenta el servicio, el proceso y las pruebas. · 3 Comunica tu aportación concreta, sin ampliar su alcance. | 1 Set goals, quantity and period. · 2 Document the service, the process and the evidence. · 3 Communicate your specific contribution without stretching its scope. |
+| ⓘ Esta guía es orientativa. Cada empresa debe confirmar su caso con sus asesores de sostenibilidad y cumplimiento normativo. | ⓘ This guide is for general guidance. Each company should confirm its case with its sustainability and compliance advisors. |
+| **Hablemos de tu empresa ↗** | **Let’s talk about your company ↗** |
+
+---
+
+### 5.4 GUÍA PARA PARTICULARES — `/creditos-de-plastico/particulares` · `/en/plastic-credits/individuals`
+
+**SEO**
+- ES: `Créditos de carbono y de plástico: guía para particulares | Núria Gelabert` · `Del carbono al plástico: qué es un crédito CSR, cómo funciona el servicio de Corsair, qué certificado obtienes y qué debes saber antes de decidir.`
+- EN: `Carbon and Plastic Credits: A Guide for Individuals | Núria Gelabert` · `From carbon to plastic: what a CSR credit is, how Corsair’s service works, which certificate you get and what to know before deciding.`
+
+| ES | EN |
+|---|---|
+| **H1:** Del carbono al plástico: guía para particulares | **H1:** From carbon to plastic: a guide for individuals |
+| Antes de elegir, entiende cómo nace un crédito ambiental, qué representa y qué implica participar. | Before choosing, understand how an environmental credit is created, what it represents and what taking part involves. |
+
+**01 Línea de tiempo**
+
+| ES | EN |
+|---|---|
+| **1997.** El Protocolo de Kioto fija compromisos internacionales de reducción de emisiones. | **1997.** The Kyoto Protocol sets international emission-reduction commitments. |
+| **2005.** Kioto entra en vigor y arranca el régimen de comercio de derechos de emisión de la UE (EU ETS). | **2005.** Kyoto enters into force and the EU Emissions Trading System (EU ETS) begins. |
+| **2021.** Verra lanza un estándar para documentar proyectos de recogida y reciclaje de plástico. | **2021.** Verra launches a standard for documenting plastic collection and recycling projects. |
+| ⓘ El mercado regulado de CO₂ y los programas voluntarios de plástico tienen reglas y fines distintos. | ⓘ The regulated CO₂ market and voluntary plastic programs have different rules and purposes. |
+
+**02 Crédito de carbono frente a crédito de plástico**
+
+| ES | EN |
+|---|---|
+| Un crédito de carbono representa emisiones reducidas o absorbidas. Un crédito de plástico representa trabajo sobre residuos: recogida, tratamiento o reciclaje. Cada programa tiene sus propias cantidades, reglas y verificaciones. | A carbon credit represents reduced or removed emissions. A plastic credit represents work on waste: collection, treatment or recycling. Each program has its own quantities, rules and checks. |
+
+**03 Cómo funciona el servicio**
+
+| ES | EN |
+|---|---|
+| **1** Eliges la cantidad de plástico, con el coste y las condiciones por escrito. | **1** You choose the amount of plastic, with the cost and terms in writing. |
+| **2** El plástico se procesa en la cadena industrial de Corsair y sus socios. | **2** The plastic is processed through the industrial chain of Corsair and its partners. |
+| **3** Los documentos y las verificaciones vinculan el trabajo confirmado con los créditos emitidos. | **3** Documents and checks link the confirmed work to the credits issued. |
+| **4** Los créditos se liberan de forma progresiva, a medida que se confirma el trabajo. | **4** Credits are released gradually as the work is confirmed. |
+
+**04 El certificado ambiental**
+
+| ES | EN |
+|---|---|
+| Puedes usar tus créditos para obtener un certificado de tu aportación. Los créditos utilizados se retiran y no pueden revenderse. | You can use your credits to obtain a certificate of your contribution. The credits used are retired and cannot be resold. |
+
+**05 Lo que debes saber**
+
+| ES | EN |
+|---|---|
+| ⓘ Los créditos CSR son recibos de servicio, no un producto de inversión. No hay rentabilidad ni liquidez garantizadas. Ninguna norma obliga por sí sola a nadie a comprar créditos CSR. | ⓘ CSR credits are service receipts, not an investment product. There is no guaranteed return or liquidity. No regulation on its own requires anyone to buy CSR credits. |
+| **¿Recibo todos los créditos de golpe?** No. Se liberan poco a poco, según el trabajo confirmado. Pide el calendario de tu servicio. | **Do I receive all the credits at once?** No. They are released gradually, depending on the confirmed work. Ask for your service schedule. |
+
+> **No incluir (decisión deliberada):** el gráfico de precios históricos del CO₂, el apartado de «posible venta» ni los enlaces a exchanges de criptoactivos que tiene Tentoni. En España, presentar un token como algo que puede revalorizarse o venderse con beneficio puede considerarse publicidad de criptoactivos, que está regulada por la CNMV, y contradice la propia definición de Corsair («recibo de servicio sin rentabilidad»). Si Núria quiere incluirlo, que lo valide antes un asesor legal.
+
+**Fuentes** (lista al final de la página, con enlaces): CMNUCC (Protocolo de Kioto), Comisión Europea (EU ETS), Verra (Plastic Standard, 2021) y términos y condiciones de Corsair Connect.
+
+---
+
+### 5.5 PREGUNTAS FRECUENTES, CONTACTO, GRACIAS Y LEGALES
+
+Reutiliza las del proyecto `nuria-web` (`src/i18n/faq.ts`, `Contact.astro`, `Thanks.astro`, `Legal.astro`) con estos cambios:
+
+- **Contacto:** H1 ES «Hablemos de tu proyecto» / EN «Let’s talk about your project».
+  - Añade un selector de tipo de consulta (botones de radio): **Particular · Empresa · Colaboración** / **Individual · Business · Partnership**. Va como campo `type` del formulario.
+  - Si se elige «Particular», los campos Empresa y Cargo pasan a ser opcionales.
+- **Privacidad:** añade que enviar el formulario no te suscribe a ninguna newsletter, y que no deben incluirse datos sensibles en el mensaje.
+
+### 5.6 NOTICIAS — `/noticias` · `/en/news`
+
+| ES | EN |
+|---|---|
+| **H1:** Noticias y análisis | **H1:** News and insights |
+| Novedades de Corsair y del sector, explicadas con fuentes. | Updates from Corsair and the industry, explained with sources. |
+| Filtros por etiqueta: Industria · Recogida · Transparencia · Normativa · Datos | Tag filters: Industry · Collection · Transparency · Regulation · Data |
+
+Cada noticia lleva: etiqueta, tiempo de lectura, «Fuente: Corsair» (o la que corresponda), título, subtítulo y **Leer la noticia ↗** / **Read the article ↗**. Todas con fecha visible y con `Article` en JSON-LD.
+
+Plantilla de artículo en `src/content/news/{es|en}/{slug}.md`. **Escribe los artículos con redacción propia** a partir de las fuentes originales, nunca copiando los de Tentoni. Primera noticia propuesta: el acuerdo de suministro de aceite de pirólisis entre Corsair y Shell, anunciado el 6 de septiembre de 2024 (fuente: nota de prensa de Corsair).
+
+Aviso al pie: «Cada noticia es una elaboración propia a partir de las fuentes citadas. Las afirmaciones se atribuyen a quien las hace.» / «Each article is our own write-up based on the sources cited. Statements are attributed to whoever made them.»
+
+### 5.7 CRÉDITOS DE IMÁGENES — `/creditos-de-imagenes` · `/en/image-credits`
+
+Una lista de cada imagen, con su autor o fuente y su licencia o permiso.
+
+---
+
+## 6. Comprobación final (el agente debe ejecutarla y reportarla)
+
+- [ ] `npm run build` pasa la comprobación SEO, incluidas las URL anidadas.
+- [ ] Todo el texto se ve en «Ver código fuente».
+- [ ] El globo se puede arrastrar, se pausa con el botón y muestra el SVG estático con `prefers-reduced-motion` o sin WebGL.
+- [ ] El reactor resalta los 4 puntos al hacer scroll en escritorio y se ve como lista en móvil.
+- [ ] El selector de idioma lleva a la página equivalente en todas las páginas.
+- [ ] Probado en 360 / 390 / 768 / 1024 / 1440 px, sin scroll horizontal.
+- [ ] Lighthouse en móvil ≥ 90 en Rendimiento (con el globo) y ≥ 95 en Accesibilidad, Buenas prácticas y SEO.
+- [ ] Las redirecciones 301 de las URL antiguas funcionan.
+- [ ] No queda ningún `[VERIFICAR]`, `[VERIFY]`, `{FECHA}` ni `{DATE}` en el HTML publicado.
+- [ ] Ninguna frase, ilustración ni foto procede de tentonigroup.com.

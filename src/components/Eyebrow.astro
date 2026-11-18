@@ -1,0 +1,4 @@
+---
+const {light=false}=Astro.props;
+---
+<p class:list={['eyebrow',{'eyebrow-light':light}]}><span aria-hidden="true"></span><slot/></p>

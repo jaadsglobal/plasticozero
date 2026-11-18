@@ -1,0 +1,48 @@
+{
+  "redirects": [
+    "/contacto",
+    "/contacto/",
+    "/contacto.html",
+    "/es/contacto",
+    "/en/contact",
+    "/en/contact/"
+  ],
+  "views": [
+    {
+      "lang": "es",
+      "width": 390,
+      "company": "passed",
+      "mediaSlots": 4,
+      "homeForm": 1,
+      "oldContactRedirect": "passed",
+      "mobileActionHiddenAtForm": "passed"
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "company": "passed",
+      "mediaSlots": 4,
+      "homeForm": 1,
+      "oldContactRedirect": "passed",
+      "mobileActionHiddenAtForm": "passed"
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "company": "passed",
+      "mediaSlots": 4,
+      "homeForm": 1,
+      "oldContactRedirect": "passed",
+      "mobileActionHiddenAtForm": "passed"
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "company": "passed",
+      "mediaSlots": 4,
+      "homeForm": 1,
+      "oldContactRedirect": "passed",
+      "mobileActionHiddenAtForm": "passed"
+    }
+  ]
+}

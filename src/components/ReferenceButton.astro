@@ -1,0 +1,5 @@
+---
+import Icon from './Icon.astro';
+const {href='#contacto',secondary=false,class:extra=''}=Astro.props;
+---
+<a href={href} class:list={['button',secondary?'button-secondary':'button-primary',extra]}><slot/><Icon/></a>

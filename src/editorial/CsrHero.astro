@@ -1,0 +1,5 @@
+---
+import {programmeImages,csrBadgeSeries} from '../config';import type {Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';const image=programmeImages.csrBadge;
+---
+<figure class="csr-hero-visual" data-csr-hero data-image-ready={Boolean(image.src)}><div class="csr-hero-stage">{image.src?<img class="csr-hero-art" src={image.src} alt={image.alt[lang]} width="1254" height="1254" fetchpriority="high" decoding="async"/>:<div class="csr-hero-art csr-image-reserve" role="img" aria-label={es?'Créditos de plástico CSR':'CSR plastic credits'}><span>CSR</span><p>{es?'CRÉDITOS DE PLÁSTICO':'PLASTIC CREDITS'}</p></div>}</div><figcaption><ul class="csr-badge-row" aria-label={es?'Serie de distintivos CSR':'CSR badge series'}>{csrBadgeSeries.map(badge=><li><img src={badge.src} alt={badge.label} width="112" height="112" loading="lazy" decoding="async"/></li>)}</ul><p>{es?'Retirada. Reciclaje. Transformación. Documentación.':'Removal. Recycling. Transformation. Documentation.'}</p></figcaption></figure>

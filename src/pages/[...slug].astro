@@ -1,0 +1,7 @@
+---
+import NewsPage from '../editorial/NewsPage.astro';import {isArticlePage} from '../editorial/routes';
+import Home from '../editorial/Home.astro';import Detail from '../editorial/Detail.astro';import {routes,pageKeys,type Locale,type PageKey} from '../editorial/routes';
+export function getStaticPaths(){return pageKeys.flatMap(page=>(['es','en'] as const).map(lang=>({params:{slug:routes[page][lang].slice(1)||undefined},props:{page,lang}})))}
+const {page,lang}=Astro.props as {page:PageKey;lang:Locale};
+---
+{page==='home'?<Home lang={lang}/>:isArticlePage(page)?<NewsPage lang={lang} page={page}/>:<Detail lang={lang} page={page}/>}

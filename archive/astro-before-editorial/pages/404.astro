@@ -1,0 +1,4 @@
+---
+import Layout from '../layouts/Layout.astro';import {getCopy} from '../i18n';import {routes} from '../i18n/routes';const c=getCopy('es');
+---
+<Layout lang="es" page="notFound"><section class="section"><div class="container narrow"><p class="eyebrow">404</p><h1>{c.ui.notFound}</h1><p>{c.ui.notFoundBody}</p><div class="hero-actions"><a class="button" href={routes.home.es}>{c.ui.homeLink}</a><a class="text-link" href={routes.contact.es}>{c.ui.book}</a><a class="text-link" href={routes.home.en} lang="en">English version</a></div></div></section></Layout>

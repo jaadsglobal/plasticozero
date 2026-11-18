@@ -1,0 +1,230 @@
+[
+  {
+    "url": "http://127.0.0.1:3137/",
+    "width": 390,
+    "tokens": {
+      "--navy": "#071d36",
+      "--white": "#fff",
+      "--green": "#49a87b",
+      "--blue": "#168db0",
+      "--ink": "#252d35",
+      "--sand": "#eff4f7",
+      "--line": "#d8e1e6",
+      "--muted": "#56636c",
+      "--radius": "6px"
+    },
+    "h1": {
+      "font": "500 42.12px / 45.0684px Fraunces, Georgia, serif",
+      "fontFamily": "Fraunces, Georgia, serif",
+      "fontWeight": "500",
+      "fontSize": "42.12px",
+      "letterSpacing": "-0.8424px",
+      "color": "rgb(7, 29, 54)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "body": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "0px 0px 78px",
+      "gap": "normal"
+    },
+    "hero": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "38px 0px 30px",
+      "gap": "normal"
+    },
+    "header": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "content": "PERSONAS · EMPRESAS · IMPACTOCréditos de plástico CSR: del residuo al reciclaje, con pruebasTe ayudo a entender y a dar el paso: cómo se recoge y se recicla el plástico, qué representa cada crédito y qué documentación lo respalda.Descubre cómo participar ↓Reserva una llamada ↗CSR / UN RECORRIDO CON PRUEBASARRASTRA PARA VER DÓNDE OCURRE ↔01España · Núria, punto de partida02Finlandia · planta de Corsair03Tailandia · operaciones de CorsairCONEXIONES REALESUn proceso que ocurre en el mundo realEl plástico se recoge, se clasifica y se transforma en plantas industriales. Cada crédito es la huella digital de ese trabajo.Fuente: operaciones de Corsair ↗TU RECORRIDOTres pasos para decidir con criterio01Entender. Qué es el servicio, de dónde salen los créditos y qué representan.02Elegir. Qué cantidad, en qué plazo y con qué condiciones.03Documentar. Qué certificado recibes y cómo puedes comprobarlo.Cómo funciona el proceso ↗Guía para empresas ↗01 — ECOSISTEMAUn mismo proceso, tres formas de participar01Personas. Para quien quiere entender qué compra y apoyar el reciclaje real. ↗02Empresas. Para marcas que quieren documentar una acción concreta sobre el plástico. ↗03Impacto. Recogida, reciclaje y pruebas de cada paso. ↗02 — PERSONASTu aportación, explicada con claridadDe los créditos de carbono a los de plástico: qué representa un crédito CSR, cómo se libera y qué certificado puedes obtener.Ver la guía para particulares ↗03 — EMPRESASUna acción sobre el plástico, con objetivos clarosEs una iniciativa voluntaria: puede apoyar tu informe de sostenibilidad, pero no sustituye tus obligaciones sobre envases ni tus declaraciones legales.Ver la guía para empresas ↗ECONOMÍA CIRCULARCRÉDITOS DE PLÁSTICOTRAZABILIDAD04 — IMPACTODel plástico al reciclaje, con pruebas en cada pasoEl plástico se recupera, se selecciona y se transforma mediante pirólisis en un aceite que puede volver a la industria química. El crédito CSR es el registro digital de ese trabajo.Ver el proceso y la documentación ↗05 — NÚRIA GELABERTUna persona que te lo explica todo antes de decidirSoy Núria Gelabert. Mi trabajo es que entiendas exactamente qué compras, por qué y cómo puedes explicarlo.Núria GelabertLinkedIn ↗",
+    "height": 6880
+  },
+  {
+    "url": "http://127.0.0.1:3137/en",
+    "width": 390,
+    "tokens": {
+      "--navy": "#071d36",
+      "--white": "#fff",
+      "--green": "#49a87b",
+      "--blue": "#168db0",
+      "--ink": "#252d35",
+      "--sand": "#eff4f7",
+      "--line": "#d8e1e6",
+      "--muted": "#56636c",
+      "--radius": "6px"
+    },
+    "h1": {
+      "font": "500 42.12px / 45.0684px Fraunces, Georgia, serif",
+      "fontFamily": "Fraunces, Georgia, serif",
+      "fontWeight": "500",
+      "fontSize": "42.12px",
+      "letterSpacing": "-0.8424px",
+      "color": "rgb(7, 29, 54)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "body": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "0px 0px 78px",
+      "gap": "normal"
+    },
+    "hero": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "38px 0px 30px",
+      "gap": "normal"
+    },
+    "header": {
+      "font": "17px / 29.75px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "17px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "content": "PEOPLE · BUSINESSES · IMPACTCSR Plastic Credits: from waste to recycling, with evidenceI help you understand it and take the next step: how plastic is collected and recycled, what each credit represents and what documentation backs it up.See how to take part ↓Book a call ↗CSR / A JOURNEY WITH EVIDENCEDRAG TO SEE WHERE IT HAPPENS ↔01Spain · Núria, the starting point02Finland · Corsair plant03Thailand · Corsair operationsREAL CONNECTIONSA process that happens in the real worldPlastic is collected, sorted and processed in industrial plants. Each credit is the digital trace of that work.Source: Corsair operations ↗YOUR PATHThree steps to decide with confidence01Understand. What the service is, where the credits come from and what they represent.02Choose. How much, over what timeframe and on what terms.03Document. Which certificate you receive and how you can verify it.How the process works ↗Business guide ↗01 — ECOSYSTEMOne process, three ways to take part01People. For those who want to understand what they are buying and support real recycling. ↗02Businesses. For brands that want to document a specific action on plastic. ↗03Impact. Collection, recycling and evidence for every step. ↗02 — PEOPLEYour contribution, clearly explainedFrom carbon credits to plastic credits: what a CSR credit represents, how it is released and which certificate you can obtain.Read the guide for individuals ↗03 — BUSINESSESAction on plastic, with clear goalsIt is a voluntary initiative: it can support your sustainability report, but it does not replace your packaging obligations or legal disclosures.Read the business guide ↗CIRCULAR ECONOMYPLASTIC CREDITSTRACEABILITY04 — IMPACTFrom plastic to recycling, with evidence at every stepPlastic is recovered, sorted and turned into an oil through pyrolysis that can go back into the chemical industry. The CSR credit is the digital record of that work.See the process and documentation ↗05 — NÚRIA GELABERTSomeone who explains everything before you decideI’m Núria Gelabert. My job is to make sure you understand exactly what you are buying, why and how to explain it.Núria GelabertLinkedIn ↗",
+    "height": 6608
+  },
+  {
+    "url": "http://127.0.0.1:3137/",
+    "width": 1440,
+    "tokens": {
+      "--navy": "#071d36",
+      "--white": "#fff",
+      "--green": "#49a87b",
+      "--blue": "#168db0",
+      "--ink": "#252d35",
+      "--sand": "#eff4f7",
+      "--line": "#d8e1e6",
+      "--muted": "#56636c",
+      "--radius": "6px"
+    },
+    "h1": {
+      "font": "500 73.44px / 79.3152px Fraunces, Georgia, serif",
+      "fontFamily": "Fraunces, Georgia, serif",
+      "fontWeight": "500",
+      "fontSize": "73.44px",
+      "letterSpacing": "-1.4688px",
+      "color": "rgb(7, 29, 54)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "body": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "hero": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "76px 0px 60px",
+      "gap": "normal"
+    },
+    "header": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "content": "PERSONAS · EMPRESAS · IMPACTOCréditos de plástico CSR: del residuo al reciclaje, con pruebasTe ayudo a entender y a dar el paso: cómo se recoge y se recicla el plástico, qué representa cada crédito y qué documentación lo respalda.Descubre cómo participar ↓Reserva una llamada ↗CSR / UN RECORRIDO CON PRUEBASARRASTRA PARA VER DÓNDE OCURRE ↔01España · Núria, punto de partida02Finlandia · planta de Corsair03Tailandia · operaciones de CorsairCONEXIONES REALESUn proceso que ocurre en el mundo realEl plástico se recoge, se clasifica y se transforma en plantas industriales. Cada crédito es la huella digital de ese trabajo.Fuente: operaciones de Corsair ↗TU RECORRIDOTres pasos para decidir con criterio01Entender. Qué es el servicio, de dónde salen los créditos y qué representan.02Elegir. Qué cantidad, en qué plazo y con qué condiciones.03Documentar. Qué certificado recibes y cómo puedes comprobarlo.Cómo funciona el proceso ↗Guía para empresas ↗01 — ECOSISTEMAUn mismo proceso, tres formas de participar01Personas. Para quien quiere entender qué compra y apoyar el reciclaje real. ↗02Empresas. Para marcas que quieren documentar una acción concreta sobre el plástico. ↗03Impacto. Recogida, reciclaje y pruebas de cada paso. ↗02 — PERSONASTu aportación, explicada con claridadDe los créditos de carbono a los de plástico: qué representa un crédito CSR, cómo se libera y qué certificado puedes obtener.Ver la guía para particulares ↗03 — EMPRESASUna acción sobre el plástico, con objetivos clarosEs una iniciativa voluntaria: puede apoyar tu informe de sostenibilidad, pero no sustituye tus obligaciones sobre envases ni tus declaraciones legales.Ver la guía para empresas ↗ECONOMÍA CIRCULARCRÉDITOS DE PLÁSTICOTRAZABILIDAD04 — IMPACTODel plástico al reciclaje, con pruebas en cada pasoEl plástico se recupera, se selecciona y se transforma mediante pirólisis en un aceite que puede volver a la industria química. El crédito CSR es el registro digital de ese trabajo.Ver el proceso y la documentación ↗05 — NÚRIA GELABERTUna persona que te lo explica todo antes de decidirSoy Núria Gelabert. Mi trabajo es que entiendas exactamente qué compras, por qué y cómo puedes explicarlo.Núria GelabertLinkedIn ↗",
+    "height": 5395
+  },
+  {
+    "url": "http://127.0.0.1:3137/en",
+    "width": 1440,
+    "tokens": {
+      "--navy": "#071d36",
+      "--white": "#fff",
+      "--green": "#49a87b",
+      "--blue": "#168db0",
+      "--ink": "#252d35",
+      "--sand": "#eff4f7",
+      "--line": "#d8e1e6",
+      "--muted": "#56636c",
+      "--radius": "6px"
+    },
+    "h1": {
+      "font": "500 73.44px / 79.3152px Fraunces, Georgia, serif",
+      "fontFamily": "Fraunces, Georgia, serif",
+      "fontWeight": "500",
+      "fontSize": "73.44px",
+      "letterSpacing": "-1.4688px",
+      "color": "rgb(7, 29, 54)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "body": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "hero": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(37, 45, 53)",
+      "padding": "76px 0px 60px",
+      "gap": "normal"
+    },
+    "header": {
+      "font": "18px / 31.5px Inter, Arial, sans-serif",
+      "fontFamily": "Inter, Arial, sans-serif",
+      "fontWeight": "400",
+      "fontSize": "18px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "padding": "0px",
+      "gap": "normal"
+    },
+    "content": "PEOPLE · BUSINESSES · IMPACTCSR Plastic Credits: from waste to recycling, with evidenceI help you understand it and take the next step: how plastic is collected and recycled, what each credit represents and what documentation backs it up.See how to take part ↓Book a call ↗CSR / A JOURNEY WITH EVIDENCEDRAG TO SEE WHERE IT HAPPENS ↔01Spain · Núria, the starting point02Finland · Corsair plant03Thailand · Corsair operationsREAL CONNECTIONSA process that happens in the real worldPlastic is collected, sorted and processed in industrial plants. Each credit is the digital trace of that work.Source: Corsair operations ↗YOUR PATHThree steps to decide with confidence01Understand. What the service is, where the credits come from and what they represent.02Choose. How much, over what timeframe and on what terms.03Document. Which certificate you receive and how you can verify it.How the process works ↗Business guide ↗01 — ECOSYSTEMOne process, three ways to take part01People. For those who want to understand what they are buying and support real recycling. ↗02Businesses. For brands that want to document a specific action on plastic. ↗03Impact. Collection, recycling and evidence for every step. ↗02 — PEOPLEYour contribution, clearly explainedFrom carbon credits to plastic credits: what a CSR credit represents, how it is released and which certificate you can obtain.Read the guide for individuals ↗03 — BUSINESSESAction on plastic, with clear goalsIt is a voluntary initiative: it can support your sustainability report, but it does not replace your packaging obligations or legal disclosures.Read the business guide ↗CIRCULAR ECONOMYPLASTIC CREDITSTRACEABILITY04 — IMPACTFrom plastic to recycling, with evidence at every stepPlastic is recovered, sorted and turned into an oil through pyrolysis that can go back into the chemical industry. The CSR credit is the digital record of that work.See the process and documentation ↗05 — NÚRIA GELABERTSomeone who explains everything before you decideI’m Núria Gelabert. My job is to make sure you understand exactly what you are buying, why and how to explain it.Núria GelabertLinkedIn ↗",
+    "height": 5244
+  }
+]

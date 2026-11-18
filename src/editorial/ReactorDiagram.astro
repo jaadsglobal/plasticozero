@@ -1,0 +1,26 @@
+---
+const {lang='es',interactive=false}=Astro.props;const es=lang==='es';
+---
+<svg class="reactor-diagram" viewBox="0 0 1100 620" role="img" aria-label={es?'Esquema técnico propio: tolva y puerta de carga, reactor con quemadores, condensador y circuitos separados de gas y aceite':'Original technical diagram: hopper and loading hatch, reactor with burners, condenser and separate gas and oil circuits'}>
+<g stroke="var(--line)" stroke-width="1" fill="none"><path d="M25 505h1050M25 535h1050M85 60v490M485 60v490M805 60v490" stroke-dasharray="4 7"/><path d="M50 95h985m-985-6v12m985-12v12M80 550h465m-465-6v12m465-12v12"/></g>
+<g stroke="var(--navy)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M45 180h130l-28 65H73z" fill="var(--sage)"/><path d="M73 245h74v33H73zm14 33v38h45v-38M52 175h116v-20H52zm5-20 15-23h82l14 23"/><path d="M111 314v31h51m-51-20v-11"/>
+<path d="M175 285h310a75 75 0 0 1 0 150H175z" fill="var(--sand)"/><ellipse cx="175" cy="360" rx="38" ry="75" fill="var(--white)"/><ellipse cx="175" cy="360" rx="28" ry="61"/><path d="M167 337h16v47h-16zM144 335l10-4m-10 55 10 4M206 310l11-8m-11 116 11 8"/>
+{[0,1,2,3,4].map(i=><path d={`M${237+i*50} 285q43 70 0 150`}/>)}
+<path d="M230 435v65h32v-65m196 0v65h32v-65M215 452h292v34H215zM266 286v-38h44v38m10 0v-38h22v38M283 248v-23h45v23m-36-23v-20h20v20"/>
+<circle cx="302" cy="191" r="17" fill="var(--white)"/><path d="m302 191 8-8m-8-25v7m-18 16h7"/>
+<path d="M512 287v-74h170v47m-157-47v-15h143v15" stroke="var(--blue)" stroke-width="4"/>
+<rect x="630" y="260" width="146" height="158" rx="8" fill="var(--white)"/><path d="M645 275h114v127H645zM653 290h99m-99 20h99m-99 20h99m-99 20h99m-99 20h99m-99 20h99" stroke="var(--blue)"/>
+<path d="M657 418v82m95-82v82m-111-70h126m-126 25h126m-126 25h126"/><path d="M685 260v-52h99v-35h-75" stroke="var(--green)" stroke-width="3"/>
+<path d="M776 302h75v-48h125v195h-43" stroke="var(--blue)" stroke-width="3"/>
+<path d="M699 418v46h123v-83h65" stroke="var(--green)" stroke-width="3"/>
+<path d="M878 380v99c0 24 80 24 80 0v-99" fill="var(--sand)"/><ellipse cx="918" cy="380" rx="40" ry="17" fill="var(--white)"/><path d="M895 420h47m-47 15h47M902 397v-36h32v36m-16 139v-32"/>
+<path d="M976 254v-105H395v325" stroke="var(--blue)" stroke-width="2.5" stroke-dasharray="8 6"/>
+<g fill="var(--navy)">{[0,1,2].map(i=><path d={`M${285+i*72} 446h35v27h-35z`}/>)}</g>
+<g stroke="var(--blue)" stroke-width="2.5">{[0,1,2].map(i=><path d={`m${294+i*72} 440 8-14 8 14`}/>)}</g>
+<path d="M535 348h30m-10-8 10 8-10 8m238-62h27m-10-8 10 8-10 8m-112 37v27m-8-10 8 10 8-10" stroke="var(--blue)"/>
+<path d="M795 173h-27m10-8-10 8 10 8m-375-24h-27m10-8-10 8 10 8" stroke="var(--green)"/>
+<path d="M40 505v-92h67m-56 10v60m15-60v60m15-60v60m15-60v60"/>
+</g>
+{interactive&&<g class="reactor-hotspots" fill="var(--blue)" stroke="var(--white)" stroke-width="6"><circle data-reactor-point="0" cx="111" cy="209" r="11"/><circle data-reactor-point="1" cx="370" cy="355" r="11"/><circle data-reactor-point="2" cx="704" cy="329" r="11"/><circle data-reactor-point="3" cx="918" cy="432" r="11"/></g>}
+</svg>

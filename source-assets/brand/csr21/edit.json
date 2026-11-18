@@ -1,0 +1,5 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: background-extraction. Edit target: the supplied hexagonal CSR badge whose central white text is exactly '21'. Remove ONLY the solid black background OUTSIDE its continuous hexagonal outline and make the exterior truly transparent alpha. Preserve the badge design, all white geometric floral curves, the exact central text '21', dark interior shading and the original vivid red, hot pink, fuchsia and violet colors. Keep dark areas INSIDE the badge opaque. Do not redesign, replace text, recolor, add text, or change the pattern. Keep all six corners uncut, with a clean small transparent margin. No isolated pixels or colored specks outside the badge. Output one clean transparent PNG, suitable as a small website badge.",
+  "output": "public/images/brand/csr21/badge.png"
+}

@@ -1,0 +1,595 @@
+# BRIEF PARA VS CODE — Web bilingüe de Núria Gelabert (créditos de plástico CSR para empresas)
+
+> **Para el agente de VS Code:** este documento es la especificación completa. Constrúyelo tal cual. Los textos están revisados en español y en inglés: **no los reescribas ni los "mejores"**. Todo lo que aparece como `{{ASÍ}}` es un dato pendiente y todo lo marcado como `[VERIFICAR]` tiene que confirmarlo Núria antes de publicar. Si un `[VERIFICAR]` no se puede confirmar, **elimina esa frase**: no la inventes ni la sustituyas.
+
+---
+
+## 0. Datos pendientes (rellenar antes de publicar)
+
+| Placeholder | Qué es |
+|---|---|
+| `{{DOMINIO}}` | Dominio sin www, p. ej. `nuriagelabert.com` |
+| `{{EMAIL}}` | Email de contacto de Núria |
+| `{{TELEFONO}}` | Teléfono (opcional) |
+| `{{LINKEDIN_URL}}` | Perfil de LinkedIn de Núria |
+| `{{RELACION_CORSAIR_ES}}` / `{{RELACION_CORSAIR_EN}}` | Cómo describe Núria su relación con Corsair, con la fórmula aprobada (p. ej. "distribuidora independiente del programa de créditos CSR de Corsair" / "independent distributor of Corsair's CSR Plastic Credit program") |
+| `{{TITULAR_LEGAL}}`, `{{NIF}}`, `{{DOMICILIO}}` | Datos para el aviso legal (obligatorios por la LSSI) |
+| `{{FORM_ENDPOINT}}` | Webhook que recibe el formulario (N8N → GoHighLevel) |
+| `{{CALENDAR_EMBED_URL}}` | URL del calendario de reservas (GHL o Calendly) |
+| `{{GTM_ID}}` | Contenedor de Google Tag Manager |
+| `{{FOTO_NURIA}}` | Retrato profesional de Núria |
+
+---
+
+## 1. Stack y regla número uno: HTML estático, nada de renderizado en cliente
+
+En jaadsglobal.com el contenido se pintaba con JavaScript en el navegador y Google no lo leía bien. **Aquí no puede repetirse.**
+
+- **Framework:** Astro (última versión estable) con `output: 'static'`. Todas las páginas se generan como HTML completo al compilar.
+- **Prueba obligatoria:** con "Ver código fuente" (no con el inspector) tiene que verse todo el texto de cada página. Si un texto solo aparece tras ejecutar JS, está mal.
+- **JavaScript mínimo:** solo para validar el formulario, el banner de cookies, el menú móvil y la persistencia de UTM. Nada de React, Vue ni frameworks de cliente para el contenido.
+- **Estilos:** Tailwind CSS o CSS propio. Cero librerías de animación pesadas.
+- **Hosting:** Vercel.
+- **Textos:** en `src/i18n/es.ts` y `src/i18n/en.ts` (un objeto por página) para que cambiar un texto no obligue a tocar la maquetación.
+
+---
+
+## 2. URL limpias, canónicas y hreflang (sin errores esta vez)
+
+### 2.1 Reglas fijas
+
+1. **Sin barra final** en ninguna URL: `/como-funciona`, nunca `/como-funciona/`.
+2. **Sin `.html`** en ninguna URL.
+3. **Sin www**: `https://{{DOMINIO}}` es la versión buena; `www.` redirige con 301 (se configura en Vercel → Domains).
+4. **Siempre HTTPS.**
+5. **Slugs en minúsculas, sin tildes, sin ñ y con guiones.**
+6. **Español sin prefijo** (idioma por defecto) e **inglés con `/en`**.
+7. **Cada página tiene su canónica apuntando a sí misma**, con URL absoluta, sin parámetros y sin barra final. **Nunca** apunta a la home ni al otro idioma.
+8. **No hay redirección automática según el idioma del navegador**: perjudica al SEO y a los anuncios. El cambio de idioma es un enlace visible.
+
+### 2.2 Mapa de URL
+
+| Página | Español | Inglés | Indexar |
+|---|---|---|---|
+| Inicio | `/` | `/en` | Sí |
+| Cómo funciona | `/como-funciona` | `/en/how-it-works` | Sí |
+| Documentación | `/documentacion` | `/en/documentation` | Sí |
+| Preguntas frecuentes | `/preguntas-frecuentes` | `/en/faq` | Sí |
+| Sobre mí | `/sobre-mi` | `/en/about` | Sí |
+| Contacto | `/contacto` | `/en/contact` | Sí |
+| Gracias | `/gracias` | `/en/thank-you` | **No** (`noindex, nofollow`, fuera del sitemap) |
+| Aviso legal | `/aviso-legal` | `/en/legal-notice` | Sí |
+| Privacidad | `/privacidad` | `/en/privacy` | Sí |
+| Cookies | `/cookies` | `/en/cookies` | Sí |
+| 404 | `404.html` en español con enlace a la versión inglesa | — | No |
+
+### 2.3 Configuración
+
+`astro.config.mjs`:
+
+```js
+import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
+
+export default defineConfig({
+  site: 'https://{{DOMINIO}}',
+  trailingSlash: 'never',
+  build: { format: 'file' },
+  i18n: {
+    defaultLocale: 'es',
+    locales: ['es', 'en'],
+    routing: { prefixDefaultLocale: false },
+  },
+  integrations: [
+    sitemap({
+      i18n: { defaultLocale: 'es', locales: { es: 'es', en: 'en' } },
+      filter: (page) => !/\/(gracias|en\/thank-you)$/.test(page.replace(/\/$/, '')),
+    }),
+  ],
+});
+```
+
+`vercel.json`:
+
+```json
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/index", "destination": "/", "permanent": true },
+    { "source": "/en/index", "destination": "/en", "permanent": true },
+    { "source": "/es", "destination": "/", "permanent": true },
+    { "source": "/es/:path*", "destination": "/:path*", "permanent": true }
+  ]
+}
+```
+
+- Los slugs traducidos se crean como archivos reales en `src/pages/` y `src/pages/en/`.
+- Crea `src/i18n/routes.ts` con la tabla de pares (es ↔ en) del punto 2.2. **De esa tabla salen** el selector de idioma, las etiquetas hreflang y los enlaces internos. Ninguna URL se escribe a mano dentro de los componentes.
+
+### 2.4 `<head>` de cada página (componente `SEOHead.astro`)
+
+Ejemplo para `/como-funciona`:
+
+```html
+<html lang="es">
+<title>…</title>
+<meta name="description" content="…">
+<link rel="canonical" href="https://{{DOMINIO}}/como-funciona">
+<link rel="alternate" hreflang="es" href="https://{{DOMINIO}}/como-funciona">
+<link rel="alternate" hreflang="en" href="https://{{DOMINIO}}/en/how-it-works">
+<link rel="alternate" hreflang="x-default" href="https://{{DOMINIO}}/como-funciona">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://{{DOMINIO}}/como-funciona">
+<meta property="og:title" content="…">
+<meta property="og:description" content="…">
+<meta property="og:image" content="https://{{DOMINIO}}/og/og-es.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="…">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+```
+
+- En inglés: `lang="en"`, `og:locale` = `en_US`, `og:locale:alternate` = `es_ES`, e imagen `og-en.jpg`.
+- `x-default` apunta siempre a la versión española.
+- Los hreflang son **recíprocos**: si la página ES enlaza a la EN, la EN enlaza a la ES.
+- En `/gracias` y `/en/thank-you`: `<meta name="robots" content="noindex, nofollow">`, sin hreflang.
+
+### 2.5 robots.txt
+
+```
+User-agent: *
+Allow: /
+Disallow: /gracias
+Disallow: /en/thank-you
+
+Sitemap: https://{{DOMINIO}}/sitemap-index.xml
+```
+
+### 2.6 Datos estructurados (JSON-LD, generados en el HTML)
+
+- **Inicio:** `WebSite` + `Person` (Núria: `name`, `jobTitle`, `url`, `sameAs` → LinkedIn) + `ProfessionalService` (nombre, `areaServed`: "ES" y "EU", `availableLanguage`: es y en).
+- **Preguntas frecuentes:** `FAQPage` con exactamente las mismas preguntas y respuestas visibles.
+- **Páginas interiores:** `BreadcrumbList` (Inicio › Página).
+- Cada idioma, con sus textos traducidos.
+
+---
+
+## 3. Recorrido del cliente
+
+**Público:** responsables de sostenibilidad, ESG, compras y dirección general de empresas, sobre todo con tráfico de LinkedIn Ads.
+
+```
+Anuncio LinkedIn (con UTM)
+   ↓
+Inicio (/ o /en)  ── entiende la oferta en 5 segundos ──→ CTA «Reserva una llamada de 30 minutos»
+   ↓ (si necesita más información)
+Cómo funciona → Documentación → Preguntas frecuentes
+   ↓ (en cada página hay un CTA a Contacto)
+Contacto (formulario corto)
+   ↓
+Gracias (elige día y hora en el calendario) ← AQUÍ SE MIDE LA CONVERSIÓN
+```
+
+**Reglas del recorrido:**
+- Cada página termina con el **mismo bloque de CTA final**, que lleva a Contacto.
+- En móvil hay una **barra fija inferior** con el botón «Reservar llamada» / «Book a call», que se oculta en Contacto y en Gracias.
+- Desde Contacto **no** hay enlaces que saquen al usuario del formulario, salvo el menú.
+- El selector de idioma lleva a la **página equivalente**, no a la home.
+
+---
+
+## 4. Navegación (igual en todas las páginas)
+
+**Cabecera ES:** `Núria Gelabert` (logo textual → `/`) · `Cómo funciona` · `Documentación` · `Preguntas frecuentes` · `Sobre mí` · `ES | EN` · **[Reservar llamada]** (→ `/contacto`)
+
+**Header EN:** `Núria Gelabert` (→ `/en`) · `How it works` · `Documentation` · `FAQ` · `About` · `ES | EN` · **[Book a call]** (→ `/en/contact`)
+
+En móvil: menú hamburguesa accesible (`<button aria-expanded>`), con el botón de reserva siempre visible fuera del menú.
+
+**Pie ES:**
+- Columna 1: «Núria Gelabert — Créditos de plástico CSR para empresas».
+- Columna 2: enlaces de la cabecera.
+- Columna 3: `{{EMAIL}}` · `{{TELEFONO}}` · LinkedIn.
+- Columna 4: Aviso legal · Privacidad · Cookies · «Configurar cookies» (reabre el banner).
+- Aviso de transparencia (obligatorio, en todas las páginas):
+  > Núria Gelabert es {{RELACION_CORSAIR_ES}}. Esta no es la web oficial de Corsair.
+- © {año actual} Núria Gelabert.
+
+**Footer EN:**
+- Column 1: "Núria Gelabert — CSR Plastic Credits for businesses".
+- Column 2: header links.
+- Column 3: `{{EMAIL}}` · `{{TELEFONO}}` · LinkedIn.
+- Column 4: Legal notice · Privacy · Cookies · "Cookie settings".
+- Transparency notice:
+  > Núria Gelabert is {{RELACION_CORSAIR_EN}}. This is not Corsair's official website.
+- © {current year} Núria Gelabert.
+
+---
+
+## 5. Textos por página (ES y EN)
+
+> **Reglas de redacción que el agente NO debe saltarse:**
+> - No usar «neutro en plástico», «neutralidad plástica», «plastic neutral», «eco», «ecológico», «sostenible» ni «green» como afirmación sobre productos.
+> - No presentar los créditos como inversión, activo ni producto financiero, ni hablar de rentabilidad, revalorización o tokens como atractivo.
+> - No inventar testimonios, logos de clientes ni cifras.
+> - Español con tuteo y en inglés estadounidense (US English) en todo el sitio.
+
+---
+
+### 5.1 INICIO — `/` · `/en`
+
+**SEO**
+- ES title: `Créditos de plástico CSR para empresas | Núria Gelabert`
+- ES description: `Financia la recogida y el reciclaje de residuos plásticos con los créditos CSR de Corsair y documéntalo en tu informe de sostenibilidad.`
+- EN title: `CSR Plastic Credits for Businesses | Núria Gelabert`
+- EN description: `Fund the collection and recycling of plastic waste with Corsair's CSR Plastic Credits and document it in your sustainability report.`
+
+**1 · Hero**
+
+| ES | EN |
+|---|---|
+| Etiqueta: `PARA EMPRESAS` | Kicker: `FOR BUSINESSES` |
+| **H1:** Créditos de plástico para empresas, con documentación para tu informe de sostenibilidad | **H1:** Plastic credits for businesses, with documentation for your sustainability report |
+| Con los créditos CSR de Corsair, tu empresa financia la recogida y el reciclaje de residuos plásticos y recibe un registro digital de cada crédito. Te acompaño desde el primer cálculo hasta la documentación final. | With Corsair's CSR Plastic Credits, your company funds the collection and recycling of plastic waste and receives a digital record of every credit. I'll guide you from the first estimate to the final documentation. |
+| Botón principal: **Reserva una llamada de 30 minutos** → `/contacto` | Primary button: **Book a 30-minute call** → `/en/contact` |
+| Botón secundario: **Ver cómo funciona** → `/como-funciona` | Secondary button: **See how it works** → `/en/how-it-works` |
+| Franja de confianza: Acción voluntaria · Registro digital de cada crédito · Atención en español e inglés | Trust strip: Voluntary action · Digital record of every credit · Support in English and Spanish |
+
+Imagen del hero: retrato de Núria o foto real de recogida o de planta, cedida por Corsair con permiso. Nada de tortugas ni océanos genéricos de banco de imágenes.
+
+**2 · Por qué ahora / Why now**
+
+| ES | EN |
+|---|---|
+| **H2:** Tu empresa usa plástico. La pregunta es qué hace al respecto. | **H2:** Your company uses plastic. The question is what it does about it. |
+| Clientes, inversores y equipos piden pruebas concretas de lo que hacen las empresas por el medio ambiente. Desde el 27 de septiembre de 2026, la normativa europea prohíbe las afirmaciones ambientales genéricas sin pruebas en la comunicación con consumidores. Ya no basta con decir: hay que hacer algo medible y poder documentarlo. | Customers, investors and employees want concrete evidence of what companies do for the environment. Since September 27, 2026, EU rules have banned unsubstantiated generic environmental claims in consumer communications. Saying it is no longer enough: you need measurable action that you can document. |
+
+**3 · Qué es un crédito CSR / What a CSR Plastic Credit is**
+
+| ES | EN |
+|---|---|
+| **H2:** Qué es un crédito de plástico CSR | **H2:** What a CSR Plastic Credit is |
+| Es un recibo digital emitido por Corsair que acredita que se ha retirado del entorno una cantidad concreta de residuo plástico. Tu empresa adquiere los créditos correspondientes a la cantidad de plástico que quiere compensar y estos se retiran a su nombre, para que no puedan volver a usarse. | It is a digital receipt issued by Corsair certifying that a specific amount of plastic waste has been removed from the environment. Your company acquires the credits matching the amount of plastic it wants to offset, and they are retired in its name so they cannot be used again. |
+| Corsair es una empresa de reciclaje que transforma residuos plásticos domésticos en aceite de pirólisis, una materia prima que vuelve a la industria química. Cuenta con instalaciones en Tailandia y Finlandia. `[VERIFICAR: instalaciones actuales]` | Corsair is a recycling company that turns household plastic waste into pyrolysis oil, a feedstock that goes back into the chemical industry. It operates facilities in Thailand and Finland. `[VERIFY: current facilities]` |
+
+**4 · Cómo funciona en 4 pasos / How it works in 4 steps**
+
+| ES | EN |
+|---|---|
+| **H2:** Cómo funciona, en cuatro pasos | **H2:** How it works, in four steps |
+| **01 · Diagnóstico.** Estimamos cuánto plástico utiliza tu empresa al año (envases, embalajes y consumibles) a partir de tus datos. | **01 · Assessment.** We estimate how much plastic your company uses each year (packaging, wrapping and consumables) based on your data. |
+| **02 · Propuesta.** Recibes por escrito una propuesta con la cantidad de créditos, el calendario y las condiciones. Sin compromiso. | **02 · Proposal.** You receive a written proposal with the number of credits, the timeline and the terms. No commitment. |
+| **03 · Adquisición y retirada.** Tu empresa adquiere los créditos y estos se retiran a su nombre en el registro digital. | **03 · Purchase and retirement.** Your company acquires the credits, and they are retired in its name in the digital registry. |
+| **04 · Documentación.** Recibes la documentación para incluir esta acción en tu informe de sostenibilidad y en tu comunicación corporativa. | **04 · Documentation.** You receive the documentation to include this action in your sustainability report and corporate communications. |
+| Enlace: **Ver el proceso completo →** `/como-funciona` | Link: **See the full process →** `/en/how-it-works` |
+
+**5 · Para quién / Who it's for**
+
+| ES | EN |
+|---|---|
+| **H2:** Pensado para equipos de sostenibilidad, ESG y dirección | **H2:** Built for sustainability, ESG and leadership teams |
+| • Empresas que preparan un informe de sostenibilidad o una memoria ESG. | • Companies preparing a sustainability or ESG report. |
+| • Marcas que utilizan envases o embalajes de plástico. | • Brands that use plastic packaging. |
+| • Proveedores que responden a cuestionarios de sostenibilidad de sus clientes o a licitaciones. | • Suppliers answering sustainability questionnaires from customers or in tenders. |
+| • Equipos directivos que quieren una acción concreta y medible. | • Leadership teams looking for concrete, measurable action. |
+
+**6 · Qué es y qué no es / What it is and what it isn't**
+
+| ES | EN |
+|---|---|
+| **H2:** Claridad desde el principio | **H2:** Clear from the start |
+| **Es:** una acción voluntaria, medible y documentada para financiar la recogida y el reciclaje de residuos plásticos. | **It is:** a voluntary, measurable and documented action that funds the collection and recycling of plastic waste. |
+| **No es:** un sustituto de tus obligaciones legales sobre envases y residuos. | **It is not:** a substitute for your legal obligations on packaging and waste. |
+| **No es:** una inversión ni un producto financiero. No ofrece rentabilidad. | **It is not:** an investment or a financial product. It offers no financial return. |
+| **No es:** una autorización para afirmar que tus productos son «neutros en plástico». Te ayudo a comunicarlo de forma correcta. | **It is not:** permission to claim your products are "plastic neutral." I'll help you communicate it the right way. |
+
+**7 · Prueba social (solo si existe)**
+Oculta esta sección hasta que haya testimonios o empresas reales con permiso por escrito. Si hay contenido:
+- ES H2: `Empresas que ya participan`
+- EN H2: `Companies already taking part`
+
+**8 · Quién te acompaña / Who will guide you**
+
+| ES | EN |
+|---|---|
+| **H2:** Quién te acompaña | **H2:** Who will guide you |
+| Soy Núria Gelabert, {{RELACION_CORSAIR_ES}}. Ayudo a empresas a entender los créditos de plástico, a calcular qué cantidad tiene sentido para ellas y a documentarlo con rigor. `[Núria: añade 1 frase sobre tu experiencia]` | I'm Núria Gelabert, {{RELACION_CORSAIR_EN}}. I help companies understand plastic credits, work out the amount that makes sense for them and document it rigorously. `[Núria: add one sentence about your experience]` |
+| Enlace: **Conóceme →** `/sobre-mi` | Link: **About me →** `/en/about` |
+
+**9 · Preguntas frecuentes (avance)**
+Muestra las preguntas 1, 3 y 7 del apartado 5.4 (acordeón con `<details>`).
+- Enlace ES: **Ver todas las preguntas →** `/preguntas-frecuentes`
+- Link EN: **See all questions →** `/en/faq`
+
+**10 · CTA final (el mismo bloque en todas las páginas)**
+
+| ES | EN |
+|---|---|
+| **H2:** Hablemos de tu empresa | **H2:** Let's talk about your company |
+| En 30 minutos vemos cuánto plástico utiliza tu empresa, si esta acción encaja con tus objetivos y qué documentación necesitarías. Sin compromiso. | In 30 minutes, we'll look at how much plastic your company uses, whether this action fits your goals and what documentation you would need. No commitment. |
+| Botón: **Reserva una llamada de 30 minutos** → `/contacto` | Button: **Book a 30-minute call** → `/en/contact` |
+
+---
+
+### 5.2 CÓMO FUNCIONA — `/como-funciona` · `/en/how-it-works`
+
+**SEO**
+- ES title: `Cómo funcionan los créditos de plástico CSR | Núria Gelabert`
+- ES description: `Del diagnóstico a la documentación: así funciona el proceso para que tu empresa financie la recogida y el reciclaje de plástico con créditos CSR.`
+- EN title: `How CSR Plastic Credits Work | Núria Gelabert`
+- EN description: `From assessment to documentation: how your company funds the collection and recycling of plastic waste with CSR Plastic Credits.`
+
+| ES | EN |
+|---|---|
+| **H1:** Cómo funcionan los créditos de plástico CSR | **H1:** How CSR Plastic Credits work |
+| Un proceso sencillo, con cuatro pasos y todo por escrito. | A simple four-step process, with everything in writing. |
+
+**Los cuatro pasos en detalle / The four steps in detail** (H2, con un H3 por paso)
+
+| ES | EN |
+|---|---|
+| **H3 · 1. Diagnóstico.** En la primera llamada revisamos qué tipos de plástico utiliza tu empresa y en qué cantidad. Si no tienes el dato exacto, partimos de una estimación razonable (compras de envases, embalajes y consumibles) y la afinamos contigo. | **H3 · 1. Assessment.** On our first call, we review which types of plastic your company uses and in what quantities. If you don't have the exact figure, we start from a reasonable estimate (purchases of packaging, wrapping and consumables) and refine it together. |
+| **H3 · 2. Propuesta.** Te envío una propuesta por escrito con la cantidad de créditos, el precio, el calendario y las condiciones. Puedes compartirla con tu equipo antes de decidir. | **H3 · 2. Proposal.** I send you a written proposal with the number of credits, price, timeline and terms. You can share it with your team before deciding. |
+| **H3 · 3. Adquisición y retirada.** Tu empresa adquiere los créditos, que se retiran a su nombre. Una vez retirado, un crédito no puede venderse ni volver a usarse. | **H3 · 3. Purchase and retirement.** Your company acquires the credits, and they are retired in its name. Once retired, a credit cannot be sold or used again. |
+| **H3 · 4. Documentación.** Recibes la documentación de la retirada y un texto orientativo para explicarla en tu informe de sostenibilidad. | **H3 · 4. Documentation.** You receive the retirement documentation and suggested wording to explain it in your sustainability report. |
+
+**Qué ocurre con el plástico / What happens to the plastic** (H2)
+
+| ES | EN |
+|---|---|
+| **Recogida.** Se recogen residuos plásticos que, de otro modo, acabarían en vertederos, incineradoras o en el entorno. | **Collection.** Plastic waste that would otherwise end up in landfills, incinerators or the environment is collected. |
+| **Clasificación.** El plástico se separa y se prepara para el tratamiento. | **Sorting.** The plastic is separated and prepared for processing. |
+| **Transformación.** En las instalaciones de Corsair, el plástico se convierte en aceite de pirólisis. | **Processing.** At Corsair's facilities, the plastic is converted into pyrolysis oil. |
+| **Nueva vida.** Ese aceite vuelve a la industria química como materia prima para fabricar nuevos productos. | **New life.** That oil goes back into the chemical industry as a feedstock for making new products. |
+
+**Cómo se controla / How it is verified** (H2)
+
+| ES | EN |
+|---|---|
+| Según Corsair, el programa de créditos CSR está certificado por auditores externos. `[VERIFICAR: nombre del auditor o estándar y enlace al informe. Si no se puede citar, eliminar este párrafo]` | According to Corsair, the CSR Plastic Credit program is certified by external auditors. `[VERIFY: auditor or standard name and link to the report. If it can't be cited, delete this paragraph]` |
+| Enlace: **Qué documentación recibes →** `/documentacion` | Link: **What documentation you receive →** `/en/documentation` |
+
++ Bloque de CTA final.
+
+---
+
+### 5.3 DOCUMENTACIÓN — `/documentacion` · `/en/documentation`
+
+**SEO**
+- ES title: `Documentación de los créditos de plástico | Núria Gelabert`
+- ES description: `Qué documentación recibe tu empresa al retirar créditos de plástico CSR, cómo comprobarla y cómo comunicarla correctamente.`
+- EN title: `Plastic Credit Documentation | Núria Gelabert`
+- EN description: `What documentation your company receives when retiring CSR Plastic Credits, how to verify it and how to communicate it correctly.`
+
+| ES | EN |
+|---|---|
+| **H1:** Qué documentación recibe tu empresa | **H1:** What documentation your company receives |
+| Para que puedas demostrarlo, no solo contarlo. | So you can prove it, not just say it. |
+
+**H2 · Lo que recibes / What you receive** `[VERIFICAR la lista completa con Núria]`
+
+| ES | EN |
+|---|---|
+| • Confirmación de la retirada de los créditos, con la cantidad y la fecha. | • Confirmation of the credit retirement, with the amount and the date. |
+| • La referencia del registro digital para comprobar la retirada. | • The digital registry reference to verify the retirement. |
+| • Un texto orientativo para tu informe de sostenibilidad. | • Suggested wording for your sustainability report. |
+
+**H2 · Cómo comprobarlo / How to verify it**
+
+| ES | EN |
+|---|---|
+| Cada crédito CSR es un recibo digital registrado en una cadena de bloques. Con la referencia que te facilitamos, cualquier persona puede comprobar que los créditos se han retirado a nombre de tu empresa. `[VERIFICAR el mecanismo exacto de comprobación]` | Each CSR Plastic Credit is a digital receipt recorded on a blockchain. With the reference we provide, anyone can verify that the credits have been retired in your company's name. `[VERIFY the exact verification process]` |
+
+**H2 · Cómo comunicarlo correctamente / How to communicate it correctly**
+
+| ES | EN |
+|---|---|
+| **Sí:** «En 2026 hemos financiado la recogida y el reciclaje de 5.000 kg de residuos plásticos a través del programa de créditos CSR de Corsair». | **Do:** "In 2026, we funded the collection and recycling of 5,000 kg of plastic waste through Corsair's CSR Plastic Credit program." |
+| **No:** «Nuestros productos son neutros en plástico», «envase ecológico» o «marca sostenible». | **Don't:** "Our products are plastic neutral," "eco-friendly packaging" or "sustainable brand." |
+| Consulta con tu auditor o asesor cómo presentarlo en tu informe. | Check with your auditor or advisor how to present it in your report. |
+
++ Bloque de CTA final.
+
+---
+
+### 5.4 PREGUNTAS FRECUENTES — `/preguntas-frecuentes` · `/en/faq`
+
+**SEO**
+- ES title: `Preguntas frecuentes sobre créditos de plástico | Núria Gelabert`
+- ES description: `Precio, cantidad mínima, plazos, verificación y obligaciones legales: respuestas claras sobre los créditos de plástico CSR para empresas.`
+- EN title: `Plastic Credits FAQ | Núria Gelabert`
+- EN description: `Price, minimum amount, timelines, verification and legal obligations: clear answers about CSR Plastic Credits for businesses.`
+
+**H1 ES:** Preguntas frecuentes · **H1 EN:** Frequently asked questions
+
+Cada pregunta va en un `<details><summary>` (accesible y legible sin JS). Las mismas preguntas y respuestas van en el JSON-LD `FAQPage`.
+
+| # | ES | EN |
+|---|---|---|
+| 1 | **¿Esto sustituye mis obligaciones legales sobre envases?** No. Es una acción voluntaria y complementaria. Tu empresa debe seguir cumpliendo la normativa sobre envases y residuos que le corresponda. | **Does this replace my legal obligations on packaging?** No. It is a voluntary, complementary action. Your company must still comply with the packaging and waste regulations that apply to it. |
+| 2 | **¿Puedo decir que mis productos son «neutros en plástico»?** No te lo recomendamos. La normativa europea limita las afirmaciones ambientales basadas en compensaciones. Es más seguro describir con datos lo que has hecho: cuántos kilos de plástico has financiado recoger y reciclar, con qué programa y en qué año. | **Can I say my products are "plastic neutral"?** We advise against it. EU rules restrict environmental claims based on offsetting. It is safer to describe what you did with facts: how many kilos of plastic you funded to be collected and recycled, through which program and in which year. |
+| 3 | **¿Cuánto cuesta?** Depende de la cantidad de plástico que quieras compensar. Tras la primera llamada recibes una propuesta por escrito con el precio exacto. `[Si Núria tiene un precio orientativo por kilo o por tonelada, añádelo aquí]` | **How much does it cost?** It depends on the amount of plastic you want to offset. After the first call, you receive a written proposal with the exact price. `[If Núria has an indicative price per kilo or ton, add it here]` |
+| 4 | **¿Hay una cantidad mínima?** `[VERIFICAR]` | **Is there a minimum amount?** `[VERIFY]` |
+| 5 | **¿Cuánto tarda el proceso?** `[VERIFICAR: plazo habitual desde la aceptación de la propuesta hasta la entrega de la documentación]` | **How long does the process take?** `[VERIFY: usual time from accepting the proposal to receiving the documentation]` |
+| 6 | **¿Cómo sé que el plástico se ha retirado de verdad?** Cada crédito queda registrado y se retira a nombre de tu empresa, de modo que puedes comprobarlo con la referencia que te entregamos. Consulta la página de documentación para ver los detalles. | **How do I know the plastic was really removed?** Every credit is recorded and retired in your company's name, so you can verify it with the reference we give you. See the documentation page for details. |
+| 7 | **¿Es una inversión?** No. Los créditos de plástico CSR son un servicio ambiental, no un producto financiero, y no ofrecen ninguna rentabilidad. | **Is this an investment?** No. CSR Plastic Credits are an environmental service, not a financial product, and they offer no financial return. |
+| 8 | **¿Puedo incluirlo en mi informe de sostenibilidad?** Sí, como acción voluntaria. Te entregamos un texto orientativo; tu auditor o asesor te indicará cómo presentarlo. | **Can I include it in my sustainability report?** Yes, as a voluntary action. We give you suggested wording; your auditor or advisor will tell you how to present it. |
+| 9 | **¿Pueden participar particulares?** Esta web está pensada para empresas. Si eres particular, escríbeme y te oriento. | **Can individuals take part?** This website is designed for businesses. If you're an individual, write to me and I'll point you in the right direction. |
+
+En la pregunta 6, «página de documentación» enlaza a `/documentacion` (ES) y «documentation page» a `/en/documentation` (EN).
+
++ Bloque de CTA final.
+
+---
+
+### 5.5 SOBRE MÍ — `/sobre-mi` · `/en/about`
+
+**SEO**
+- ES title: `Sobre Núria Gelabert | Créditos de plástico para empresas`
+- ES description: `Núria Gelabert acompaña a empresas a entender, calcular y documentar su acción con los créditos de plástico CSR de Corsair.`
+- EN title: `About Núria Gelabert | Plastic Credits for Businesses`
+- EN description: `Núria Gelabert helps companies understand, calculate and document their action with Corsair's CSR Plastic Credits.`
+
+| ES | EN |
+|---|---|
+| **H1:** Hola, soy Núria Gelabert | **H1:** Hi, I'm Núria Gelabert |
+| `[FOTO]` | `[PHOTO]` |
+| Soy {{RELACION_CORSAIR_ES}}. Mi trabajo es que tu empresa entienda exactamente qué compra, por qué y cómo puede explicarlo, sin promesas exageradas. | I'm {{RELACION_CORSAIR_EN}}. My job is to make sure your company understands exactly what it is buying, why, and how to explain it, without overpromising. |
+| `[Núria: 2 o 3 frases sobre tu trayectoria, en primera persona]` | `[Núria: 2–3 sentences about your background, in the first person]` |
+| **H2:** Cómo trabajo | **H2:** How I work |
+| • Todo por escrito, desde la propuesta hasta la documentación. | • Everything in writing, from the proposal to the documentation. |
+| • Te digo con claridad lo que esta acción es y lo que no es. | • I tell you clearly what this action is and what it isn't. |
+| • Atención en español e inglés. | • Support in English and Spanish. |
+| Enlace: **Mi perfil de LinkedIn →** `{{LINKEDIN_URL}}` (`target="_blank" rel="noopener"`) | Link: **My LinkedIn profile →** |
+
++ Bloque de CTA final.
+
+---
+
+### 5.6 CONTACTO — `/contacto` · `/en/contact`
+
+**SEO**
+- ES title: `Reserva una llamada de 30 minutos | Núria Gelabert`
+- ES description: `Cuéntame sobre tu empresa y elige día y hora para una llamada de 30 minutos sin compromiso sobre créditos de plástico CSR.`
+- EN title: `Book a 30-Minute Call | Núria Gelabert`
+- EN description: `Tell me about your company and pick a time for a free, no-commitment 30-minute call about CSR Plastic Credits.`
+
+| ES | EN |
+|---|---|
+| **H1:** Reserva una llamada de 30 minutos | **H1:** Book a 30-minute call |
+| Rellena estos datos y, en el siguiente paso, elige el día y la hora que mejor te vengan. | Fill in your details and pick the day and time that suit you best in the next step. |
+
+**Formulario** (etiquetas visibles; los placeholders no sustituyen a las etiquetas)
+
+| Campo | ES | EN | Tipo / obligatorio |
+|---|---|---|---|
+| name | Nombre y apellidos | Full name | text · sí |
+| company | Empresa | Company | text · sí |
+| role | Cargo | Job title | text · sí |
+| email | Email de trabajo | Work email | email · sí |
+| phone | Teléfono (opcional) | Phone (optional) | tel · no |
+| size | Número de empleados | Number of employees | select: 1–10 / 11–50 / 51–250 / Más de 250 (EN: Over 250) · sí |
+| message | ¿Qué te gustaría conseguir? (opcional) | What would you like to achieve? (optional) | textarea · no |
+| privacy | He leído y acepto la [política de privacidad]. | I have read and accept the [privacy policy]. | checkbox · sí → enlaza a `/privacidad` o `/en/privacy` |
+| website | (honeypot oculto, anti-spam) | — | oculto |
+
+- Botón ES: **Continuar y elegir horario** · Botón EN: **Continue and pick a time**
+- Texto bajo el botón ES: `Tus datos solo se usan para responder a tu solicitud.`
+- Text below the button EN: `Your data is only used to respond to your request.`
+- Errores ES: `Este campo es obligatorio.` · `Introduce un email válido.` · `No se ha podido enviar. Inténtalo de nuevo o escríbeme a {{EMAIL}}.`
+- Errors EN: `This field is required.` · `Please enter a valid email address.` · `Something went wrong. Please try again or email me at {{EMAIL}}.`
+
+**Campos ocultos** (rellenados desde sessionStorage): `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `li_fat_id`, `gclid`, `landing_page`, `lang`.
+
+**Envío:** `fetch` POST JSON a `{{FORM_ENDPOINT}}` y, si va bien, redirección a `/gracias` o `/en/thank-you` con `?n={nombre}`, solo para el saludo. El nombre no se envía a analítica.
+
+Debajo del formulario:
+- ES: `¿Prefieres escribirme? {{EMAIL}} · LinkedIn`
+- EN: `Prefer to write? {{EMAIL}} · LinkedIn`
+
+---
+
+### 5.7 GRACIAS — `/gracias` · `/en/thank-you` (noindex)
+
+| ES | EN |
+|---|---|
+| **H1:** Gracias, {nombre}. Ya tengo tus datos. | **H1:** Thank you, {name}. I've received your details. |
+| Ahora elige el día y la hora de nuestra llamada: | Now pick a day and time for our call: |
+| `[Calendario incrustado: {{CALENDAR_EMBED_URL}}]` | `[Embedded calendar]` |
+| Si no encuentras un hueco que te venga bien, te escribo yo en un plazo de 24 horas laborables. | If you can't find a slot that works for you, I'll contact you within one business day. |
+
+- Si no llega `?n=`, el H1 queda en `Gracias. Ya tengo tus datos.` / `Thank you. I've received your details.`
+- El nombre se inserta como texto (`textContent`), nunca como HTML.
+- **Aquí se dispara la conversión** (evento `generate_lead` a GA4 + conversión de LinkedIn), vía GTM.
+
+---
+
+### 5.8 Páginas legales
+
+`/aviso-legal`, `/privacidad`, `/cookies` y sus versiones en inglés.
+- **Aviso legal (LSSI):** titular, NIF, domicilio, email y objeto de la web.
+- **Privacidad (RGPD):** responsable, finalidad (responder solicitudes), base legal (consentimiento), destinatarios (proveedor de CRM y de calendario), conservación, derechos y reclamación ante la AEPD.
+- **Cookies:** lista real de cookies (GA4, LinkedIn Insight, calendario) con su finalidad y duración.
+
+> Usa textos legales revisados por un profesional o un generador fiable con los datos reales. No improvises textos legales.
+
+### 5.9 404
+
+- ES: **H1** `Esta página no existe` · `Puede que la dirección haya cambiado.` · Botones: **Ir al inicio** (`/`) y **Reservar llamada** (`/contacto`) · Enlace: `English version` → `/en`
+
+---
+
+## 6. Diseño adaptable (responsive) y legible desde los anuncios
+
+**Mobile-first.** Comprobar en 360, 375, 390, 768, 1024, 1280 y 1440 px de ancho.
+
+- **Tipografía:** texto base de 17–18 px en móvil (nunca menos de 16 px), interlineado de 1,6 y un máximo de 70 caracteres por línea. H1 de 32–36 px en móvil y 48–56 px en escritorio, usando `clamp()`.
+- **Fuentes:** como máximo dos familias, autoalojadas en woff2 con `font-display: swap`. Propuesta: Fraunces (titulares) + Inter (texto).
+- **Paleta propia** (no copiar la de Tentoni): verde bosque `#1F4D3A`, arena `#F5F1E8`, texto `#1A1A1A`, acento `#D98E2B` solo para botones. Contraste WCAG AA comprobado.
+- **Hero en móvil (375×667):** etiqueta, H1, subtítulo y botón principal visibles sin hacer scroll.
+- **Botones:** mínimo 48 px de alto, a ancho completo en móvil y con texto que diga la acción.
+- **Barra fija inferior en móvil** con «Reservar llamada» / «Book a call» (excepto en Contacto y Gracias). Debe respetar `env(safe-area-inset-bottom)`.
+- **Tablas y pasos:** en móvil se apilan en una columna. Nada de scroll horizontal.
+- **Ningún texto dentro de imágenes.** Todo el texto es HTML real, para Google, para la revisión de anuncios de LinkedIn y para los lectores de pantalla.
+- **Imágenes:** WebP/AVIF con `width` y `height` definidos, `loading="lazy"` por debajo del pliegue, y la del hero con `fetchpriority="high"` y sin lazy. `alt` traducido en cada idioma.
+- **Sin popups, intersticiales ni vídeos con sonido automático.** El banner de cookies no puede tapar el H1 ni el botón principal en móvil.
+- **Accesibilidad:** enlace «Saltar al contenido», foco visible, `prefers-reduced-motion` respetado y orden lógico de encabezados (un solo H1 por página).
+
+**Imagen para compartir (OG):** `og-es.jpg` y `og-en.jpg` de 1200×627 px (formato de LinkedIn), con el H1 del idioma y una foto real. Comprobar con LinkedIn Post Inspector.
+
+---
+
+## 7. Medición, consentimiento y anuncios
+
+- **GTM** `{{GTM_ID}}` en todas las páginas, con **Consent Mode v2** (todo denegado por defecto).
+- **Banner de cookies bilingüe** con «Aceptar», «Rechazar» y «Configurar». «Aceptar» y «Rechazar» tienen la misma importancia visual (criterio de la AEPD).
+- Detrás del consentimiento: **GA4** y **LinkedIn Insight Tag**.
+- **Conversión:** en la carga de `/gracias` y `/en/thank-you`.
+- **Persistencia de UTM:** al entrar, guardar `utm_*`, `li_fat_id` y `gclid` en `sessionStorage` (envuelto en try/catch) y volcarlos en los campos ocultos del formulario.
+- **URL de destino de los anuncios:** `/` o `/en` con UTM, p. ej. `https://{{DOMINIO}}/?utm_source=linkedin&utm_medium=paid&utm_campaign=…`. La canónica nunca lleva parámetros.
+
+---
+
+## 8. Rendimiento
+
+Objetivo en Lighthouse móvil: **≥ 95** en Rendimiento, Accesibilidad, Buenas prácticas y SEO.
+LCP < 2,5 s · CLS < 0,1 · INP < 200 ms · menos de 30 KB de JS propio.
+
+---
+
+## 9. Lista de comprobación antes de publicar (el agente debe ejecutarla y reportarla)
+
+**URL y redirecciones** (con `curl -sI`):
+- [ ] `https://www.{{DOMINIO}}/` → 301 a `https://{{DOMINIO}}/`
+- [ ] `http://{{DOMINIO}}/` → 301/308 a HTTPS
+- [ ] `/como-funciona/` → 301/308 a `/como-funciona`
+- [ ] `/como-funciona.html` → redirige a `/como-funciona`
+- [ ] `/en/` → redirige a `/en`
+- [ ] Cada URL del mapa devuelve 200 y una URL inventada devuelve 404 real
+
+**SEO en el HTML generado** (recorre `dist/` con un script):
+- [ ] Cada página tiene exactamente un `<link rel="canonical">`, absoluto, sin barra final ni parámetros e igual a su propia URL
+- [ ] Cada página indexable tiene hreflang `es`, `en` y `x-default`, recíprocos
+- [ ] `lang` correcto en `<html>`
+- [ ] Un solo H1 por página
+- [ ] Title y description únicos por página e idioma
+- [ ] `/gracias` y `/en/thank-you` llevan `noindex` y no aparecen en el sitemap
+- [ ] El sitemap contiene las 18 URL indexables (9 ES + 9 EN) con sus alternates
+- [ ] Ningún enlace interno lleva barra final, `.html` ni apunta a una URL que redirige
+- [ ] «Ver código fuente» muestra todo el texto, sin depender de JS
+- [ ] No queda ningún `{{…}}`, `[VERIFICAR]` ni `[VERIFY]` en el HTML final
+
+**Visual y funcional:**
+- [ ] Probado en iPhone SE / 375 px, Android 360 px, tablet y escritorio
+- [ ] El formulario envía, guarda las UTM y redirige a Gracias en los dos idiomas
+- [ ] El selector de idioma lleva a la página equivalente en todas las páginas
+- [ ] Lighthouse móvil ≥ 95 en las cuatro categorías
+- [ ] Rich Results Test sin errores (FAQPage, BreadcrumbList)
+- [ ] LinkedIn Post Inspector muestra bien la imagen y el título en los dos idiomas
+
+**Después de publicar:**
+- [ ] Alta del dominio en Google Search Console, envío de `sitemap-index.xml` y solicitud de indexación de `/` y `/en`

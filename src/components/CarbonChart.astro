@@ -1,0 +1,12 @@
+---
+import {renderCarbonSvg,carbonHistory,chartPoints,formatEuro} from '../utils/carbon-chart.mjs';import es from '../i18n/journey-es.json';import en from '../i18n/journey-en.json';
+const {lang,embedded=false}=Astro.props as {lang:'es'|'en';embedded?:boolean};const d:Record<string,string>=lang==='en'?en:es;const t=(key:string)=>d[key]||key;const Wrapper=embedded?'div':'section';
+---
+<Wrapper id={embedded?'carbon-graphic':'carbono'} class={embedded?'narrative-chart':'section carbon-section'} aria-labelledby="carbon-title"><div class={embedded?undefined:'container'}>
+{!embedded&&<p class="eyebrow">{t('Contexto / Mercado del carbono')}</p>}<h2 id="carbon-title" class="sr-only">{t('Evolución histórica del precio del carbono en Europa.')}</h2>
+<figure class="carbon-figure"><div class="carbon-scroll" role="region" tabindex="0" aria-label={t('Precio de los permisos de emisión')} data-carbon-chart>
+<div set:html={renderCarbonSvg(lang,t,{interactive:true})}/><div class="carbon-tooltip" role="tooltip" hidden><span data-carbon-year></span><strong data-carbon-price></strong><span data-carbon-kind></span></div>
+</div><figcaption>{t('Los datos de 2013 a 2024 se han contrastado con el informe ETC CM 2025/06, sección 1.2. El valor de 2026 (88,09 €) procede de la imagen facilitada y está pendiente de verificación con una fuente de mercado.')}</figcaption></figure>
+<p class="carbon-scroll-hint">{t('Desliza horizontalmente para ver toda la gráfica.')}</p>
+<div class="carbon-actions"><a href={carbonHistory.historicalSource} target="_blank" rel="noopener noreferrer">{t('Consultar el informe original')}</a><a href={`/charts/carbon-history-${lang}.svg`} download>{t('Descargar gráfica en SVG')}</a><a href={`/charts/carbon-history-${lang}.png`} download>{lang==='es'?'Descargar gráfica en PNG':'Download chart as PNG'}</a><details><summary>{t('Ver los datos representados')}</summary><div class="carbon-table"><table><thead><tr><th scope="col">{t('Año')}</th><th scope="col">{t('Precio (EUR)')}</th><th scope="col">{t('Tipo de dato')}</th></tr></thead><tbody>{chartPoints.map(point=><tr><td>{point.year}{point.kind==='snapshot'?'*':''}</td><td>{formatEuro(point.price,lang)}</td><td>{t(point.kind==='snapshot'?'dato puntual':'precio medio anual')}</td></tr>)}</tbody></table></div></details></div>
+</div></Wrapper>
