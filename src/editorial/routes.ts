@@ -2,7 +2,8 @@ import news from './news.json' with {type:'json'};
 export type Locale='es'|'en';
 export type LocalePair={es:string;en:string};
 const coreRoutes={
- home:{es:'/',en:'/en'},corsair:{es:'/corsair',en:'/en/corsair'},credits:{es:'/creditos-de-plastico',en:'/en/plastic-credits'},
+ connect:{es:'/corsair-connect',en:'/en/corsair-connect'},
+ home:{es:'/',en:'/en'},capital:{es:'/corsair-capital',en:'/en/corsair-capital'},corsair:{es:'/corsair',en:'/en/corsair'},credits:{es:'/creditos-de-plastico',en:'/en/plastic-credits'},
  businesses:{es:'/creditos-de-plastico/empresas',en:'/en/plastic-credits/businesses'},
  individuals:{es:'/creditos-de-plastico/particulares',en:'/en/plastic-credits/individuals'},
  documentation:{es:'/documentacion',en:'/en/documentation'},community:{es:'/comunidad',en:'/en/community'},

@@ -1,0 +1,35 @@
+---
+import Chapter from './Chapter.astro';
+import {routes,type Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const steps=es?[
+ ['Define qué te interesa','Conocer el servicio CSR, explorar una colaboración o informarte sobre Corsair Capital son consultas distintas. Empezamos por la tuya.'],
+ ['Revisa las condiciones','Antes de registrarte o contratar, identifica la entidad responsable, el servicio concreto, los costes y las condiciones aplicables.'],
+ ['Aclara tus preguntas','Si quieres colaborar profesionalmente, solicita las condiciones de esa relación y cualquier posible remuneración por escrito.']
+]:[
+ ['Identify your interest','Learning about the CSR service, exploring a collaboration and asking about Corsair Capital are different enquiries. We start with yours.'],
+ ['Review the terms','Before registering or purchasing a service, identify the responsible entity, the specific service, costs and applicable terms.'],
+ ['Clarify your questions','If you want to collaborate professionally, request the terms of that relationship and any potential remuneration in writing.']
+];
+---
+<Chapter id="comunidad-connect" label={es?'01 — LA COMUNIDAD':'01 — THE COMMUNITY'} title={es?'El punto de encuentro entre las personas y los proyectos.':'Where people and projects come together.'}>
+ <div class="split"><p>{es?'Corsair describe Connect como su plataforma de comunicación, marketing y comunidad. Su función es acercar determinadas iniciativas del grupo a particulares, profesionales y organizaciones.':'Corsair describes Connect as its communication, marketing and community platform. Its role is to introduce selected group initiatives to individuals, professionals and organisations.'}</p><div><p>{es?'Conocer una iniciativa empieza por entender quién la desarrolla y qué implica participar. Aquí, Núria es tu persona de contacto: te orienta hacia la información del programa que te interesa.':'Learning about an initiative starts with understanding who runs it and what participation involves. Here, Núria is your point of contact: she guides you towards information about the programme that interests you.'}</p><a class="arrow-link" href={routes.corsair[lang]}>{es?'Conocer Corsair Group ↗':'Explore Corsair Group ↗'}</a></div></div>
+</Chapter>
+<Chapter id="iniciativas-connect" label={es?'02 — LAS INICIATIVAS':'02 — THE INITIATIVES'} title={es?'Una comunidad, distintas formas de acercarte.':'One community, different ways to get involved.'} dark>
+ <div class="connect-paths">
+  <article><p class="eyebrow">CSR</p><h3>{es?'Apoyar la retirada de plástico':'Supporting plastic waste removal'}</h3><p>{es?'El servicio CSR permite contribuir a la retirada y el reciclaje de residuos plásticos. Los créditos documentan el servicio según las condiciones del programa.':'The CSR service allows participants to contribute to plastic waste removal and recycling. Credits document the service under the programme’s terms.'}</p><a class="arrow-link" href={routes.credits[lang]}>{es?'Entender el servicio CSR ↗':'Understand the CSR service ↗'}</a></article>
+  <article><p class="eyebrow">CORSAIR CAPITAL</p><h3>{es?'Informarte sobre la financiación industrial':'Learning about industrial financing'}</h3><p>{es?'Connect también presenta iniciativas de crowdfunding vinculadas a la expansión industrial de Corsair. Estas requieren sus propios documentos y condiciones e implican riesgo de pérdida de capital.':'Connect also presents crowdfunding initiatives linked to Corsair’s industrial expansion. These require their own documents and terms and carry a risk of capital loss.'}</p><a class="arrow-link" href={routes.capital[lang]}>{es?'Conocer Corsair Capital ↗':'Explore Corsair Capital ↗'}</a></article>
+ </div>
+ <p class="connect-distinction">{es?'La participación en una comunidad, la contratación del servicio CSR y una eventual participación de capital son decisiones diferentes. Cada una debe valorarse con su documentación específica.':'Community membership, purchasing the CSR service and any potential equity participation are separate decisions. Each should be assessed using its specific documentation.'}</p>
+</Chapter>
+<Chapter id="participar-connect" label={es?'03 — ANTES DE PARTICIPAR':'03 — BEFORE TAKING PART'} title={es?'Empieza por una conversación bien informada.':'Start with an informed conversation.'}>
+ <div class="connect-steps">{steps.map(([title,body],i)=><article><span class="card-index">0{i+1}</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div>
+</Chapter>
+<Chapter id="fuentes-connect" label={es?'FUENTES OFICIALES':'OFFICIAL SOURCES'}>
+ <nav class="sources" aria-label={es?'Fuentes sobre Corsair Connect':'Sources about Corsair Connect'}><a href="https://www.corsairconnect.com/" target="_blank" rel="noopener noreferrer">Corsair Connect ↗</a><a href="https://corsairgroup.com/csr-plastic-credit/" target="_blank" rel="noopener noreferrer">{es?'Corsair Group · programa CSR ↗':'Corsair Group · CSR programme ↗'}</a><a href="https://corsairgroup.com/corsair-capital/" target="_blank" rel="noopener noreferrer">Corsair Group · Corsair Capital ↗</a></nav>
+ <p class="body-context">{es?'Consulta: 23 de noviembre de 2026. La descripción del papel de Connect procede de su web oficial. La disponibilidad de cada iniciativa y sus condiciones deben consultarse en la documentación correspondiente.':'Reviewed: 23 November 2026. The description of Connect’s role comes from its official website. Each initiative’s availability and terms should be checked in its own documentation.'}</p>
+</Chapter>
+<style>
+.connect-paths{display:grid;grid-template-columns:1fr 1fr;gap:48px}.connect-paths article{border-top:1px solid currentColor;padding-top:24px}.connect-paths h3{font-size:clamp(24px,3vw,34px);line-height:1.25}.connect-distinction{margin-top:40px;max-width:900px}.connect-steps article{display:grid;grid-template-columns:56px 1fr;gap:24px;border-top:1px solid var(--line);padding:28px 0}.connect-steps h3{margin-top:0}.connect-steps p{max-width:850px}.connect-steps article:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:700px){.connect-paths{grid-template-columns:1fr;gap:32px}.connect-steps article{grid-template-columns:32px 1fr;gap:16px}}
+</style>

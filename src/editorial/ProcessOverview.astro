@@ -1,0 +1,15 @@
+---
+import {imageAttrs} from '../config/responsive-images';
+import type {Locale} from './routes';
+import {programmeImages} from '../config';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const stages=[
+ {image:programmeImages.plastic.src,width:1672,height:941,title:es?'Plástico recogido':'Collected plastic',alt:programmeImages.plastic.alt[lang]},
+ {image:'/images/process/clean/reactor-pirolisis.png',alt:es?'Ilustración de un reactor industrial de pirólisis':'Illustration of an industrial pyrolysis reactor',width:1774,height:887,title:es?'Pirólisis':'Pyrolysis'},
+ {image:'/images/process/clean/aceite-pirolisis.png',alt:es?'Recipiente transparente con aceite de pirólisis':'Transparent vessel containing pyrolysis oil',width:1374,height:1145,title:es?'Aceite de pirólisis':'Pyrolysis oil'}
+];
+---
+<section class="container process-overview" id="transformacion" aria-labelledby="transformation-title">
+ <h2 id="transformation-title">{es?'Del plástico recogido a una materia prima.':'From collected plastic to a raw material.'}</h2>
+ <ol class="process-stages">{stages.map((stage,i)=><li><figure><div class="process-stage-image"><img {...imageAttrs(stage.image,'(max-width: 600px) calc(100vw - 40px), 390px')}  alt={stage.alt} width={stage.width} height={stage.height} loading="lazy" decoding="async"/></div><figcaption><span class="card-index">0{i+1}</span><h3>{stage.title}</h3></figcaption></figure></li>)}</ol>
+</section>

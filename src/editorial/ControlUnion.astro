@@ -1,0 +1,28 @@
+---
+import {routes,type Locale} from './routes';
+const {lang,compact=false}=Astro.props as {lang:Locale;compact?:boolean};
+const es=lang==='es';
+const source='https://malaysia.controlunion.com/insight/control-union-malaysia-and-corsair-group-international-join-forces-to-strengthen-plastic-credit-integrity-and-advance-circularity/';
+---
+<aside class:list={['control-union',{'compact':compact}]} aria-label={es?'Control Union y el programa CSR':'Control Union and the CSR programme'}>
+  <div>
+    <p class="eyebrow">{es?'TRAZABILIDAD Y VERIFICACIÓN':'TRACEABILITY AND VERIFICATION'}</p>
+    <h3>{es?'Control Union y el programa CSR':'Control Union and the CSR programme'}</h3>
+    <p>{es?'Control Union Malaysia ha anunciado una colaboración con Corsair para reforzar la documentación y la verificación de la recuperación de plástico dentro del programa CSR.':'Control Union Malaysia has announced a collaboration with Corsair to strengthen documentation and verification of plastic recovery within the CSR programme.'}</p>
+    {!compact&&<><p>{es?'El comunicado, publicado el 23 de octubre de 2026, contempla mejorar la trazabilidad desde la recogida y el procesamiento hasta la emisión, transferencia y retirada de créditos, y desarrollar controles frente al doble cómputo.':'The announcement, published on 23 October 2026, covers improvements to traceability from collection and processing through to credit issuance, transfer and retirement, and the development of controls against double counting.'}</p><p>{es?'La colaboración no sustituye el informe específico de cada actividad: revisa su alcance, periodo y cantidades. Tampoco acredita automáticamente el cumplimiento normativo ni justifica afirmaciones de neutralidad en plástico.':'The collaboration does not replace the report for a specific activity: check its scope, period and quantities. It does not automatically establish regulatory compliance or justify plastic-neutrality claims.'}</p></>}
+  </div>
+  <div class="control-union-links">
+    {compact&&<a class="arrow-link" href={`${routes.documentation[lang]}#control-union`}>{es?'Conoce su función en el programa ↗':'Explore its role in the programme ↗'}</a>}
+    <a class="arrow-link" href={source} target="_blank" rel="noopener noreferrer">{es?'Comunicado oficial de Control Union ↗':'Official Control Union announcement ↗'}</a>
+  </div>
+</aside>
+<style>
+.control-union{margin-top:40px;padding-top:30px;border-top:1px solid var(--line);min-width:0}
+.control-union h3{font-size:clamp(24px,3vw,32px);margin-bottom:16px}
+.control-union p:not(.eyebrow){font-size:16px;line-height:1.75;max-width:76ch}
+.control-union-links{display:flex;flex-wrap:wrap;gap:14px 28px;margin-top:20px}
+.control-union-links a{font-size:14px;max-width:100%}
+.compact{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:center}
+.compact .control-union-links{display:flex;flex-direction:column;align-items:flex-start;margin-top:0}
+@media(max-width:700px){.compact{grid-template-columns:1fr;gap:12px}.compact .control-union-links{margin-top:8px}}
+</style>

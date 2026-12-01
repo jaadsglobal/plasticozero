@@ -14,7 +14,7 @@ Una aportación documentada debe poder seguirse desde la actividad física hasta
 
 ## 1. Informe de actividad y verificación externa
 
-La información pública de Corsair vincula el programa CSR con el estándar CPRS y menciona auditorías de Control Union. Antes de atribuir una conclusión a un informe, nuestra recomendación es pedir el documento específico y localizar entidad, periodo, cantidad y alcance.
+La información pública de Corsair vincula el programa CSR con el estándar CPRS y menciona auditorías de Control Union. Antes de atribuir una conclusión a un informe, pide el documento específico e identifica la entidad, el periodo, la cantidad y el alcance.
 
 Un nombre conocido en una presentación no permite reconstruir esos campos. Si falta el archivo completo, anota que está pendiente y pregunta quién puede facilitarlo. Una nota comercial y un informe de verificación no son intercambiables.
 
@@ -26,7 +26,7 @@ No conviene trasladar su alcance a cualquier actividad del grupo ni presentarlo 
 
 ## 3. Información sobre sustancias
 
-REACH tiene un objeto distinto al de los créditos de plástico: regula sustancias químicas y las obligaciones asociadas. Una referencia a ese marco debe permitir identificar qué sustancia y qué responsable se están mencionando. La propuesta de revisión es leerla en su contexto industrial, sin usarla como sustituto del registro del trabajo sobre residuos.
+REACH tiene un objeto distinto al de los créditos de plástico: regula sustancias químicas y las obligaciones asociadas. Una referencia a ese marco debe permitir identificar qué sustancia y qué responsable se están mencionando. Su alcance industrial es distinto del registro del trabajo sobre residuos.
 
 ## 4. Certificado de aportación
 

@@ -32,7 +32,7 @@ Cuando los datos estén disponibles, pide a la persona que revisa la comunicaci�
 
 ## Qué papel ocupa una aportación CSR
 
-Nuestra recomendación es describir la aportación con su ámbito y documentos, evitando convertirla en una conclusión sobre todo el producto. Un certificado no autoriza por sí solo a anunciar «neutro en plástico». La acción voluntaria debe seguir diferenciada de las obligaciones legales de la empresa y de sus propias medidas de reducción.
+Describe la aportación con su ámbito y documentos, evitando convertirla en una conclusión sobre todo el producto. Un certificado no autoriza por sí solo a anunciar «neutro en plástico». La acción voluntaria debe seguir diferenciada de las obligaciones legales de la empresa y de sus propias medidas de reducción.
 
 ## Una revisión compartida
 

@@ -1,0 +1,96 @@
+[
+  {
+    "text": "PlasticoZero es el nombre comercial. La identificación del responsable corresponde a la persona o sociedad titular de la web.",
+    "pages": [
+      "dist/privacidad.html",
+      "dist/aviso-legal.html"
+    ],
+    "classification": "Review context before changing"
+  },
+  {
+    "text": "Este servicio no se ofrece como una inversión. Los créditos CSR no sustituyen obligaciones legales ni autorizan por sí solos la afirmación «neutro en plástico».",
+    "pages": [
+      "dist/privacidad.html",
+      "dist/noticias.html",
+      "dist/cookies.html",
+      "dist/documentacion.html",
+      "dist/creditos-de-plastico.html",
+      "dist/comunidad.html",
+      "dist/corsair.html",
+      "dist/aviso-legal.html",
+      "dist/gracias.html",
+      "dist/corsair-connect.html",
+      "dist/creditos-de-plastico/empresas.html",
+      "dist/creditos-de-plastico/particulares.html",
+      "dist/noticias/preparar-iniciativa-plastico-empresa.html",
+      "dist/noticias/acuerdo-corsair-shell.html",
+      "dist/noticias/directiva-2024-825-afirmaciones-ambientales.html",
+      "dist/noticias/siete-preguntas-creditos-plastico.html",
+      "dist/noticias/trazabilidad-documentos-creditos-plastico.html",
+      "dist/noticias/proceso-industrial-corsair.html"
+    ],
+    "classification": "Shared disclosure / intentional"
+  },
+  {
+    "text": "Una forma práctica de leer informes, certificados y registros sin confundir el alcance de cada evidencia.",
+    "pages": [
+      "dist/noticias.html",
+      "dist/noticias/acuerdo-corsair-shell.html",
+      "dist/noticias/directiva-2024-825-afirmaciones-ambientales.html",
+      "dist/noticias/siete-preguntas-creditos-plastico.html",
+      "dist/noticias/trazabilidad-documentos-creditos-plastico.html",
+      "dist/noticias/proceso-industrial-corsair.html"
+    ],
+    "classification": "Review context before changing"
+  },
+  {
+    "text": "De la recogida al aceite y sus registros: una guía para entender el recorrido físico que hay detrás del servicio.",
+    "pages": [
+      "dist/noticias.html",
+      "dist/noticias/acuerdo-corsair-shell.html",
+      "dist/noticias/proceso-industrial-corsair.html"
+    ],
+    "classification": "Review context before changing"
+  },
+  {
+    "text": "This service is not offered as an investment. CSR credits do not replace legal obligations or, on their own, authorise a “plastic neutral” claim.",
+    "pages": [
+      "dist/en/legal-notice.html",
+      "dist/en/documentation.html",
+      "dist/en/community.html",
+      "dist/en/cookies.html",
+      "dist/en/news.html",
+      "dist/en/plastic-credits.html",
+      "dist/en/corsair.html",
+      "dist/en/corsair-connect.html",
+      "dist/en/thank-you.html",
+      "dist/en/privacy.html",
+      "dist/en/plastic-credits/individuals.html",
+      "dist/en/plastic-credits/businesses.html",
+      "dist/en/news/plastic-credit-traceability-documents.html",
+      "dist/en/news/corsair-shell-agreement.html",
+      "dist/en/news/seven-questions-plastic-credits.html",
+      "dist/en/news/preparing-business-plastic-initiative.html",
+      "dist/en/news/corsair-industrial-process.html",
+      "dist/en/news/directive-2024-825-environmental-claims.html"
+    ],
+    "classification": "Shared disclosure / intentional"
+  },
+  {
+    "text": "PlasticoZero is the trading name. The website operator must be identified as the responsible person or legal entity.",
+    "pages": [
+      "dist/en/legal-notice.html",
+      "dist/en/privacy.html"
+    ],
+    "classification": "Review context before changing"
+  },
+  {
+    "text": "A reading of the historical announcement and its connection to the industrial journey of pyrolysis oil.",
+    "pages": [
+      "dist/en/news.html",
+      "dist/en/news/corsair-shell-agreement.html",
+      "dist/en/news/corsair-industrial-process.html"
+    ],
+    "classification": "Review context before changing"
+  }
+]

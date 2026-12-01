@@ -15,7 +15,7 @@ export function renderCarbonSvg(locale, t, { interactive = false } = {}) {
 
 
  const text = (key, px, py, size=24, extra='') => `<text x="${px}" y="${py}" font-size="${size}" ${extra}>${escape(t(key))}</text>`;
- return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1752 930" lang="${locale}" role="${interactive ? 'group' : 'img'}" aria-labelledby="carbon-svg-title carbon-svg-description" style="font-family:Arial,sans-serif;background:${colors.white};color:${colors.navy}">
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1752 930" lang="${locale}" role="${interactive ? 'group' : 'img'}" aria-labelledby="carbon-svg-title carbon-svg-description" style="font-family:Fraunces,Georgia,serif;background:${colors.white};color:${colors.navy}">
  <title id="carbon-svg-title">${escape(t('Evolución histórica del precio del carbono en Europa.'))}</title>
  <desc id="carbon-svg-description">${escape(t('Los datos de 2013 a 2024 se han contrastado con el informe ETC CM 2025/06, sección 1.2. El valor de 2026 (88,09 €) procede de la imagen facilitada y está pendiente de verificación con una fuente de mercado.'))}</desc>
  <rect width="1752" height="930" fill="${colors.white}"/>

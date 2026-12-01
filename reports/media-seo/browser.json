@@ -1,0 +1,42 @@
+[
+  {
+    "lang": "es",
+    "width": 1920,
+    "duration": 68.01,
+    "height": 1080,
+    "poster": "http://127.0.0.1:3137/video/poster-es.jpg",
+    "src": "http://127.0.0.1:3137/video/como-funciona-corsair-es.mp4",
+    "preload": "metadata",
+    "newIntroImage": true
+  },
+  {
+    "lang": "en",
+    "width": 1920,
+    "duration": 68.01,
+    "height": 1080,
+    "poster": "http://127.0.0.1:3137/video/poster-en.jpg",
+    "src": "http://127.0.0.1:3137/video/como-funciona-corsair-en.mp4",
+    "preload": "metadata",
+    "newIntroImage": true
+  },
+  {
+    "lang": "es",
+    "width": 1920,
+    "duration": 68.01,
+    "height": 1080,
+    "poster": "http://127.0.0.1:3137/video/poster-es.jpg",
+    "src": "http://127.0.0.1:3137/video/como-funciona-corsair-es.mp4",
+    "preload": "metadata",
+    "newIntroImage": true
+  },
+  {
+    "lang": "en",
+    "width": 1920,
+    "duration": 68.01,
+    "height": 1080,
+    "poster": "http://127.0.0.1:3137/video/poster-en.jpg",
+    "src": "http://127.0.0.1:3137/video/como-funciona-corsair-en.mp4",
+    "preload": "metadata",
+    "newIntroImage": true
+  }
+]

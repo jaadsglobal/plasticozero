@@ -1,0 +1,12 @@
+{
+  "original": "image_plastico.png",
+  "edited": "plastico-bala-sin-fondo.png",
+  "tool": "image_gen",
+  "purpose": "Aislar una bala de botellas de plástico con fondo transparente para armonizar con el reactor y el aceite.",
+  "originalPreserved": true,
+  "dimensions": [
+    1672,
+    941
+  ],
+  "alpha": true
+}

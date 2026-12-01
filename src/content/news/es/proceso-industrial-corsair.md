@@ -28,7 +28,7 @@ El reactor forma parte de una línea que incluye alimentación, tuberías, conde
 
 Shell explica que el aceite de pirólisis puede necesitar un tratamiento de mejora antes de utilizarse como materia prima química. Esa etapa posterior permite distinguir el aceite intermedio de los materiales y productos que puedan fabricarse después.
 
-La jerarquía europea de residuos sitúa la prevención por delante de la gestión del residuo. En una iniciativa empresarial, nuestra propuesta es mantener visibles también las decisiones sobre reducción y reutilización, sin atribuir al tratamiento una solución para todos los usos del plástico.
+La jerarquía europea de residuos sitúa la prevención por delante de la gestión del residuo. En una iniciativa empresarial, el reciclaje debe acompañar las medidas de reducción y reutilización, sin presentarse como solución para todos los usos del plástico.
 
 ## Fuentes consultadas
 

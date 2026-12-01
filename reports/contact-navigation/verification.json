@@ -1,0 +1,254 @@
+[
+  {
+    "page": "home",
+    "lang": "es",
+    "contactLinks": 4,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "home",
+    "lang": "en",
+    "contactLinks": 4,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "corsair",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "corsair",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "credits",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "credits",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "businesses",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "businesses",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "individuals",
+    "lang": "es",
+    "contactLinks": 4,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "individuals",
+    "lang": "en",
+    "contactLinks": 4,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "documentation",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "documentation",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "community",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "community",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "news",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "news",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "thanks",
+    "lang": "es",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "thanks",
+    "lang": "en",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "legal",
+    "lang": "es",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "legal",
+    "lang": "en",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "privacy",
+    "lang": "es",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "privacy",
+    "lang": "en",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "cookies",
+    "lang": "es",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "cookies",
+    "lang": "en",
+    "contactLinks": 2,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "es",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "en",
+    "contactLinks": 3,
+    "oneDestination": true,
+    "noAlternateContact": true
+  }
+]

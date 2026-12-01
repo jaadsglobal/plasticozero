@@ -1,0 +1,434 @@
+[
+  {
+    "page": "home",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "home",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "corsair",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "corsair",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "credits",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "credits",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "businesses",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "businesses",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "individuals",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "individuals",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "documentation",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "documentation",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "community",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "community",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "news",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "news",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "thanks",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "thanks",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "legal",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "legal",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "privacy",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "privacy",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "cookies",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "cookies",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "es",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "en",
+    "browserLocale": "es-ES",
+    "acronymsProtected": true
+  },
+  {
+    "page": "home",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "home",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "corsair",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "corsair",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "credits",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "credits",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "businesses",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "businesses",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "individuals",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "individuals",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "documentation",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "documentation",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "community",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "community",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "news",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "news",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "thanks",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "thanks",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "legal",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "legal",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "privacy",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "privacy",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "cookies",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "cookies",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_industry",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_traceability",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_checklist",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_businesses",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "es",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  },
+  {
+    "page": "article_claims",
+    "lang": "en",
+    "browserLocale": "en-US",
+    "acronymsProtected": true
+  }
+]

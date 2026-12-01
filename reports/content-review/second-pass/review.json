@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-18",
+  "scope": "Second editorial and navigation review of all 36 bilingual pages.",
+  "changes": [
+    "One accessible link per news card instead of three identical destinations.",
+    "One certificate enlargement link instead of separate image and caption links.",
+    "Short breadcrumbs; article breadcrumbs link to the news index without repeating the entire H1.",
+    "Customer-facing copy focused on Corsair and CSR instead of website construction, image delivery or editorial-method explanations.",
+    "Collaborations page explicitly concerns CSR initiatives, programme information and plastic-related collaboration.",
+    "FAQ answers distinguish physical evidence, digital movements and the contribution certificate. Added and ordered the question about credit delivery and certificate timing; eight questions match FAQPage structured data.",
+    "Without a configured submission endpoint, visitors see the existing LinkedIn contact channel instead of an unusable form. The future configured form remains available and its client behaviour passes a mocked submission test.",
+    "Submit wording does not promise calendar selection when no calendar is configured; the thank-you fallback describes the CSR enquiry follow-up without a technical setup notice."
+  ],
+  "checks": {
+    "build": "PASS: 37 outputs",
+    "seo": "PASS: 36 unique canonical bilingual pages, reciprocal hreflang, internal links, sitemap and matching FAQ schema",
+    "typecheck": "PASS: 77 files, zero errors/warnings/hints",
+    "browser": "PASS: all routes in ES/EN at 360, 390, 768, 1024 and 1440px; accessibility; navigation; redirects; automatic/reduced motion; reactor; carbon chart; news filters; mocked form",
+    "focused": "PASS: eight FAQ items, contact fallback, one anchor per news card, one certificate enlargement anchor, shortened breadcrumbs, CSR collaboration content at 390/1440px in ES/EN",
+    "duplicateIds": 0,
+    "externalLinks": {
+      "automated-access-restricted": 6,
+      "available": 20
+    }
+  },
+  "interpretation": [
+    "Shared header/footer navigation, source citations and required service disclosures intentionally recur. They are not duplicate pages or accidental editorial repetition.",
+    "No new pages were needed and no public routes were deleted or renamed.",
+    "The hero, Núria profile, current palette, videos, posters, certificates and factory images remain intact."
+  ],
+  "remainingRealConfiguration": [
+    "Actual submission endpoint and booking calendar are still absent; LinkedIn is the available configured contact route. No real test contact was sent.",
+    "Legal/operator text still requires the owner’s real information. No legal identity or policy was fabricated.",
+    "Some external sources restrict automated access; these were recorded as unverified by automation, not falsely labelled broken. No missing (404/410) destination was observed."
+  ],
+  "evidence": [
+    "static-audit.json",
+    "focused-verification.json",
+    "external-links.json",
+    "../../personal-update/verification.json"
+  ],
+  "references": [
+    "https://corsairgroup.com/csr-plastic-credit/"
+  ]
+}

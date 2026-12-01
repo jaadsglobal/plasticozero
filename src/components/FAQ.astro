@@ -1,6 +1,6 @@
 ---
 import {getCopy} from '../i18n';import {type Locale} from '../i18n/routes';
 const {lang,preview=false}=Astro.props as {lang:Locale;preview?:boolean};const c=getCopy(lang);const items=preview?c.faq.items.filter(item=>[1,3,7].includes(item.id)):c.faq.items;
-const phrase=lang==='es'?'página de documentación':'documentation page';
+const phrase=lang==='es'?'documentación del programa':'programme documentation';
 ---
 <div class="faq-list">{items.map((item,index)=><details><summary><span class="faq-number">{String(index+1).padStart(2,'0')}</span><span>{item.q}</span><span aria-hidden="true">+</span></summary><p>{item.id===6&&item.a.includes(phrase)?<>{item.a.split(phrase)[0]}<a href={(lang==='es'?'/documentacion':'/en/documentation')}>{phrase}</a>{item.a.split(phrase)[1]}</>:item.a}</p></details>)}</div>

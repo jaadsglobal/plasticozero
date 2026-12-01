@@ -24,7 +24,7 @@ Add a questions column. An unknown quantity should not become an apparently esta
 
 ## Distinguish voluntary action from your obligations
 
-Verra’s information presents plastic credits as a complementary tool within business material-stewardship goals. To prepare your initiative, our recommendation is to keep separate lists of the obligations your advisor needs to review and the voluntary action you are considering.
+Verra’s information presents plastic credits as a complementary tool within business material-stewardship goals. Separate the obligations your advisor needs to review from the voluntary action you are considering.
 
 The European waste hierarchy prioritises waste prevention. Your project sheet can therefore include the reduction or reuse decisions the business is considering alongside the collection or recycling service it wants to understand. This makes the context clearer.
 

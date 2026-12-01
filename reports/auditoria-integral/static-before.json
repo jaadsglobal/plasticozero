@@ -1,0 +1,1549 @@
+{
+  "pages": [
+    {
+      "path": "dist/privacidad.html",
+      "title": "Privacidad | PlasticoZero",
+      "description": "Privacidad | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/index.html",
+      "title": "PlasticoZero | Créditos de plástico CSR con acompañamiento personal",
+      "description": "Descubre cómo funcionan los créditos de plástico CSR de Corsair: reciclaje industrial, trazabilidad y documentación para particulares y empresas.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "class": "csr-hero-art",
+          "src": "/images/brand/csr27/csr27.png",
+          "alt": "Distintivo de créditos de plástico CSR27",
+          "width": "1305",
+          "height": "1205",
+          "fetchpriority": "high",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr/badge-small.webp",
+          "alt": "CSR",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr24/badge-small.webp",
+          "alt": "CSR24",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr25/badge-small.webp",
+          "alt": "CSR25",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr26-transparent.png",
+          "alt": "CSR26",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+          "alt": "Reactor industrial de pirólisis para el tratamiento de residuos plásticos",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/brand/corsair-connect/corsair-connect.png",
+          "alt": "",
+          "width": "2172",
+          "height": "724",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "src": "/images/brand/corsair-capital/corsair-capital.png",
+          "alt": "",
+          "width": "2172",
+          "height": "724",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "src": "/images/brand/csr/badge-small.webp",
+          "alt": "",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "class": "nuria-sea",
+          "src": "/images/ocean.webp",
+          "alt": "",
+          "width": "1600",
+          "height": "1000",
+          "loading": "lazy"
+        },
+        {
+          "class": "nuria-person",
+          "src": "/images/nuria-cutout.webp",
+          "srcset": "/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cutout-768.webp 768w, /images/responsive/nuria-cutout-1000.webp 1000w",
+          "sizes": "(max-width:850px) calc(100vw - 40px), 560px",
+          "alt": "Núria Gelabert sonriendo y aplaudiendo",
+          "width": "1000",
+          "height": "1000",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/corsair-capital.html",
+      "title": "Corsair Capital: información y contexto | PlasticoZero",
+      "description": "Conoce Corsair Capital, su relación con la expansión industrial de Corsair y sus diferencias con el servicio CSR. Información general y fuentes oficiales con Núria Gelabert.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/corsair-capital/corsair-capital.png",
+          "alt": "Corsair Capital",
+          "width": "2172",
+          "height": "724",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/process/clean/reactor-pirolisis.png",
+          "alt": "Ilustración de un reactor industrial de pirólisis",
+          "width": "1774",
+          "height": "887",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-w6cme4if": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias.html",
+      "title": "Noticias y análisis | PlasticoZero",
+      "description": "Noticias y análisis | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/cookies.html",
+      "title": "Cookies | PlasticoZero",
+      "description": "Cookies | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/404.html",
+      "title": "Página no encontrada | PlasticoZero",
+      "description": "Página no encontrada | PlasticoZero",
+      "robots": "noindex, nofollow",
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/documentacion.html",
+      "title": "Documentación y transparencia de los créditos CSR | PlasticoZero",
+      "description": "Documentación y transparencia de los créditos CSR | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png",
+          "alt": "Modelo de certificado CSR27 de retirada de residuos plásticos de Corsair",
+          "width": "1492",
+          "height": "1054",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-wm3q7mvn": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/creditos-de-plastico.html",
+      "title": "Créditos de plástico CSR: qué son y cómo funcionan | PlasticoZero",
+      "description": "Qué es un crédito de plástico CSR, cómo funciona el reciclaje por pirólisis de Corsair y qué documentación respalda cada crédito.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr/badge.png",
+          "alt": "Logo del programa de créditos de plástico CSR",
+          "width": "1254",
+          "height": "1254",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/process/plastic/plastico-bala-sin-fondo.png",
+          "alt": "Residuos de botellas de plástico prensados en balas",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/clean/reactor-pirolisis.png",
+          "alt": "Ilustración de un reactor industrial de pirólisis",
+          "width": "1774",
+          "height": "887",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/clean/aceite-pirolisis.png",
+          "alt": "Recipiente transparente con aceite de pirólisis",
+          "width": "1374",
+          "height": "1145",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/reactor/image_reactor.png",
+          "alt": "Reactor horizontal de pirólisis y sus componentes",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-kj77djuk": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/comunidad.html",
+      "title": "Colaboraciones y créditos CSR | PlasticoZero",
+      "description": "Colaboraciones y créditos CSR | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en.html",
+      "title": "PlasticoZero | CSR Plastic Credits with Personal Guidance",
+      "description": "Learn how Corsair’s CSR Plastic Credits work: industrial recycling, traceability and documentation for individuals and businesses.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "class": "csr-hero-art",
+          "src": "/images/brand/csr27/csr27.png",
+          "alt": "CSR27 plastic credit badge",
+          "width": "1305",
+          "height": "1205",
+          "fetchpriority": "high",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr/badge-small.webp",
+          "alt": "CSR",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr24/badge-small.webp",
+          "alt": "CSR24",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr25/badge-small.webp",
+          "alt": "CSR25",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr26-transparent.png",
+          "alt": "CSR26",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+          "alt": "Industrial pyrolysis reactor for plastic waste treatment",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/brand/corsair-connect/corsair-connect.png",
+          "alt": "",
+          "width": "2172",
+          "height": "724",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "src": "/images/brand/corsair-capital/corsair-capital.png",
+          "alt": "",
+          "width": "2172",
+          "height": "724",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "src": "/images/brand/csr/badge-small.webp",
+          "alt": "",
+          "width": "112",
+          "height": "112",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-75bfm3rd": null
+        },
+        {
+          "class": "nuria-sea",
+          "src": "/images/ocean.webp",
+          "alt": "",
+          "width": "1600",
+          "height": "1000",
+          "loading": "lazy"
+        },
+        {
+          "class": "nuria-person",
+          "src": "/images/nuria-cutout.webp",
+          "srcset": "/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cutout-768.webp 768w, /images/responsive/nuria-cutout-1000.webp 1000w",
+          "sizes": "(max-width:850px) calc(100vw - 40px), 560px",
+          "alt": "Núria Gelabert smiling and clapping",
+          "width": "1000",
+          "height": "1000",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/corsair.html",
+      "title": "Corsair Group: empresa, instalaciones y acuerdo con Shell | PlasticoZero",
+      "description": "Conoce qué hace Corsair Group, sus instalaciones en Bangkok y Kaipola, el acuerdo de suministro con Shell y su relación con los créditos de plástico CSR.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+          "alt": "Reactor industrial de pirólisis para el tratamiento de residuos plásticos",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/bangkok/instalacion-pirolisis-bangkok-tailandia.png",
+          "alt": "Equipos de pirólisis en las instalaciones de Bangkok, Tailandia",
+          "width": "1737",
+          "height": "906",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/jamsa-finlandia/instalacion-industrial-jamsa-finlandia.png",
+          "alt": "Vista aérea de las instalaciones industriales de Jämsä, Finlandia",
+          "width": "1738",
+          "height": "905",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/shell/acuerdo-suministro-corsair-shell.png",
+          "alt": "Depósitos y tuberías industriales con los logotipos de Corsair y Shell",
+          "width": "1536",
+          "height": "1024",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/aviso-legal.html",
+      "title": "Aviso legal | PlasticoZero",
+      "description": "Aviso legal | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/gracias.html",
+      "title": "Gracias por tu mensaje | PlasticoZero",
+      "description": "Gracias por tu mensaje | PlasticoZero",
+      "robots": "noindex, nofollow",
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/corsair-connect.html",
+      "title": "Corsair Connect: comunidad e iniciativas | PlasticoZero",
+      "description": "Conoce la comunidad Corsair Connect, su papel dentro de Corsair Group y sus iniciativas. Núria te acompaña a informarte sobre CSR y colaboración.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/corsair-connect/corsair-connect.png",
+          "alt": "Corsair Connect",
+          "width": "2172",
+          "height": "724",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/creditos-de-plastico/empresas.html",
+      "title": "Créditos de plástico para empresas | PlasticoZero",
+      "description": "Define una actuación sobre el plástico con Núria Gelabert: cantidad, condiciones y documentación para comunicar tu aportación con claridad.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/creditos-de-plastico/particulares.html",
+      "title": "Créditos de carbono y de plástico: guía para particulares | PlasticoZeroEvolución histórica del precio del carbono en Europa.2013 · 4,33 € · precio medio anual2017 · 5,76 € · precio medio anual2018 · 15,50 € · precio medio anual2019 · 24,72 € · precio medio anual2021 · 54,15 € · precio medio anual2022 · 80,18 € · precio medio anual2023 · 83,60 € · precio medio anual2024 · 64,76 € · precio medio anual2026* · 88,09 € · dato puntual pendiente de verificación",
+      "description": "Del carbono al plástico: qué es un crédito CSR, cómo funciona el servicio de Corsair, qué certificado obtienes y qué debes saber antes de decidir.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/individuals/propuesta-trabajo-documentacion-es.jpg",
+          "alt": "Propuesta de servicio de créditos de plástico CSR, reactor de pirólisis y certificado CSR26",
+          "width": "1600",
+          "height": "1400",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/preparar-iniciativa-plastico-empresa.html",
+      "title": "Cómo preparar una iniciativa sobre el plástico en tu empresa | PlasticoZero",
+      "description": "Un método de trabajo para ordenar objetivos, información y documentos antes de pedir una propuesta.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/acuerdo-corsair-shell.html",
+      "title": "Acuerdo Shell–Corsair: qué anunció la nota de septiembre de 2024 | PlasticoZero",
+      "description": "Lectura del anuncio histórico y de su relación con el recorrido industrial del aceite de pirólisis.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/directiva-2024-825-afirmaciones-ambientales.html",
+      "title": "Directiva 2024/825: preparar una afirmación ambiental con pruebas | PlasticoZero",
+      "description": "Qué revisar antes de comunicar una actuación ambiental: alcance, datos y respaldo documental.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/siete-preguntas-creditos-plastico.html",
+      "title": "Siete preguntas antes de elegir un proyecto de créditos de plástico | PlasticoZero",
+      "description": "Una lista práctica para pedir cantidades, plazos y pruebas antes de tomar una decisión.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/trazabilidad-documentos-creditos-plastico.html",
+      "title": "Trazabilidad: cinco documentos, cinco preguntas diferentes | PlasticoZero",
+      "description": "Una forma práctica de leer informes, certificados y registros sin confundir el alcance de cada evidencia.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/noticias/proceso-industrial-corsair.html",
+      "title": "El proceso industrial de Corsair: seguir el material, paso a paso | PlasticoZero",
+      "description": "De la recogida al aceite y sus registros: una guía para entender el recorrido físico que hay detrás del servicio.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/legal-notice.html",
+      "title": "Legal Notice | PlasticoZero",
+      "description": "Legal Notice | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/documentation.html",
+      "title": "CSR Credit Documentation and Transparency | PlasticoZero",
+      "description": "CSR Credit Documentation and Transparency | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png",
+          "alt": "Corsair CSR27 plastic waste retirement certificate sample",
+          "width": "1492",
+          "height": "1054",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-wm3q7mvn": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/community.html",
+      "title": "Collaborations and CSR Credits | PlasticoZero",
+      "description": "Collaborations and CSR Credits | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/corsair-capital.html",
+      "title": "Corsair Capital: Information and Context | PlasticoZero",
+      "description": "Learn about Corsair Capital, its link to Corsair’s industrial expansion and how it differs from the CSR service. General information and official sources with Núria Gelabert.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/corsair-capital/corsair-capital.png",
+          "alt": "Corsair Capital",
+          "width": "2172",
+          "height": "724",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/process/clean/reactor-pirolisis.png",
+          "alt": "Illustration of an industrial pyrolysis reactor",
+          "width": "1774",
+          "height": "887",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-w6cme4if": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/cookies.html",
+      "title": "Cookies | PlasticoZero",
+      "description": "Cookies | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news.html",
+      "title": "News and Insights | PlasticoZero",
+      "description": "News and Insights | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/plastic-credits.html",
+      "title": "CSR Plastic Credits: What They Are and How They Work | PlasticoZero",
+      "description": "What a CSR Plastic Credit is, how Corsair’s pyrolysis recycling works and which documentation backs each credit.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/csr/badge.png",
+          "alt": "CSR plastic credit programme logo",
+          "width": "1254",
+          "height": "1254",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/process/plastic/plastico-bala-sin-fondo.png",
+          "alt": "Waste plastic bottles compressed into bales",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/clean/reactor-pirolisis.png",
+          "alt": "Illustration of an industrial pyrolysis reactor",
+          "width": "1774",
+          "height": "887",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/clean/aceite-pirolisis.png",
+          "alt": "Transparent vessel containing pyrolysis oil",
+          "width": "1374",
+          "height": "1145",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/process/reactor/image_reactor.png",
+          "alt": "Horizontal pyrolysis reactor and its components",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-kj77djuk": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/corsair.html",
+      "title": "Corsair Group: Company, Facilities and Shell Agreement | PlasticoZero",
+      "description": "Learn what Corsair Group does, its Bangkok and Kaipola facilities, the Shell supply agreement and how its work relates to CSR plastic credits.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+          "alt": "Industrial pyrolysis reactor for plastic waste treatment",
+          "width": "1672",
+          "height": "941",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/bangkok/instalacion-pirolisis-bangkok-tailandia.png",
+          "alt": "Pyrolysis equipment at the Bangkok facilities, Thailand",
+          "width": "1737",
+          "height": "906",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/jamsa-finlandia/instalacion-industrial-jamsa-finlandia.png",
+          "alt": "Aerial view of the industrial facilities in Jämsä, Finland",
+          "width": "1738",
+          "height": "905",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/company/shell/acuerdo-suministro-corsair-shell.png",
+          "alt": "Industrial tanks and pipework displaying the Corsair and Shell logos",
+          "width": "1536",
+          "height": "1024",
+          "loading": "lazy",
+          "decoding": "async",
+          "data-astro-cid-h562xbfm": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/corsair-connect.html",
+      "title": "Corsair Connect: Community and Initiatives | PlasticoZero",
+      "description": "Explore the Corsair Connect community, its role within Corsair Group and its initiatives. Núria helps you learn about CSR and collaboration.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/corsair-connect/corsair-connect.png",
+          "alt": "Corsair Connect",
+          "width": "2172",
+          "height": "724",
+          "decoding": "async",
+          "data-astro-cid-l73ucuuy": null
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/thank-you.html",
+      "title": "Thank You for Your Message | PlasticoZero",
+      "description": "Thank You for Your Message | PlasticoZero",
+      "robots": "noindex, nofollow",
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/privacy.html",
+      "title": "Privacy | PlasticoZero",
+      "description": "Privacy | PlasticoZero",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/plastic-credits/individuals.html",
+      "title": "Carbon and Plastic Credits: A Guide for Individuals | PlasticoZeroHistorical Evolution of Carbon Prices in Europe.2013 · €4.33 · annual average price2017 · €5.76 · annual average price2018 · €15.50 · annual average price2019 · €24.72 · annual average price2021 · €54.15 · annual average price2022 · €80.18 · annual average price2023 · €83.60 · annual average price2024 · €64.76 · annual average price2026* · €88.09 · snapshot awaiting verification",
+      "description": "From carbon to plastic: what a CSR credit is, how Corsair’s service works, which certificate you get and what to know before deciding.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/individuals/propuesta-trabajo-documentacion-en.jpg",
+          "alt": "CSR plastic credit service proposal, pyrolysis reactor and CSR26 certificate",
+          "width": "1600",
+          "height": "1400",
+          "loading": "lazy",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/plastic-credits/businesses.html",
+      "title": "Plastic Credits for Businesses | PlasticoZero",
+      "description": "Define action on plastic with Núria Gelabert: quantity, terms and documentation to communicate your contribution clearly.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/plastic-credit-traceability-documents.html",
+      "title": "Traceability: five documents, five different questions | PlasticoZero",
+      "description": "A practical way to read reports, certificates and records without confusing what each item proves.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/corsair-shell-agreement.html",
+      "title": "The Shell–Corsair agreement: what the September 2024 announcement said | PlasticoZero",
+      "description": "A reading of the historical announcement and its connection to the industrial journey of pyrolysis oil.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/seven-questions-plastic-credits.html",
+      "title": "Seven questions before choosing a plastic credit project | PlasticoZero",
+      "description": "A practical checklist for requesting quantities, timing and evidence before making a decision.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/preparing-business-plastic-initiative.html",
+      "title": "How to prepare a plastic-related initiative in your business | PlasticoZero",
+      "description": "A working method for organising goals, information and documents before requesting a proposal.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/corsair-industrial-process.html",
+      "title": "Corsair’s industrial process: following the material, step by step | PlasticoZero",
+      "description": "From collection to oil and its records: a guide to the physical journey behind the service.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    },
+    {
+      "path": "dist/en/news/directive-2024-825-environmental-claims.html",
+      "title": "Directive 2024/825: preparing an environmental claim with evidence | PlasticoZero",
+      "description": "What to check before making an environmental claim: scope, data and supporting documents.",
+      "robots": null,
+      "twitterImage": null,
+      "ogImageAlt": null,
+      "images": [
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "decoding": "async"
+        },
+        {
+          "src": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+          "alt": "PlasticoZero",
+          "width": "1999",
+          "height": "786",
+          "loading": "lazy",
+          "decoding": "async"
+        }
+      ]
+    }
+  ],
+  "imageSizes": [
+    {
+      "src": "public/images/process/plastic/plastico-bala-sin-fondo.png",
+      "bytes": 3189221
+    },
+    {
+      "src": "public/images/company/jamsa-finlandia/instalacion-industrial-jamsa-finlandia.png",
+      "bytes": 3133463
+    },
+    {
+      "src": "public/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+      "bytes": 2623290
+    },
+    {
+      "src": "public/images/company/shell/acuerdo-suministro-corsair-shell.png",
+      "bytes": 2269873
+    },
+    {
+      "src": "public/images/process/reactor/image_reactor.png",
+      "bytes": 2215564
+    },
+    {
+      "src": "public/images/company/bangkok/instalacion-pirolisis-bangkok-tailandia.png",
+      "bytes": 2106229
+    },
+    {
+      "src": "public/images/process/clean/reactor-pirolisis.png",
+      "bytes": 1935704
+    },
+    {
+      "src": "public/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png",
+      "bytes": 1798821
+    },
+    {
+      "src": "public/images/brand/csr26-transparent.png",
+      "bytes": 1571308
+    },
+    {
+      "src": "public/images/brand/csr/badge.png",
+      "bytes": 1557886
+    },
+    {
+      "src": "public/images/brand/csr27/csr27.png",
+      "bytes": 1496804
+    },
+    {
+      "src": "public/images/process/clean/aceite-pirolisis.png",
+      "bytes": 1337336
+    },
+    {
+      "src": "public/images/brand/plasticozero/logo-plasticozero-v2.png",
+      "bytes": 1112155
+    },
+    {
+      "src": "public/images/brand/corsair-connect/corsair-connect.png",
+      "bytes": 886146
+    },
+    {
+      "src": "public/images/brand/corsair-capital/corsair-capital.png",
+      "bytes": 786434
+    },
+    {
+      "src": "public/images/individuals/propuesta-trabajo-documentacion-es.jpg",
+      "bytes": 424536
+    },
+    {
+      "src": "public/images/individuals/propuesta-trabajo-documentacion-en.jpg",
+      "bytes": 422030
+    },
+    {
+      "src": "public/images/nuria-cutout.webp",
+      "bytes": 275996
+    },
+    {
+      "src": "public/images/ocean.webp",
+      "bytes": 55396
+    },
+    {
+      "src": "public/images/brand/csr25/badge-small.webp",
+      "bytes": 10008
+    },
+    {
+      "src": "public/images/brand/csr/badge-small.webp",
+      "bytes": 9902
+    },
+    {
+      "src": "public/images/brand/csr24/badge-small.webp",
+      "bytes": 9392
+    }
+  ]
+}

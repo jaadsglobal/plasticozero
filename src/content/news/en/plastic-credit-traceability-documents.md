@@ -14,7 +14,7 @@ A documented contribution should be traceable from physical activity to its cert
 
 ## 1. Activity report and external verification
 
-Corsair’s public information links its CSR programme to the CPRS standard and mentions Control Union audits. Before attributing a conclusion to a report, our recommendation is to request the specific document and locate the entity, period, quantity and scope.
+Corsair’s public information links its CSR programme to the CPRS standard and mentions Control Union audits. Before attributing a conclusion to a report, request the specific document and identify the entity, period, quantity and scope.
 
 A familiar name in a presentation does not let you reconstruct those fields. If the full file is missing, mark it as pending and ask who can provide it. A commercial note and a verification report are not interchangeable.
 
@@ -26,7 +26,7 @@ Its scope should not be extended to every activity of a group or presented as a 
 
 ## 3. Information about substances
 
-REACH addresses something different from plastic credits: it regulates chemical substances and related obligations. A reference to that framework should identify the substance and responsible party being discussed. Our suggested reading is to consider its industrial context, without treating it as a replacement for records of waste-related work.
+REACH addresses something different from plastic credits: it regulates chemical substances and related obligations. A reference to that framework should identify the substance and responsible party being discussed. Its industrial scope is distinct from records of waste-related work.
 
 ## 4. Contribution certificate
 

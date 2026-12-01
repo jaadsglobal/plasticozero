@@ -1,0 +1,186 @@
+{
+  "pages": [
+    {
+      "file": "dist/privacidad.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/privacidad",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/index.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/cookies.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/cookies",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/documentacion.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/documentacion",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/creditos-de-plastico.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/creditos-de-plastico",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/comunidad.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/comunidad",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/corsair.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/corsair",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/aviso-legal.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/aviso-legal",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/gracias.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/gracias",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/creditos-de-plastico/empresas.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/creditos-de-plastico/empresas",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/creditos-de-plastico/particulares.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/creditos-de-plastico/particulares",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/preparar-iniciativa-plastico-empresa.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/preparar-iniciativa-plastico-empresa",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/acuerdo-corsair-shell.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/acuerdo-corsair-shell",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/directiva-2024-825-afirmaciones-ambientales.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/directiva-2024-825-afirmaciones-ambientales",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/siete-preguntas-creditos-plastico.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/siete-preguntas-creditos-plastico",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/trazabilidad-documentos-creditos-plastico.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/trazabilidad-documentos-creditos-plastico",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/noticias/proceso-industrial-corsair.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/noticias/proceso-industrial-corsair",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/legal-notice.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/legal-notice",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/documentation.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/documentation",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/community.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/community",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/cookies.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/cookies",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/plastic-credits.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/plastic-credits",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/corsair.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/corsair",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/thank-you.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/thank-you",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/privacy.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/privacy",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/plastic-credits/individuals.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/plastic-credits/individuals",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/plastic-credits/businesses.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/plastic-credits/businesses",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/plastic-credit-traceability-documents.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/plastic-credit-traceability-documents",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/corsair-shell-agreement.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/corsair-shell-agreement",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/seven-questions-plastic-credits.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/seven-questions-plastic-credits",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/preparing-business-plastic-initiative.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/preparing-business-plastic-initiative",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/corsair-industrial-process.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/corsair-industrial-process",
+      "h1Count": 1
+    },
+    {
+      "file": "dist/en/news/directive-2024-825-environmental-claims.html",
+      "canonical": "https://nuria-gelabert-oceano.jaads-global-0510.chatgpt.site/en/news/directive-2024-825-environmental-claims",
+      "h1Count": 1
+    }
+  ],
+  "duplicateIds": [],
+  "visibleTemplatePhrases": []
+}

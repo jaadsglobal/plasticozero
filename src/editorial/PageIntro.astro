@@ -1,5 +1,25 @@
 ---
+import {imageAttrs} from '../config/responsive-images';
+import {corsairConnectLogo,corsairCapitalLogo,programmeImages} from '../config';
 import {routes,type Locale} from './routes';import {labels} from './copy';
-const {lang,kicker,title,lead,sections=[],corsairName=false,personalThanks}=Astro.props as {lang:Locale;kicker?:string;title:string;lead?:string;sections?:{id:string;label:string}[];corsairName?:boolean;personalThanks?:string};
+const {lang,kicker,title,lead,sections=[],corsairName=false,connectLogo=false,capitalLogo=false,csrLogo=false,personalThanks,breadcrumbLabel,parentCrumb}=Astro.props as {lang:Locale;kicker?:string;title:string;lead?:string;sections?:{id:string;label:string}[];corsairName?:boolean;connectLogo?:boolean;capitalLogo?:boolean;csrLogo?:boolean;personalThanks?:string;breadcrumbLabel?:string;parentCrumb?:{label:string;href:string}};
+const corsairHeadline=title.replace(/^CORSAIR:\s*/,'');
+const programmeLogo=csrLogo?{...programmeImages.csrLogo,alt:programmeImages.csrLogo.alt[lang]}:capitalLogo?corsairCapitalLogo:connectLogo?corsairConnectLogo:undefined;
 ---
-<section class="page-intro" id="top"><div class="container"><nav class="breadcrumb" aria-label={lang==='es'?'Ruta de navegación':'Breadcrumb'}><a href={routes.home[lang]}>{labels[lang].home}</a><span aria-hidden="true">/</span><span>{title}</span></nav>{kicker&&<p class="eyebrow">{kicker}</p>}<h1 data-thanks-heading={personalThanks?true:undefined} data-personal={personalThanks}>{corsairName?<><span class="corsair-name">CORS<strong>AIR</strong></span>{title.slice(7)}</>:title}</h1>{lead&&<p class="intro-lead">{lead}</p>}{sections.length>0&&<nav class="section-links" aria-label={labels[lang].sections}>{sections.map(item=><a href={'#'+item.id}>{item.label} ↓</a>)}</nav>}</div></section>
+<section class="page-intro" id="top"><div class="container"><nav class="breadcrumb" aria-label={lang==='es'?'Ruta de navegación':'Breadcrumb'}><a href={routes.home[lang]}>{labels[lang].home}</a><span aria-hidden="true">/</span><>{parentCrumb&&<><a href={parentCrumb.href}>{parentCrumb.label}</a><span aria-hidden="true">/</span></>}<span aria-current="page">{breadcrumbLabel||title}</span></></nav>{kicker&&<p class="eyebrow">{kicker}</p>}<div class:list={['page-intro-heading',{'with-corsair-logo':Boolean(programmeLogo)}]}>
+<h1 class:list={{'corsair-intro-title':corsairName}} data-thanks-heading={personalThanks?true:undefined} data-personal={personalThanks}>{corsairName?<><span class="corsair-name">CORS<strong>AIR</strong></span>{' '}<span class="corsair-intro-copy">{corsairHeadline.charAt(0).toUpperCase()+corsairHeadline.slice(1)}</span></>:title}</h1>
+{programmeLogo&&<div class:list={['corsair-connect-mark',{'csr-programme-mark':csrLogo}]}><img {...imageAttrs(programmeLogo.src,csrLogo?'156px':'(max-width: 850px) 254px, 316px')}  alt={programmeLogo.alt} width={programmeLogo.width} height={programmeLogo.height} decoding="async"/></div>}
+</div>{lead&&<p class="intro-lead">{lead}</p>}{sections.length>0&&<nav class="section-links" aria-label={labels[lang].sections}>{sections.map(item=><a href={'#'+item.id}>{item.label} ↓</a>)}</nav>}</div></section>
+
+<style>
+.with-corsair-logo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center}
+.corsair-connect-mark{background:var(--navy);border-radius:var(--radius);padding:22px;width:min(100%,360px);justify-self:end}
+.corsair-connect-mark img{display:block;width:100%;height:auto}
+@media(max-width:850px){.with-corsair-logo{grid-template-columns:1fr;gap:28px}.corsair-connect-mark{width:min(100%,290px);justify-self:start;padding:18px}}
+.corsair-connect-mark.csr-programme-mark{background:transparent;padding:0;width:156px;justify-self:center}
+@media(max-width:850px){.corsair-connect-mark.csr-programme-mark{width:110px;justify-self:start}}
+.page-intro h1.corsair-intro-title{display:flex;flex-direction:column;gap:22px;max-width:24ch}
+.corsair-intro-title .corsair-name{display:block;font-size:clamp(30px,3.2vw,46px);line-height:1.15;letter-spacing:.025em;align-self:flex-start}
+.corsair-intro-copy{display:block;font-family:var(--font-heading);font-weight:var(--weight-heading);text-wrap:balance}
+@media(max-width:600px){.page-intro h1.corsair-intro-title{gap:18px}.corsair-intro-title .corsair-name{font-size:30px}}
+</style>

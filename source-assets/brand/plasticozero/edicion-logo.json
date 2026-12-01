@@ -1,0 +1,6 @@
+{
+  "tool": "image_gen built-in",
+  "source": "image_originalweb.png",
+  "output": "public/images/brand/plasticozero/logo-plasticozero-tilde-sin-fondo.png",
+  "prompt": "Eliminar el fondo y el halo gris y verde. Conservar el estilo tridimensional, las letras blancas, Zero verde y el trazo inferior. Añadir una tilde a la a: PlásticoZero. Fondo transparente real."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "width": 390,
+    "lang": "es",
+    "externalHtmlLabels": true,
+    "threeTransparentImages": true,
+    "oldSummaryRemoved": true,
+    "reactorInteractive": true,
+    "videoPlays": true,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "externalHtmlLabels": true,
+    "threeTransparentImages": true,
+    "oldSummaryRemoved": true,
+    "reactorInteractive": true,
+    "videoPlays": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "es",
+    "externalHtmlLabels": true,
+    "threeTransparentImages": true,
+    "oldSummaryRemoved": true,
+    "reactorInteractive": true,
+    "videoPlays": true,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "externalHtmlLabels": true,
+    "threeTransparentImages": true,
+    "oldSummaryRemoved": true,
+    "reactorInteractive": true,
+    "videoPlays": true,
+    "noOverflow": true
+  }
+]

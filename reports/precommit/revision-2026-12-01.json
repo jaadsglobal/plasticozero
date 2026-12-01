@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Europe/Madrid",
+  "build": "passed: 41 generated routes including 404",
+  "typecheck": "88 files; 0 errors, warnings or hints",
+  "seo": "40 bilingual pages; canonical, hreflang, metadata, schema, internal links and sitemap passed",
+  "mediaSeo": "130 image occurrences, 22 unique images and 2 bilingual video pages passed",
+  "pages": 40,
+  "viewports": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1440
+  ],
+  "responsiveChecks": 280,
+  "automatedAccessibilityChecks": 36,
+  "navigation": "passed",
+  "languageNavigation": true,
+  "keyboardMenu": true,
+  "cookies": [
+    "No GTM before consent; reject keeps optional technologies disabled; analytics-only selection respected. GTM response mocked."
+  ],
+  "thanks": [
+    {
+      "lang": "es",
+      "url": "/gracias",
+      "noindex": true,
+      "noSitemap": true,
+      "personalisation": true,
+      "noPersonalDataInNewUrl": true,
+      "backwardCompatibleOldLinks": true,
+      "failedRequestsStayOnForm": true,
+      "mockOnly": true
+    },
+    {
+      "lang": "en",
+      "url": "/en/thank-you",
+      "noindex": true,
+      "noSitemap": true,
+      "personalisation": true,
+      "noPersonalDataInNewUrl": true,
+      "backwardCompatibleOldLinks": true,
+      "failedRequestsStayOnForm": true,
+      "mockOnly": true
+    }
+  ],
+  "mediaAssets": 89,
+  "realFormDelivery": "Not verified: real endpoint not configured; functional submissions were intercepted",
+  "gitDiffCheck": "passed",
+  "deployment": false
+}

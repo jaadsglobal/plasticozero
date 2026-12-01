@@ -1,6 +1,7 @@
+@font-face{font-family:Fraunces;src:url('../../node_modules/@fontsource/fraunces/files/fraunces-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Fraunces;src:url('../../node_modules/@fontsource/fraunces/files/fraunces-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}@font-face{font-family:Fraunces;src:url('../../node_modules/@fontsource/fraunces/files/fraunces-latin-700-normal.woff2') format('woff2');font-weight:700;font-display:swap}
 @font-face{font-family:Fraunces;src:url('../../node_modules/@fontsource/fraunces/files/fraunces-latin-500-normal.woff2') format('woff2');font-weight:500;font-display:swap}@font-face{font-family:Inter;src:url('../../node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');font-weight:400;font-display:swap}@font-face{font-family:Inter;src:url('../../node_modules/@fontsource/inter/files/inter-latin-600-normal.woff2') format('woff2');font-weight:600;font-display:swap}
-/* Existing Núria palette, preserved at the user's request. Editorial aliases share these tokens. */
-:root{--navy:#071d36;--white:#fff;--green:#49a87b;--blue:#168db0;--ink:#252d35;--ink-green:var(--navy);--forest:var(--navy);--moss:var(--green);--sage:#dfeee5;--paper:var(--white);--sand:#eff4f7;--copper:var(--blue);--muted:#56636c;--line:#d8e1e6;--link:#076f8b;--on-dark:#d9e6ed;--radius:6px;color:var(--ink);background:var(--paper);font-family:Inter,Arial,sans-serif;font-synthesis:none}
+/* Main blue approximated from the user's supplied colour reference. Shared editorial tokens. */
+:root{--navy:#203e58;--white:#fff;--green:#49a87b;--blue:#168db0;--ink:#252d35;--ink-green:var(--navy);--forest:var(--navy);--moss:var(--green);--sage:#dfeee5;--paper:var(--white);--sand:#eff4f7;--copper:var(--blue);--muted:#56636c;--line:#d8e1e6;--link:#076f8b;--on-dark:#d9e6ed;--radius:6px;color:var(--ink);background:var(--paper);font-family:var(--font-body);font-synthesis:none}
 /* Shared measurements extracted from the frozen homepage. Provisional palette. */
 :root{--font-heading:Fraunces,Georgia,serif;--font-body:Inter,Arial,sans-serif;--weight-heading:500;--weight-emphasis:600;--tracking-heading:-.02em;--size-display:clamp(42px,5.1vw,76px);--size-heading:clamp(34px,3.6vw,54px);--size-body:18px;--leading-body:1.75;--space-section:104px;--space-section-mobile:56px;--content-max:1240px;--action-height:52px;--action-radius:40px;--card-gap:24px}
 
@@ -11,3 +12,6 @@
 @font-face{font-family:CorsairName;src:url(/fonts/montserrat-corsair-300.ttf) format("truetype");font-weight:300;font-display:swap}
 @font-face{font-family:CorsairName;src:url(/fonts/montserrat-corsair-700.ttf) format("truetype");font-weight:700;font-display:swap}
 .corsair-name{font-family:CorsairName,Arial,sans-serif;font-weight:300;letter-spacing:.015em;white-space:nowrap}.corsair-name strong{font-weight:700}
+
+:root{--brand-logo-width:210px}
+@media(max-width:600px){:root{--brand-logo-width:174px}}

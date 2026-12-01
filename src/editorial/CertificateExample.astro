@@ -1,12 +1,13 @@
 ---
+import {imageAttrs} from '../config/responsive-images';
 import {programmeImages} from '../config';
 import type {Locale} from './routes';
 const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
 const certificate=programmeImages.certificate;
 ---
 <figure class="csr-certificate-image">
- <a href={certificate.src} target="_blank" rel="noopener noreferrer" aria-label={es?'Ampliar el modelo de certificado CSR26':'Enlarge the CSR26 certificate sample'}>
-  <img src={certificate.src} alt={certificate.alt[lang]} width="1490" height="1055" loading="lazy" decoding="async"/>
- </a>
- <figcaption>{es?'Modelo de certificado CSR26':'CSR26 certificate sample'} · <a href={certificate.src} target="_blank" rel="noopener noreferrer">{es?'Ampliar imagen ↗':'Enlarge image ↗'}</a></figcaption>
+  <img {...imageAttrs(certificate.src)}  alt={certificate.alt[lang]} width="1492" height="1054" loading="lazy" decoding="async"/>
+  <figcaption class="certificate-caption">{es?'Modelo de certificado CSR27':'CSR27 certificate sample'}</figcaption>
 </figure>
+
+<style>.certificate-caption{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--on-dark)}</style>

@@ -1,0 +1,48 @@
+{
+  "scope": "Only files changed by this audit, not all earlier uncommitted work.",
+  "sourceFiles": [
+    "README.md",
+    "public/_headers",
+    "scripts/build-assets.mjs",
+    "scripts/build-responsive-images.mjs",
+    "scripts/preview.mjs",
+    "scripts/verify.mjs",
+    "scripts/audit-functional.mjs",
+    "scripts/audit-lighthouse.mjs",
+    "scripts/audit-external-links.mjs",
+    "scripts/audit-accessibility.mjs",
+    "src/config/image-assets.json",
+    "src/config/responsive-images.ts",
+    "src/editorial/Layout.astro",
+    "src/editorial/PageIntro.astro",
+    "src/editorial/CompanyIntro.astro",
+    "src/editorial/CsrHero.astro",
+    "src/editorial/CompanyMedia.astro",
+    "src/editorial/ProcessOverview.astro",
+    "src/editorial/Reactor.astro",
+    "src/editorial/CertificateExample.astro",
+    "src/editorial/Individuals.astro",
+    "src/editorial/Capital.astro",
+    "src/editorial/global.css",
+    "src/editorial/copy.ts",
+    "src/scripts/client.ts",
+    "src/pages/robots.txt.ts",
+    "src/components/ContactForm.astro"
+  ],
+  "generatedAssets": "public/images/optimized/*.webp; regenerated Open Graph images; report files.",
+  "explicitUserSteering": {
+    "CSR26BiographyToCSR": [
+      "src/editorial/NuriaProfile.astro",
+      "src/components/Home.astro",
+      "src/components/NuriaSection.astro",
+      "src/i18n/journey-es.json",
+      "src/i18n/journey-en.json"
+    ],
+    "newMainLogo": [
+      "src/config.ts",
+      "src/editorial/phase1.css",
+      "public/images/brand/plasticozero/logo-plasticozero-principal.png",
+      "source-assets/brand/plasticozero/logo_plasticozero.png"
+    ]
+  }
+}

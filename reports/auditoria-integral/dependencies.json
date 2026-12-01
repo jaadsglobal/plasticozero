@@ -1,0 +1,36 @@
+{
+  "checkedOn": "2026-11-23",
+  "auditCommand": "npm audit --json",
+  "knownVulnerabilities": {
+    "critical": 0,
+    "high": 0,
+    "moderate": 0,
+    "low": 0,
+    "info": 0,
+    "total": 0
+  },
+  "dependenciesUpdated": false,
+  "outdated": [
+    {
+      "package": "astro",
+      "installed": "7.4.12",
+      "latest": "7.4.13"
+    },
+    {
+      "package": "@astrojs/sitemap",
+      "installed": "3.7.5",
+      "latest": "3.7.6"
+    },
+    {
+      "package": "@playwright/test",
+      "installed": "1.64.1",
+      "latest": "1.65.1"
+    },
+    {
+      "package": "typescript",
+      "installed": "5.9.3",
+      "latest": "7.0.2",
+      "note": "Major migration; not applied"
+    }
+  ]
+}

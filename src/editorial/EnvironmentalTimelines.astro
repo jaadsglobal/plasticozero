@@ -1,0 +1,42 @@
+---
+import type {Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const carbon=es?[
+ ['1997','Protocolo de Kioto','Se adopta un marco internacional de compromisos de reducción de emisiones.'],
+ ['2005','Comienza el EU ETS','La Unión Europea pone en marcha su sistema regulado de derechos de emisión.'],
+ ['2013','Nueva etapa del sistema','Comienza la tercera fase del EU ETS, con cambios en las reglas de asignación.'],
+ ['2021–2030','Cuarta fase del EU ETS','Fase vigente del sistema europeo, con reglas para reducir las emisiones de los sectores cubiertos.']
+]:[
+ ['1997','Kyoto Protocol','An international framework for emission reduction commitments is adopted.'],
+ ['2005','The EU ETS begins','The European Union launches its regulated emissions trading system.'],
+ ['2013','A new phase of the system','The third EU ETS phase begins, with changes to allowance allocation rules.'],
+ ['2021–2030','Fourth EU ETS phase','The current European trading phase, with rules to reduce emissions from covered sectors.']
+];
+const plastic=es?[
+ ['2021','Marcos para el plástico','Verra lanza su Plastic Program. Corsair también sitúa en 2021 la introducción de los CSR. Son programas distintos.'],
+ ['2022','Primeras emisiones de Verra','Verra anuncia los primeros créditos emitidos bajo su propio programa de residuos plásticos.'],
+ ['2026','El programa CSR','Corsair describe los CSR como parte de su servicio de retirada de plástico, con condiciones y documentación específicas.'],
+ ['2027–2030','Un futuro por definir','Su evolución dependerá de las condiciones de cada programa y del mercado. No hay precios ni demanda garantizados.']
+]:[
+ ['2021','Frameworks for plastic','Verra launches its Plastic Program. Corsair also dates the introduction of CSR to 2021. These are separate programmes.'],
+ ['2022','Verra’s first issuances','Verra announces the first credits issued under its own plastic waste programme.'],
+ ['2026','The CSR programme','Corsair describes CSR as part of its plastic removal service, with specific terms and documentation.'],
+ ['2027–2030','An open future','Its development will depend on each programme’s terms and market conditions. Neither prices nor demand are guaranteed.']
+];
+---
+<div class="environmental-timelines" data-environmental-timelines>
+ <section class="environmental-track" aria-labelledby="carbon-track-title">
+  <h3 id="carbon-track-title">{es?'Carbono · derechos de emisión europeos':'Carbon · European emission allowances'}</h3>
+  <ol>{carbon.map(([date,title,body])=><li><span class="timeline-date">{date}</span><span class="timeline-node" aria-hidden="true"></span><h4>{title}</h4><p>{body}</p></li>)}</ol>
+ </section>
+ <section class="environmental-track plastic-track" aria-labelledby="plastic-track-title">
+  <h3 id="plastic-track-title">{es?'Plástico · programas de créditos y CSR':'Plastic · credit programmes and CSR'}</h3>
+  <ol>{plastic.map(([date,title,body],i)=><li class:list={{'current-milestone':i===2,'future-milestone':i===3}}><span class="timeline-date">{date}{i===3&&<small>{es?'Perspectiva':'Outlook'}</small>}</span><span class="timeline-node" aria-hidden="true"></span><h4>{title}</h4><p>{body}</p></li>)}</ol>
+ </section>
+ <p class="timeline-reading-note">{es?'Hitos de cada recorrido, sin escala temporal compartida. No es una comparación de precios: los EUA, los créditos de Verra y los CSR tienen unidades, reglas y usos diferentes.':'Milestones in each journey, without a shared time scale. This is not a price comparison: EUAs, Verra credits and CSR have different units, rules and uses.'}</p>
+</div>
+<style>
+.environmental-timelines{margin-top:44px}.environmental-track+section{margin-top:44px}.environmental-track h3{font-size:clamp(23px,2.3vw,30px);margin-bottom:24px;max-width:none}.environmental-track ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:0;margin:0}.environmental-track li{position:relative;min-width:0;padding:0 24px 0 0}.timeline-date{display:flex;align-items:center;gap:8px;min-height:38px;font-size:18px;font-weight:600;line-height:1.3;color:var(--navy);margin-bottom:20px}.timeline-date small{font-size:10px;font-weight:400;color:var(--muted)}.timeline-node{display:block;position:relative;height:2px;background:var(--navy);margin-right:-24px;margin-bottom:24px}.timeline-node:before{content:'';position:absolute;width:10px;height:10px;border-radius:50%;background:var(--navy);left:0;top:50%;transform:translateY(-50%)}.environmental-track li:last-child .timeline-node{margin-right:0}.environmental-track h4{font-size:20px;line-height:1.3;margin:0 0 10px}.environmental-track p{font-size:14px;line-height:1.7;margin:0}.plastic-track .timeline-node{background:var(--green)}.plastic-track .timeline-node:before{background:var(--green)}.current-milestone .timeline-node:before{width:14px;height:14px;box-shadow:0 0 0 5px var(--sage)}.future-milestone .timeline-node{background:none;border-top:2px dashed var(--line)}.future-milestone .timeline-node:before{background:var(--white);border:2px solid var(--green)}.timeline-reading-note{font-size:13px;line-height:1.7;color:var(--muted);margin-top:30px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:900px){.environmental-track ol{grid-template-columns:1fr 1fr;gap:28px 0}.environmental-track h4{font-size:20px}}
+@media(max-width:600px){.environmental-timelines{margin-top:30px}.environmental-track ol{grid-template-columns:1fr;gap:0}.environmental-track li{padding:0 0 28px 26px;border-left:2px solid var(--line)}.environmental-track li:last-child{padding-bottom:0;border-left-color:transparent}.timeline-node{position:absolute;left:-6px;top:16px;width:10px;height:0;margin:0;background:none}.timeline-node:before{transform:translateY(-50%)}.timeline-date{margin-bottom:8px;min-height:32px}.environmental-track h4{font-size:22px}.environmental-track p{font-size:15px}.plastic-track li{border-left-color:var(--green)}.plastic-track li:last-child{border-left-color:transparent}.future-milestone .timeline-node{border:0}.current-milestone .timeline-node:before{left:-2px}.environmental-track+section{margin-top:36px}}
+</style>

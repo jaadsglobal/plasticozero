@@ -1,0 +1,10 @@
+{
+  "tool": "image_gen",
+  "reference": "Composición aportada por el usuario: plástico, reactor y aceite",
+  "prompts": {
+    "plastico-recogido.png": "Aislar el plástico triturado de la imagen izquierda como un montón sin fondo; eliminar marcos, texto y otras imágenes.",
+    "reactor-pirolisis.png": "Aislar el reactor de la imagen central sin fondo, marcos, texto ni entorno.",
+    "aceite-pirolisis.png": "Aislar el recipiente transparente con aceite de la imagen derecha; eliminar marcos, texto y entorno."
+  },
+  "labels": "Los títulos y explicaciones se renderizan en HTML en español o inglés."
+}

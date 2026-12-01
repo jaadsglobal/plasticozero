@@ -1,16 +1,35 @@
 ---
 import {getCopy} from '../i18n';import {routes,type Locale} from '../i18n/routes';import {site} from '../config/site';
-const {lang}=Astro.props as {lang:Locale};const c=getCopy(lang);
-const fields=[['name',c.ui.name,'text','name'],['company',c.ui.company,'text','organization'],['role',c.ui.role,'text','organization-title'],['email',lang==='es'?'Correo electrónico':'Email address','email','email'],['phone',c.ui.phone,'tel','tel']] as const;
+const {lang}=Astro.props as {lang:Locale};const c=getCopy(lang);const sendLabel=lang==='es'?'Solicitar información':'Request information';
+const fields=[['name',lang==='es'?'Nombre completo':'Full name','text','name'],['phone',lang==='es'?'Teléfono':'Phone number','tel','tel'],['email',lang==='es'?'Correo electrónico':'Email address','email','email']] as const;
+const placeholders={name:lang==='es'?'Tu nombre y apellidos':'Your full name',phone:'+34 600 000 000',email:lang==='es'?'nombre@empresa.com':'name@company.com'};
+const interests=[['csr',lang==='es'?'Programa de créditos de plástico CSR':'CSR plastic credit programme'],['corsair-connect','Corsair Connect'],['corsair-capital-info',lang==='es'?'Corsair Capital (información general)':'Corsair Capital (general information)'],['recycling-projects',lang==='es'?'Proyectos de recuperación y reciclaje':'Recovery and recycling projects'],['other',lang==='es'?'Otra consulta':'Other enquiry']] as const;
 ---
-<form class="contact-form" data-contact-form data-endpoint={site.endpoint} data-thanks={routes.thanks[lang]} data-required={c.ui.required} data-email-error={c.ui.invalidEmail} data-send-error={`${c.ui.sendError}${site.email?` ${c.ui.orEmail} ${site.email}`:'.'}`} data-send-label={c.ui.send} data-sending-label={c.ui.sending}>
-<fieldset class="inquiry-type"><legend>{lang==='es'?'Tipo de consulta':'Inquiry type'}</legend><div class="inquiry-options">{(lang==='es'?['Particular','Empresa','Colaboración']:['Individual','Business','Partnership']).map((label,index)=><label><input type="radio" name="type" value={['individual','business','partnership'][index]} checked={index===0}/>{label}</label>)}</div></fieldset><div class="form-grid">{fields.map(([name,label,type,autocomplete])=><label>{label.replace(/ \((opcional|optional)\)/,'')}{['company','role'].includes(name)&&<span data-optional>{lang==='es'?' (opcional)':' (optional)'}</span>}<input name={name} type={type} autocomplete={autocomplete} required={name==='name'||name==='email'} maxlength={name==='email'?254:name==='phone'?30:160} /></label>)}
-<label>{c.ui.size}<select name="size"><option value="">{c.ui.choose}</option>{['1–10','11–50','51–250','250+'].map(value=><option value={value}>{value==='250+'?c.ui.sizeLast:value}</option>)}</select></label>
-<label class="full-width">{c.ui.message}<textarea name="message" maxlength="3000" rows="4"></textarea></label></div>
+<form method="post" class="contact-form" data-contact-form data-endpoint={site.endpoint} data-thanks={routes.thanks[lang]} data-required={c.ui.required} data-email-error={c.ui.invalidEmail} data-send-error={c.ui.sendError} data-send-label={sendLabel+' →'} data-sending-label={c.ui.sending}>
+{site.endpoint&&<noscript><p class="form-status">{lang==='es'?'Activa JavaScript para enviar tu consulta.':'Enable JavaScript to send your enquiry.'}</p></noscript>}
+<div class="form-grid">{fields.map(([name,label,type,autocomplete])=><label class:list={{'full-width':name==='name'}}>{label}<input name={name} type={type} autocomplete={autocomplete} placeholder={placeholders[name]} required={name==='name'||name==='email'} maxlength={name==='email'?254:name==='phone'?30:160}/></label>)}
+<label class="full-width">{lang==='es'?'Tema de consulta':'Enquiry topic'}<select name="interest" data-inquiry-interest required><option value="">{lang==='es'?'Selecciona una opción':'Select an option'}</option>{interests.map(([value,label])=><option value={value}>{label}</option>)}</select></label>
+<p class="full-width interest-note" id="capital-information-note" data-capital-information hidden>{lang==='es'?'Corsair Capital: únicamente información general. Este formulario no recoge solicitudes de inversión.':'Corsair Capital: general information only. This form does not accept investment applications.'}</p>
+<label class="full-width">{lang==='es'?'Mensaje (opcional)':'Message (optional)'}<textarea name="message" placeholder={lang==='es'?'¿Tienes alguna pregunta concreta o quieres añadir algún detalle?':'Do you have a specific question or any details to add?'} maxlength="3000" rows="4"></textarea></label></div>
 <div class="honeypot" aria-hidden="true"><label>{c.ui.emptyField}<input name="website" tabindex="-1" autocomplete="off" /></label></div>
 {['utm_source','utm_medium','utm_campaign','utm_content','utm_term','li_fat_id','gclid','landing_page','lang'].map(name=><input type="hidden" name={name} value={name==='lang'?lang:''} />)}
 <label class="checkbox-label"><input type="checkbox" name="privacy" required /><span>{c.ui.privacyStart} <a href={routes.privacy[lang]} target="_blank" rel="noopener noreferrer">{c.ui.privacyLabel}</a>.</span></label>
 <p class="form-status" role="status" aria-live="polite">{!site.endpoint&&c.ui.formPending}</p>
-<button class="button button-primary form-submit" type="submit" disabled={!site.endpoint}>{c.ui.send}<span aria-hidden="true">↗</span></button><p class="form-data-use">{c.ui.dataUse}</p>
+<button class="button button-primary form-submit" type="submit" disabled>{sendLabel}<span aria-hidden="true">→</span></button><p class="form-response-note">{lang==='es'?'Te responderemos lo antes posible.':'We’ll reply as soon as possible.'}</p><p class="form-data-use">{c.ui.dataUse}</p>
 </form>
-<p class="write-preference">{c.ui.prefer} {site.email&&<><a href={`mailto:${site.email}`}>{site.email}</a> · </>}<a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+
+<style>
+.contact-form .form-grid{gap:18px 20px}
+.contact-form .form-grid label{font-size:14px;line-height:1.5}
+.contact-form .form-grid :is(input,select,textarea){width:100%;min-width:0;margin-top:7px;padding:12px 14px;font-size:16px;line-height:1.5;border:1px solid color-mix(in srgb,var(--muted) 75%,var(--white));border-radius:var(--radius)}
+.contact-form .form-grid :is(input,select){height:52px;min-height:52px}
+.contact-form .form-grid textarea{height:120px;min-height:120px;resize:vertical}
+.contact-form .form-grid :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+.contact-form .interest-note{font-size:13px;line-height:1.6;color:var(--muted);margin:0;max-width:none}
+.contact-form .form-submit{background:var(--navy);border-color:var(--navy);color:var(--white);font-size:16px;min-height:52px}
+.contact-form .form-submit:hover:not(:disabled){background:var(--blue);border-color:var(--blue)}
+.contact-form .form-response-note{font-size:14px;line-height:1.5;text-align:center;margin:10px 0 0;color:var(--muted);max-width:none}
+.contact-form .form-data-use{font-size:12px;line-height:1.6;margin-top:12px;color:var(--muted)}
+.contact-form .form-status{font-size:13px;line-height:1.5}
+@media(max-width:600px){.contact-form .form-grid{gap:16px}}
+</style>

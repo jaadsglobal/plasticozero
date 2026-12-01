@@ -154,29 +154,24 @@ export default {
     "h1": "Frequently asked questions",
     "items": [
       {
-        "id": 1,
-        "q": "Does this replace my legal obligations on packaging?",
-        "a": "No. It is a voluntary, complementary action. Your company must still comply with the packaging and waste regulations that apply to it."
-      },
-      {
-        "id": 2,
-        "q": "Can I say my products are \"plastic neutral\"?",
-        "a": "We advise against it. EU rules restrict environmental claims based on offsetting. It is safer to describe what you did with facts: how many kilos of plastic you funded to be collected and recycled, through which program and in which year."
+        "id": 9,
+        "q": "Can individuals take part?",
+        "a": "Yes. If you are an individual, contact me for guidance on the service, terms and documentation."
       },
       {
         "id": 3,
         "q": "How much does it cost?",
-        "a": "It depends on the amount of plastic you want to offset. After the first call, you receive a written proposal with the exact price."
+        "a": "The price is set out in a proposal covering the plastic quantity, service scope and terms."
+      },
+      {
+        "id": 10,
+        "q": "When do I receive the credits and certificate?",
+        "a": "Purchase confirmation does not mean that all work is complete. Credit delivery and certificate issuance follow the service terms. Check the timing, progressive credit release and credit retirement procedure in your proposal."
       },
       {
         "id": 6,
         "q": "How do I know the plastic was really removed?",
-        "a": "Every credit is recorded and retired in your company's name, so you can verify it with the reference we give you. See the documentation page for details."
-      },
-      {
-        "id": 7,
-        "q": "Is this an investment?",
-        "a": "No. CSR Plastic Credits are an environmental service, not a financial product, and they offer no financial return."
+        "a": "Physical work is checked against the relevant reports and verification. The digital record allows credit movements to be consulted; the certificate identifies the documented contribution. See the programme documentation."
       },
       {
         "id": 8,
@@ -184,9 +179,19 @@ export default {
         "a": "Yes, as a voluntary action. We give you suggested wording; your auditor or advisor will tell you how to present it."
       },
       {
-        "id": 9,
-        "q": "Can individuals take part?",
-        "a": "Yes. If you are an individual, contact me for guidance on the service, terms and documentation."
+        "id": 1,
+        "q": "Does this replace my legal obligations on packaging?",
+        "a": "No. It is a voluntary, complementary action. Your company must still comply with the packaging and waste regulations that apply to it."
+      },
+      {
+        "id": 2,
+        "q": "Can I say my products are \"plastic neutral\"?",
+        "a": "A certificate does not, on its own, authorise a “plastic neutral” product claim. Describe the activity, quantity and period supported by your service documents."
+      },
+      {
+        "id": 7,
+        "q": "Is this an investment?",
+        "a": "No. CSR Plastic Credits are an environmental service, not a financial product, and they offer no financial return."
       }
     ]
   },
@@ -266,7 +271,7 @@ export default {
     "sendError": "Something went wrong. Please try again",
     "orEmail": "or email me at",
     "prefer": "Prefer to write?",
-    "formPending": "The form is awaiting configuration.",
+    "formPending": "Form submission is awaiting activation.",
     "calendarPending": "The calendar is awaiting configuration.",
     "calendarLoad": "Load calendar",
     "calendarTitle": "Núria Gelabert's booking calendar",

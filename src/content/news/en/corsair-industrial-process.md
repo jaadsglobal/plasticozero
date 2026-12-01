@@ -28,7 +28,7 @@ The reactor is part of a line that includes feeding, pipework, condensation and 
 
 Shell explains that pyrolysis oil may need upgrading before use as chemical feedstock. That later stage distinguishes the intermediate oil from materials and products that may subsequently be manufactured.
 
-The European waste hierarchy places prevention ahead of waste management. For a business initiative, our suggested approach is to keep reduction and reuse decisions visible too, without presenting treatment as a solution for every use of plastic.
+The European waste hierarchy places prevention ahead of waste management. In a business initiative, recycling should sit alongside reduction and reuse measures, without being presented as a solution for every use of plastic.
 
 ## Sources
 

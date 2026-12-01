@@ -1,0 +1,158 @@
+[
+  {
+    "url": "https://chem.echa.europa.eu/",
+    "status": 403,
+    "finalUrl": "https://chem.echa.europa.eu/",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en",
+    "status": 206,
+    "finalUrl": "https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en",
+    "result": "available"
+  },
+  {
+    "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",
+    "status": 206,
+    "finalUrl": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",
+    "result": "available"
+  },
+  {
+    "url": "https://corsairconnect.com/terms_and_conditions.pdf",
+    "status": 206,
+    "finalUrl": "https://corsairconnect.com/terms_and_conditions.pdf",
+    "result": "available"
+  },
+  {
+    "url": "https://corsairgroup.com/about-us/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/about-us/",
+    "result": "available"
+  },
+  {
+    "url": "https://corsairgroup.com/csr-plastic-credit/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/csr-plastic-credit/",
+    "result": "available"
+  },
+  {
+    "url": "https://corsairgroup.com/pyrolysis/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/pyrolysis/",
+    "result": "available"
+  },
+  {
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en",
+    "status": 206,
+    "finalUrl": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en",
+    "result": "available"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "status": 200,
+    "finalUrl": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "result": "available"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "status": 200,
+    "finalUrl": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "result": "available"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+    "status": 200,
+    "finalUrl": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+    "result": "available"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+    "status": 200,
+    "finalUrl": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+    "result": "available"
+  },
+  {
+    "url": "https://ghgprotocol.org/corporate-value-chain-scope-3-standard",
+    "status": 200,
+    "finalUrl": "https://ghgprotocol.org/corporate-value-chain-scope-3-standard",
+    "result": "available"
+  },
+  {
+    "url": "https://iscc-system.org/certification/all-certificates/download-info/",
+    "status": 200,
+    "finalUrl": "https://iscc-system.org/certification/all-certificates/download-info/",
+    "result": "available"
+  },
+  {
+    "url": "https://iscc-system.org/certification/certification-schemes/iscc-plus/",
+    "status": 200,
+    "finalUrl": "https://iscc-system.org/certification/certification-schemes/iscc-plus/",
+    "result": "available"
+  },
+  {
+    "url": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+    "status": 200,
+    "finalUrl": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+    "result": "available"
+  },
+  {
+    "url": "https://verra.org/programs/plastic-waste-reduction-standard/",
+    "status": 403,
+    "finalUrl": "https://verra.org/programs/plastic-waste-reduction-standard/",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://verra.org/programs/verified-carbon-standard/",
+    "status": 403,
+    "finalUrl": "https://verra.org/programs/verified-carbon-standard/",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://verra.org/verra-launches-new-plastic-standard-to-drive-investment-in-plastic-waste-collection-and-recycling-projects/",
+    "status": 403,
+    "finalUrl": "https://verra.org/verra-launches-new-plastic-standard-to-drive-investment-in-plastic-waste-collection-and-recycling-projects/",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812",
+    "status": 403,
+    "finalUrl": "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/l/2018/12/28/11",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/l/2018/12/28/11",
+    "result": "available"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/l/2022/04/08/7",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/l/2022/04/08/7",
+    "result": "available"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/rd/2022/12/27/1055",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/rd/2022/12/27/1055",
+    "result": "available"
+  },
+  {
+    "url": "https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06",
+    "status": 206,
+    "finalUrl": "https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06",
+    "result": "available"
+  },
+  {
+    "url": "https://www.linkedin.com/in/nuria-gelabert/",
+    "status": 999,
+    "finalUrl": "https://www.linkedin.com/in/nuria-gelabert",
+    "result": "automated-access-restricted"
+  },
+  {
+    "url": "https://www.shell.com/business-customers/chemicals/chemical-recycling-tackling-plastic-waste.html",
+    "status": 206,
+    "finalUrl": "https://www.shell.com/business-customers/chemicals/chemical-recycling-tackling-plastic-waste.html",
+    "result": "available"
+  }
+]

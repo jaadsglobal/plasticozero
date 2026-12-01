@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev --host 127.0.0.1 --port 3137",
-    "build": "node scripts/build-assets.mjs && astro build && node scripts/build-sitemap.mjs && node scripts/check-seo.mjs",
+    "build": "node scripts/build-assets.mjs && astro build && node scripts/build-sitemap.mjs && node scripts/check-seo.mjs && node scripts/check-media-seo.mjs",
     "start": "node scripts/preview.mjs",
     "typecheck": "astro check",
     "verify": "node scripts/verify.mjs",
     "check:seo": "node scripts/check-seo.mjs",
-    "capture:phase1": "node scripts/capture-phase1.mjs"
+    "capture:phase1": "node scripts/capture-phase1.mjs",
+    "check:media-seo": "node scripts/check-media-seo.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

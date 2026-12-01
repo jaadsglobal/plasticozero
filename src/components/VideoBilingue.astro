@@ -1,20 +1,23 @@
 ---
+import {site} from '../config';
+import {processVideo,videoSchema} from '../config/process-video';
 interface Props { lang: 'es' | 'en'; }
 const {lang}=Astro.props;
 const es=lang==='es';
-const src={es:'/video/como-funciona-corsair-es.mp4',en:'/video/como-funciona-corsair-en.mp4'};
-const poster={es:'/video/poster-es.jpg',en:'/video/poster-en.jpg'};
+const video=processVideo[lang];
+const schema=videoSchema(lang,site.origin,import.meta.env.PUBLIC_VIDEO_UPLOAD_DATE);
 ---
 <figure class="vbi" data-default-lang={lang}>
   <div class="vbi__frame">
-    <video class="vbi__video" controls playsinline preload="metadata"
-      src={src[lang]} poster={poster[lang]}
+    <video class="vbi__video" controls playsinline preload="metadata" width="1920" height="1080"
+      src={video.src} poster={video.poster} title={video.title}
       aria-label={es?'Vídeo: cómo funciona el reciclaje de plástico de Corsair':'Video: how Corsair’s plastic recycling works'}>
       {es?'Tu navegador no admite este vídeo.':'Your browser does not support this video.'}
     </video>
   </div>
-  <figcaption class="vbi__caption">{es?'Recreación ilustrativa del proceso.':'Illustrative recreation of the process.'}</figcaption>
+  <figcaption class="vbi__caption">{video.caption}</figcaption>
 </figure>
+<script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
 <style>
 .vbi{width:min(100%,1100px);margin-inline:auto}
 .vbi__frame{position:relative;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(7,26,43,.25);aspect-ratio:16/9}

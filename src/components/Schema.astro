@@ -1,13 +1,13 @@
 ---
+import {BRAND_NAME,brandSchema} from '../config/branding';import {brandLogo} from '../config';
 import {getCopy} from '../i18n';
 import {routes,type Locale,type PageKey} from '../i18n/routes';
 import {site} from '../config/site';
 interface Props {lang:Locale;page:PageKey|'notFound'}
 const {lang,page}=Astro.props;const c=getCopy(lang);let data:unknown=null;
 if(page==='home')data={'@context':'https://schema.org','@graph':[
- {'@type':'WebSite','@id':site.origin+'/#website',url:site.origin+routes.home[lang],name:'Núria Gelabert',inLanguage:lang},
- {'@type':'Person','@id':site.origin+'/#nuria',name:'Núria Gelabert',url:site.origin+routes.home[lang]+'#nuria',...(site.relationship[lang]?{jobTitle:site.relationship[lang]}:{}),sameAs:[site.linkedin]},
- {'@type':'ProfessionalService',name:'Núria Gelabert',url:site.origin+routes.home[lang],areaServed:['ES','EU'],availableLanguage:['es','en'],description:c.home.lead,founder:{'@id':site.origin+'/#nuria'}}
+ ...brandSchema({origin:site.origin,homePath:routes.home[lang],lang,logo:brandLogo.src,linkedin:site.linkedin}),
+ {'@type':'ProfessionalService',name:BRAND_NAME,url:site.origin+routes.home[lang],areaServed:['ES','EU'],availableLanguage:['es','en'],description:c.home.lead,brand:{'@id':site.origin+'/#organization'}}
 ]};
 else if(page==='faq')data={'@context':'https://schema.org','@type':'FAQPage',inLanguage:lang,mainEntity:c.faq.items.map(item=>({'@type':'Question',name:item.q,acceptedAnswer:{'@type':'Answer',text:item.a}}))};
 else if(page!=='thanks'&&page!=='notFound')data={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:c.ui.home,item:site.origin+routes.home[lang]},{'@type':'ListItem',position:2,name:c[page].h1,item:site.origin+routes[page][lang]}]};

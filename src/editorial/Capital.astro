@@ -1,0 +1,47 @@
+---
+import {imageAttrs} from '../config/responsive-images';
+import Chapter from './Chapter.astro';
+import {routes,type Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+const documents=es?[
+ ['Identidad del emisor','Comprueba la denominación social, el país y la entidad que emite la oferta. El nombre comercial del programa no sustituye esa identificación.'],
+ ['Ficha de datos fundamentales de la inversión (KIIS)','Consulta la ficha correspondiente a la campaña concreta, junto con los riesgos y las condiciones que describe.'],
+ ['Condiciones y derechos','Revisa el instrumento, los derechos asociados, los costes y las condiciones de transmisión o salida. No presupongas que podrás recuperar el dinero cuando quieras.'],
+ ['Vigencia y canal de la campaña','Confirma las fechas, los requisitos de acceso y el canal que figura en los documentos oficiales. Un anuncio anterior no acredita por sí solo la disponibilidad actual.']
+]:[
+ ['Issuer identity','Check the legal name, country and entity issuing the offer. The programme’s trading name does not replace that identification.'],
+ ['Key Investment Information Sheet (KIIS)','Read the sheet for the specific campaign, together with the risks and terms it describes.'],
+ ['Terms and rights','Review the instrument, associated rights, costs and transfer or exit conditions. Do not assume you can recover your money whenever you wish.'],
+ ['Campaign validity and channel','Confirm the dates, access requirements and channel identified in the official documents. An earlier announcement does not, on its own, establish current availability.']
+];
+const sources=[
+ ['https://corsairgroup.com/corsair-capital/',es?'Corsair Group · presentación de Corsair Capital':'Corsair Group · Corsair Capital presentation'],
+ ['https://corsairgroup.com/news/corsair-capital-investment-opportunity-is-now-open/',es?'Corsair Group · comunicado del 23 de octubre de 2026':'Corsair Group · announcement dated 23 October 2026'],
+ ['https://www.corsairconnect.com/',es?'Corsair Connect · contexto del crowdfunding':'Corsair Connect · crowdfunding context'],
+ ['https://www.esma.europa.eu/sites/default/files/library/esma35-42-1088_qas_crowdfunding_ecspr.pdf',es?'ESMA · consulta sobre la ficha KIIS (documento de 2023)':'ESMA · KIIS questions (2023 document)']
+];
+---
+<Chapter id="capital-industrial" label={es?'01 — EL CONTEXTO INDUSTRIAL':'01 — THE INDUSTRIAL CONTEXT'} title={es?'Financiación vinculada a la expansión del reciclaje.':'Financing linked to recycling expansion.'}>
+ <div class="capital-overview">
+  <div class="reading-copy"><p>{es?'En su comunicado del 23 de octubre de 2026, Corsair presenta Corsair Capital como una iniciativa de crowdfunding vinculada a la construcción de nuevas instalaciones de reciclaje de plástico y a la ampliación de las existentes.':'In its announcement dated 23 October 2026, Corsair presents Corsair Capital as a crowdfunding initiative linked to building new plastic recycling facilities and expanding existing ones.'}</p><p>{es?'Las fechas, los requisitos y las condiciones se determinan en cada campaña. Antes de valorar una participación, consulta la documentación vigente de la oferta concreta.':'Dates, requirements and terms are determined for each campaign. Before considering participation, read the current documentation for the specific offer.'}</p><a class="arrow-link" href={routes.corsair[lang]}>{es?'Conocer la actividad industrial de Corsair ↗':'Explore Corsair’s industrial activity ↗'}</a></div>
+  <figure class="capital-industrial-image"><img {...imageAttrs('/images/process/clean/reactor-pirolisis.png')}  alt={es?'Ilustración de un reactor industrial de pirólisis':'Illustration of an industrial pyrolysis reactor'} width="1774" height="887" loading="lazy" decoding="async"/><figcaption>{es?'Ilustración de una unidad de pirólisis.':'Illustration of a pyrolysis unit.'}</figcaption></figure>
+ </div>
+</Chapter>
+<Chapter id="capital-y-csr" label={es?'02 — QUÉ LOS DIFERENCIA':'02 — WHAT MAKES THEM DIFFERENT'} title={es?'Corsair Capital y los créditos CSR son cosas distintas.':'Corsair Capital and CSR credits are different.'} dark>
+ <div class="capital-comparison"><article><h3>Corsair Capital</h3><p>{es?'El comunicado corporativo describe una participación accionarial. Los derechos y las condiciones dependen de la entidad emisora y de los documentos de cada oferta.':'The corporate announcement describes equity participation. Rights and terms depend on the issuing entity and the documents for each offer.'}</p></article><article><h3>{es?'Servicio de créditos CSR':'CSR credit service'}</h3><p>{es?'Los CSR documentan un servicio de retirada y reciclaje de plástico. Recibir créditos CSR no equivale a ser accionista ni concede la propiedad de instalaciones o del aceite producido.':'CSR credits document a plastic removal and recycling service. Receiving CSR credits does not make you a shareholder or grant ownership of facilities or the oil produced.'}</p><a class="arrow-link" href={routes.credits[lang]}>{es?'Entender qué representa un crédito CSR ↗':'Understand what a CSR credit represents ↗'}</a></article></div>
+</Chapter>
+<Chapter id="documentos-capital" label={es?'03 — DOCUMENTACIÓN PARA COMPRENDER':'03 — DOCUMENTS TO UNDERSTAND'} title={es?'Qué información conviene revisar.':'Which information to review.'}>
+ <ol class="capital-document-list">{documents.map(([title,body],i)=><li><span class="card-index">0{i+1}</span><div><h3>{title}</h3><p>{body}</p></div></li>)}</ol>
+</Chapter>
+<div class="capital-source-band"><Chapter id="fuentes-capital" label={es?'04 — FUENTES OFICIALES':'04 — OFFICIAL SOURCES'} title={es?'Consultar la información en su origen.':'Consult the original information.'}>
+ <p class="capital-source-context">{es?'Las publicaciones consultadas mencionan entidades diferentes: Corsair Connect se refiere a Corsair Capital Holding N.V. y el comunicado de octubre de 2026 a Corsair Capital CY PLC. Confirma la entidad emisora en la documentación vigente de la campaña.':'The publications consulted name different entities: Corsair Connect refers to Corsair Capital Holding N.V., while the October 2026 announcement refers to Corsair Capital CY PLC. Confirm the issuing entity in the current campaign documentation.'}</p>
+ <nav class="sources" aria-label={es?'Fuentes sobre Corsair Capital':'Sources about Corsair Capital'}>{sources.map(([href,label])=><a href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>)}</nav><p class="capital-source-date">{es?'Fuentes consultadas el 23 de noviembre de 2026.':'Sources consulted on 23 November 2026.'}</p>
+</Chapter></div>
+<style>
+.capital-overview{display:grid;grid-template-columns:1.2fr 1fr;gap:64px;align-items:center}.capital-industrial-image{margin:0}.capital-industrial-image img{display:block;width:100%;height:auto}.capital-industrial-image figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:16px;text-align:center}
+.capital-comparison{display:grid;grid-template-columns:1fr 1fr;gap:48px}.capital-comparison article{border-top:1px solid color-mix(in srgb,var(--white) 30%,transparent);padding-top:28px}.capital-comparison p{font-size:17px;line-height:1.8}.capital-comparison .arrow-link{margin-top:20px}
+.capital-document-list{list-style:none;padding:0;margin:0}.capital-document-list li{display:grid;grid-template-columns:44px 1fr;gap:24px;padding:26px 0;border-top:1px solid var(--line)}.capital-document-list h3{font-size:26px;margin-bottom:12px}.capital-document-list p{font-size:17px;line-height:1.8}.capital-document-list .card-index{padding-top:6px}
+.capital-source-band{background:var(--sand)}.capital-source-context{font-size:15px;line-height:1.8;max-width:85ch}.capital-source-date{font-size:12px;color:var(--muted);margin-top:20px}
+@media(max-width:850px){.capital-overview,.capital-comparison{grid-template-columns:1fr;gap:32px}.capital-industrial-image{max-width:520px;margin-inline:auto}}
+@media(max-width:600px){.capital-document-list li{grid-template-columns:28px 1fr;gap:16px}.capital-document-list h3{font-size:24px}.capital-document-list p,.capital-comparison p{font-size:16px}}
+</style>

@@ -1,0 +1,994 @@
+[
+  {
+    "page": "connect",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      }
+    ]
+  },
+  {
+    "page": "connect",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      }
+    ]
+  },
+  {
+    "page": "home",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "page": "home",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "page": "capital",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 4
+      }
+    ]
+  },
+  {
+    "page": "capital",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 4
+      }
+    ]
+  },
+  {
+    "page": "corsair",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "page": "corsair",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "page": "credits",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "video-caption",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "credits",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "video-caption",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "businesses",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "businesses",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "individuals",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "aria-prohibited-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 72
+      }
+    ]
+  },
+  {
+    "page": "individuals",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "aria-prohibited-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 72
+      }
+    ]
+  },
+  {
+    "page": "documentation",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "documentation",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "community",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "community",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "news",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "page": "news",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "page": "article",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "thanks",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "thanks",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "legal",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "legal",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "privacy",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "privacy",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "cookies",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "cookies",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "article_industry",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_industry",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_traceability",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_traceability",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_checklist",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_checklist",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_businesses",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_businesses",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_claims",
+    "lang": "es",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_claims",
+    "lang": "en",
+    "width": 390,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "connect",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      }
+    ]
+  },
+  {
+    "page": "connect",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      }
+    ]
+  },
+  {
+    "page": "home",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "page": "home",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 9
+      }
+    ]
+  },
+  {
+    "page": "capital",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 4
+      }
+    ]
+  },
+  {
+    "page": "capital",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 4
+      }
+    ]
+  },
+  {
+    "page": "corsair",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "page": "corsair",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "page": "credits",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "video-caption",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "credits",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 5
+      },
+      {
+        "id": "video-caption",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "businesses",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "businesses",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "individuals",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "aria-prohibited-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 51
+      }
+    ]
+  },
+  {
+    "page": "individuals",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "aria-prohibited-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 51
+      }
+    ]
+  },
+  {
+    "page": "documentation",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "documentation",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "page": "community",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "community",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "news",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "page": "news",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 7
+      }
+    ]
+  },
+  {
+    "page": "article",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "thanks",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "thanks",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "legal",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "legal",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "privacy",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "privacy",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "cookies",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "cookies",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "page": "article_industry",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_industry",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_traceability",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_traceability",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_checklist",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_checklist",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_businesses",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_businesses",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_claims",
+    "lang": "es",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "page": "article_claims",
+    "lang": "en",
+    "width": 1440,
+    "violations": [],
+    "manualChecks": [
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,1044 @@
+{
+  "/images/brand/corsair-capital/corsair-capital.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-112-e9011abfd5.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-224-e9011abfd5.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-480-e9011abfd5.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-640-e9011abfd5.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-960-e9011abfd5.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/corsair-connect/corsair-connect.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--corsair-connect--corsair-connect-112-dbce9ba7b3.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--corsair-connect--corsair-connect-224-dbce9ba7b3.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--corsair-connect--corsair-connect-480-dbce9ba7b3.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--corsair-connect--corsair-connect-640-dbce9ba7b3.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--corsair-connect--corsair-connect-960-dbce9ba7b3.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr--badge-112-cfee52d2a0.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr--badge-224-cfee52d2a0.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr--badge-480-cfee52d2a0.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr--badge-640-cfee52d2a0.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr--badge-960-cfee52d2a0.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr21/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr21--badge-small-112-04ba3d71e2.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr21/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr21--badge-112-13ab63ef5b.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr21--badge-224-13ab63ef5b.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr21--badge-480-13ab63ef5b.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr21--badge-640-13ab63ef5b.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr21--badge-960-13ab63ef5b.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr22/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr22--badge-small-112-bf7d6e1715.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr22/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr22--badge-112-9b609cad25.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr22--badge-224-9b609cad25.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr22--badge-480-9b609cad25.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr22--badge-640-9b609cad25.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr22--badge-960-9b609cad25.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr23/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr23--badge-small-112-4668c432fd.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr23/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr23--badge-112-d3903cf865.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr23--badge-224-d3903cf865.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr23--badge-480-d3903cf865.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr23--badge-640-d3903cf865.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr23--badge-960-d3903cf865.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr24/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr24/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr24--badge-112-2b486c7637.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr24--badge-224-2b486c7637.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr24--badge-480-2b486c7637.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr24--badge-640-2b486c7637.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr24--badge-960-2b486c7637.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr25/badge-small.webp": {
+    "width": 112,
+    "height": 112,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+        "width": 112
+      }
+    ]
+  },
+  "/images/brand/csr25/badge.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr25--badge-112-ec00a5b3ec.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr25--badge-224-ec00a5b3ec.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr25--badge-480-ec00a5b3ec.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr25--badge-640-ec00a5b3ec.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr25--badge-960-ec00a5b3ec.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr26-transparent.png": {
+    "width": 1254,
+    "height": 1254,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr26-transparent-224-5d4ca8a99d.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr26-transparent-480-5d4ca8a99d.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr26-transparent-640-5d4ca8a99d.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr26-transparent-960-5d4ca8a99d.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/csr27/csr27.png": {
+    "width": 1305,
+    "height": 1205,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--csr27--csr27-112-773eedc59a.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--csr27--csr27-224-773eedc59a.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--csr27--csr27-480-773eedc59a.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--csr27--csr27-960-773eedc59a.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero-original-web.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-original-web-112-3315159be9.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-original-web-224-3315159be9.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-original-web-480-3315159be9.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-original-web-640-3315159be9.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-original-web-960-3315159be9.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero-principal.png": {
+    "width": 1200,
+    "height": 239,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-112-fcd602c1d3.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-224-fcd602c1d3.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-480-fcd602c1d3.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-640-fcd602c1d3.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-960-fcd602c1d3.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero-sin-fondo.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-sin-fondo-112-6ab87d86a8.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-sin-fondo-224-6ab87d86a8.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-sin-fondo-480-6ab87d86a8.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-sin-fondo-640-6ab87d86a8.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-sin-fondo-960-6ab87d86a8.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero-tilde-sin-fondo.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-tilde-sin-fondo-112-e92b99988a.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-tilde-sin-fondo-224-e92b99988a.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-tilde-sin-fondo-480-e92b99988a.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-tilde-sin-fondo-640-e92b99988a.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-tilde-sin-fondo-960-e92b99988a.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero-v2.png": {
+    "width": 1999,
+    "height": 786,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-112-b3f22ed5d9.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-224-b3f22ed5d9.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-480-b3f22ed5d9.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-640-b3f22ed5d9.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-960-b3f22ed5d9.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/brand/plasticozero/logo-plasticozero.png": {
+    "width": 1999,
+    "height": 786,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-112-d2246caae0.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-224-d2246caae0.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-480-d2246caae0.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-640-d2246caae0.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--plasticozero--logo-plasticozero-960-d2246caae0.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/certificates/csr26/certificado-csr26.png": {
+    "width": 1490,
+    "height": 1055,
+    "variants": [
+      {
+        "src": "/images/optimized/certificates--csr26--certificado-csr26-320-138a61bc01.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/certificates--csr26--certificado-csr26-640-138a61bc01.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/certificates--csr26--certificado-csr26-960-138a61bc01.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/certificates--csr26--certificado-csr26-1280-138a61bc01.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/certificates--csr26--certificado-csr26-1490-138a61bc01.webp",
+        "width": 1490
+      }
+    ]
+  },
+  "/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png": {
+    "width": 1492,
+    "height": 1054,
+    "variants": [
+      {
+        "src": "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-320-c685593fcb.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-640-c685593fcb.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-960-c685593fcb.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1280-c685593fcb.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1492-c685593fcb.webp",
+        "width": 1492
+      }
+    ]
+  },
+  "/images/company/bangkok/instalacion-pirolisis-bangkok-tailandia.png": {
+    "width": 1737,
+    "height": 906,
+    "variants": [
+      {
+        "src": "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-320-62fceb3ac1.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-640-62fceb3ac1.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-960-62fceb3ac1.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-1280-62fceb3ac1.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-1600-62fceb3ac1.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/company/jamsa-finlandia/instalacion-industrial-jamsa-finlandia.png": {
+    "width": 1738,
+    "height": 905,
+    "variants": [
+      {
+        "src": "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-320-dcf6a07675.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-640-dcf6a07675.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-960-dcf6a07675.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-1280-dcf6a07675.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-1600-dcf6a07675.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/company/reactor/reactor-industrial-reciclaje-plastico.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-320-f4c6a25602.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-640-f4c6a25602.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-960-f4c6a25602.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-1280-f4c6a25602.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-1600-f4c6a25602.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/company/shell/acuerdo-suministro-corsair-shell.png": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-320-aab8666789.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-640-aab8666789.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-960-aab8666789.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-1280-aab8666789.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-1536-aab8666789.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/hero-csr26-trial.webp": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/hero-csr26-trial-320-a43f5cffa4.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/hero-csr26-trial-640-a43f5cffa4.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/hero-csr26-trial-960-a43f5cffa4.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/hero-csr26-trial-1280-a43f5cffa4.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/hero-csr26-trial-1600-a43f5cffa4.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/individuals/propuesta-trabajo-documentacion-en.jpg": {
+    "width": 1600,
+    "height": 1400,
+    "variants": [
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-en-320-056a978e6d.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-en-640-056a978e6d.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-en-960-056a978e6d.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-en-1280-056a978e6d.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-en-1600-056a978e6d.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/individuals/propuesta-trabajo-documentacion-es.jpg": {
+    "width": 1600,
+    "height": 1400,
+    "variants": [
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-es-320-e78fdad8ff.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-es-640-e78fdad8ff.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-es-960-e78fdad8ff.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-es-1280-e78fdad8ff.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/individuals--propuesta-trabajo-documentacion-es-1600-e78fdad8ff.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/linkedin-original.png": {
+    "width": 635,
+    "height": 540,
+    "variants": [
+      {
+        "src": "/images/optimized/linkedin-original-320-f678bd5274.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/linkedin-original-635-f678bd5274.webp",
+        "width": 635
+      }
+    ]
+  },
+  "/images/nuria-cutout.webp": {
+    "width": 1000,
+    "height": 1053,
+    "variants": [
+      {
+        "src": "/images/optimized/nuria-cutout-320-fe05e50ee3.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/nuria-cutout-640-fe05e50ee3.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/nuria-cutout-960-fe05e50ee3.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/nuria-cutout-1000-fe05e50ee3.webp",
+        "width": 1000
+      }
+    ]
+  },
+  "/images/nuria-portrait.webp": {
+    "width": 640,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/optimized/nuria-portrait-320-9b1df55b03.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/nuria-portrait-640-9b1df55b03.webp",
+        "width": 640
+      }
+    ]
+  },
+  "/images/ocean.webp": {
+    "width": 1600,
+    "height": 1066,
+    "variants": [
+      {
+        "src": "/images/optimized/ocean-320-b7842f4547.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/ocean-640-b7842f4547.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/ocean-960-b7842f4547.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/ocean-1280-b7842f4547.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/ocean-1600-b7842f4547.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/plastic.webp": {
+    "width": 1000,
+    "height": 667,
+    "variants": [
+      {
+        "src": "/images/optimized/plastic-320-b3e18e0a18.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/plastic-640-b3e18e0a18.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/plastic-960-b3e18e0a18.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/plastic-1000-b3e18e0a18.webp",
+        "width": 1000
+      }
+    ]
+  },
+  "/images/process/clean/aceite-pirolisis.png": {
+    "width": 1374,
+    "height": 1145,
+    "variants": [
+      {
+        "src": "/images/optimized/process--clean--aceite-pirolisis-320-41cdc7fa43.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--clean--aceite-pirolisis-960-41cdc7fa43.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--clean--aceite-pirolisis-1280-41cdc7fa43.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--clean--aceite-pirolisis-1374-41cdc7fa43.webp",
+        "width": 1374
+      }
+    ]
+  },
+  "/images/process/clean/plastico-recogido.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/process--clean--plastico-recogido-320-3914af4cee.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--clean--plastico-recogido-640-3914af4cee.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--clean--plastico-recogido-960-3914af4cee.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--clean--plastico-recogido-1280-3914af4cee.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--clean--plastico-recogido-1600-3914af4cee.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/process/clean/reactor-pirolisis.png": {
+    "width": 1774,
+    "height": 887,
+    "variants": [
+      {
+        "src": "/images/optimized/process--clean--reactor-pirolisis-320-121fa55a00.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--clean--reactor-pirolisis-960-121fa55a00.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--clean--reactor-pirolisis-1280-121fa55a00.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--clean--reactor-pirolisis-1600-121fa55a00.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/process/plastic/image_plastico.png": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/images/optimized/process--plastic--image_plastico-320-3c6744a8c1.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--plastic--image_plastico-640-3c6744a8c1.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--plastic--image_plastico-960-3c6744a8c1.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--plastic--image_plastico-1280-3c6744a8c1.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--plastic--image_plastico-1536-3c6744a8c1.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/process/plastic/plastico-bala-sin-fondo.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/process--plastic--plastico-bala-sin-fondo-320-308d9ce48a.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--plastic--plastico-bala-sin-fondo-960-308d9ce48a.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--plastic--plastico-bala-sin-fondo-1280-308d9ce48a.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--plastic--plastico-bala-sin-fondo-1600-308d9ce48a.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/process/plastico-pirolisis-aceite-en.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-en-320-cce28bd482.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-en-640-cce28bd482.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-en-960-cce28bd482.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-en-1280-cce28bd482.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-en-1600-cce28bd482.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/process/plastico-pirolisis-aceite-es.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-es-320-8d7c3f20b8.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-es-640-8d7c3f20b8.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-es-960-8d7c3f20b8.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-es-1280-8d7c3f20b8.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--plastico-pirolisis-aceite-es-1600-8d7c3f20b8.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/process/reactor/image_reactor.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/process--reactor--image_reactor-320-cdea4d67bb.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/process--reactor--image_reactor-640-cdea4d67bb.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/process--reactor--image_reactor-960-cdea4d67bb.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/process--reactor--image_reactor-1280-cdea4d67bb.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/process--reactor--image_reactor-1600-cdea4d67bb.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/waves.webp": {
+    "width": 1600,
+    "height": 2397,
+    "variants": [
+      {
+        "src": "/images/optimized/waves-320-470852d83a.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/waves-640-470852d83a.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/waves-960-470852d83a.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/waves-1280-470852d83a.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/waves-1600-470852d83a.webp",
+        "width": 1600
+      }
+    ]
+  }
+}

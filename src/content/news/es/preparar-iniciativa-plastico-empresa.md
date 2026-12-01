@@ -26,7 +26,7 @@ Añade una columna de preguntas. Una cifra desconocida no debe transformarse en 
 
 ## Distingue la iniciativa voluntaria de tus obligaciones
 
-La información de Verra presenta los créditos de plástico como una herramienta complementaria dentro de objetivos empresariales sobre materiales. Para preparar tu iniciativa, nuestra recomendación es mantener una lista separada de las obligaciones que debe revisar tu asesor y de la acción voluntaria que estudias.
+La información de Verra presenta los créditos de plástico como una herramienta complementaria dentro de objetivos empresariales sobre materiales. Separa las obligaciones que debe revisar tu asesor de la acción voluntaria que estás valorando.
 
 La jerarquía europea de residuos da prioridad a prevenir residuos. Por eso la ficha del proyecto puede incluir qué decisiones de reducción o reutilización está considerando la empresa, además del servicio de recogida o reciclaje que quiere conocer. Así el contexto resulta más claro.
 

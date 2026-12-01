@@ -1,0 +1,46 @@
+[
+  {
+    "lang": "es",
+    "width": 390,
+    "faq": 8,
+    "schemaMatchesFaq": true,
+    "contactFallback": true,
+    "linksPerNewsCard": 1,
+    "certificateLinks": 1,
+    "breadcrumbShortened": true,
+    "collaborationsFocus": "CSR"
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "faq": 8,
+    "schemaMatchesFaq": true,
+    "contactFallback": true,
+    "linksPerNewsCard": 1,
+    "certificateLinks": 1,
+    "breadcrumbShortened": true,
+    "collaborationsFocus": "CSR"
+  },
+  {
+    "lang": "es",
+    "width": 1440,
+    "faq": 8,
+    "schemaMatchesFaq": true,
+    "contactFallback": true,
+    "linksPerNewsCard": 1,
+    "certificateLinks": 1,
+    "breadcrumbShortened": true,
+    "collaborationsFocus": "CSR"
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "faq": 8,
+    "schemaMatchesFaq": true,
+    "contactFallback": true,
+    "linksPerNewsCard": 1,
+    "certificateLinks": 1,
+    "breadcrumbShortened": true,
+    "collaborationsFocus": "CSR"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "thanks": [
+    {
+      "lang": "es",
+      "url": "/gracias",
+      "noindex": true,
+      "noSitemap": true,
+      "personalisation": true,
+      "noPersonalDataInNewUrl": true,
+      "backwardCompatibleOldLinks": true,
+      "failedRequestsStayOnForm": true,
+      "mockOnly": true
+    },
+    {
+      "lang": "en",
+      "url": "/en/thank-you",
+      "noindex": true,
+      "noSitemap": true,
+      "personalisation": true,
+      "noPersonalDataInNewUrl": true,
+      "backwardCompatibleOldLinks": true,
+      "failedRequestsStayOnForm": true,
+      "mockOnly": true
+    }
+  ],
+  "form": "mock only; real endpoint not configured",
+  "consent": [
+    "No GTM before consent; reject keeps optional technologies disabled; analytics-only selection respected. GTM response mocked."
+  ],
+  "mediaAssets": 89,
+  "metadata": {
+    "uniqueTitles": 40,
+    "uniqueDescriptions": 40,
+    "initialHtml": true
+  },
+  "keyboardMenu": true,
+  "languageNavigation": true,
+  "formWithoutJsSafe": true,
+  "configuredEndpointInitialises": true
+}

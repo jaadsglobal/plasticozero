@@ -1,0 +1,33 @@
+{
+  "pages": 40,
+  "imageOccurrences": 130,
+  "uniqueImages": [
+    "/images/brand/plasticozero/editorial/logo-plasticozero-editorial-blanco.svg",
+    "/images/nuria-cutout.webp",
+    "/images/ocean.webp",
+    "/images/optimized/brand--corsair-capital--corsair-capital-640-e9011abfd5.webp",
+    "/images/optimized/brand--corsair-connect--corsair-connect-640-dbce9ba7b3.webp",
+    "/images/optimized/brand--csr--badge-640-cfee52d2a0.webp",
+    "/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+    "/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+    "/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+    "/images/optimized/brand--csr26-transparent-640-5d4ca8a99d.webp",
+    "/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+    "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-640-c685593fcb.webp",
+    "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-640-62fceb3ac1.webp",
+    "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-640-dcf6a07675.webp",
+    "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-640-f4c6a25602.webp",
+    "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-640-aab8666789.webp",
+    "/images/optimized/individuals--propuesta-trabajo-documentacion-en-640-056a978e6d.webp",
+    "/images/optimized/individuals--propuesta-trabajo-documentacion-es-640-e78fdad8ff.webp",
+    "/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp",
+    "/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp",
+    "/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+    "/images/optimized/process--reactor--image_reactor-640-cdea4d67bb.webp"
+  ],
+  "videoPages": [
+    "/creditos-de-plastico",
+    "/en/plastic-credits"
+  ],
+  "publicationDatePending": true
+}

@@ -16,7 +16,7 @@ An environmental claim should make clear which activity took place, who it conce
 
 Directive (EU) 2024/825 amends consumer-protection rules. Among other matters, it strengthens treatment of generic environmental claims and statements extending a limited benefit to an entire business or product. Article 4 sets 27 September 2026 as the date for applying national measures.
 
-The European Commission provides information and questions and answers about this framework. A specific communication also requires checking applicable national rules; this article suggests editorial preparation rather than determining whether a campaign complies.
+A specific claim also requires checking the applicable national rules and the scope and intended use of the message.
 
 ## A method for reviewing your sentence
 
@@ -32,7 +32,7 @@ Once the data is available, ask the person reviewing the communication to check 
 
 ## The role of a CSR contribution
 
-Our recommendation is to describe the contribution through its scope and documents, without turning it into a conclusion about an entire product. A certificate does not itself authorise a “plastic neutral” claim. Voluntary action should remain distinct from the business’s statutory obligations and its own reduction measures.
+Describe the contribution through its scope and documents, without turning it into a conclusion about an entire product. A certificate does not itself authorise a “plastic neutral” claim. Voluntary action should remain distinct from the business’s statutory obligations and its own reduction measures.
 
 ## A shared review
 

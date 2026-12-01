@@ -10,10 +10,29 @@ const reveal=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.
 if(!paused)document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(el=>{el.classList.add('reveal-ready');reveal.observe(el)});
 document.querySelector('[data-back-top]')?.addEventListener('click',event=>{event.preventDefault();window.scrollTo({top:0,behavior:paused?'instant':'smooth'})});
 const reactor=document.querySelector('[data-reactor]');
-if(reactor){const steps=Array.from(reactor.querySelectorAll<HTMLElement>('[data-reactor-step]'));function activate(index:string){reactor!.querySelectorAll('[data-reactor-point]').forEach(point=>point.classList.toggle('active',point.getAttribute('data-reactor-point')===index));reactor!.querySelectorAll('[data-reactor-button]').forEach(button=>button.setAttribute('aria-pressed',String(button.getAttribute('data-reactor-button')===index)));steps.forEach(step=>step.classList.toggle('active',step.dataset.reactorStep===index));reactor!.setAttribute('data-active-step',index)}activate('0');
-const observer=new IntersectionObserver(entries=>{const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio);if(visible.length)activate((visible[0].target as HTMLElement).dataset.reactorStep!)},{rootMargin:'-20% 0px -45% 0px',threshold:[0,.3,.6]});if(!reactor.hasAttribute('data-reactor-compact'))steps.forEach(step=>observer.observe(step));reactor.querySelectorAll<HTMLButtonElement>('[data-reactor-button]').forEach(button=>button.addEventListener('click',()=>{const index=button.dataset.reactorButton!;activate(index);document.getElementById('reactor-step-'+index)?.scrollIntoView({block:'center',behavior:paused?'instant':'smooth'})}));}
-const form=document.querySelector<HTMLFormElement>('[data-contact-form]');
-if(form){function inquiry(){const type=(form!.querySelector('[name=type]:checked') as HTMLInputElement|null)?.value||'individual';for(const name of ['company','role']){const input=form!.elements.namedItem(name) as HTMLInputElement;input.required=type!=='individual';input.setCustomValidity('');const optional=input.closest('label')?.querySelector('[data-optional]');if(optional)optional.textContent=type==='individual'?(document.documentElement.lang==='es'?' (opcional)':' (optional)'):''}}form.querySelectorAll('[name=type]').forEach(input=>input.addEventListener('change',inquiry));inquiry()}
+if(reactor){
+ const steps=Array.from(reactor.querySelectorAll<HTMLElement>('[data-reactor-step]'));
+ let active=0;let visible=false;let hovered=false;let focused=false;let timer:ReturnType<typeof setInterval>|undefined;
+ function activate(index:number){
+  active=index;
+  reactor!.querySelectorAll('[data-reactor-point]').forEach(point=>point.classList.toggle('active',Number(point.getAttribute('data-reactor-point'))===index));
+  reactor!.querySelectorAll('[data-reactor-button]').forEach(button=>button.setAttribute('aria-pressed',String(Number(button.getAttribute('data-reactor-button'))===index)));
+  steps.forEach((step,i)=>{const selected=i===index;step.classList.toggle('active',selected);if(selected)step.setAttribute('aria-current','step');else step.removeAttribute('aria-current');const title=step.querySelector<HTMLButtonElement>('.reactor-phase-title');title?.setAttribute('aria-expanded',String(selected));const toggle=title?.querySelector('.reactor-phase-toggle');if(toggle)toggle.textContent=selected?'−':'+';const description=step.querySelector<HTMLElement>('[data-reactor-description]');if(description)description.hidden=!selected});
+  reactor!.setAttribute('data-active-step',String(index));
+ }
+ function stop(){if(timer!==undefined){clearInterval(timer);timer=undefined}}
+ function sync(){stop();if(visible&&!paused&&!hovered&&!focused&&!document.hidden&&steps.length>1)timer=setInterval(()=>activate((active+1)%steps.length),6000)}
+ activate(0);
+ const observer=new IntersectionObserver(entries=>{visible=entries.some(entry=>entry.isIntersecting);sync()},{threshold:.1});observer.observe(reactor);
+ reactor.querySelectorAll<HTMLButtonElement>('[data-reactor-button]').forEach(button=>button.addEventListener('click',()=>{activate(Number(button.dataset.reactorButton));sync()}));
+ reactor.addEventListener('pointerenter',event=>{if((event as PointerEvent).pointerType==='mouse'){hovered=true;sync()}});
+ reactor.addEventListener('pointerleave',()=>{hovered=false;sync()});
+ reactor.addEventListener('focusin',()=>{focused=true;sync()});
+ reactor.addEventListener('focusout',()=>{queueMicrotask(()=>{focused=reactor!.contains(document.activeElement);sync()})});
+ document.addEventListener('visibilitychange',sync);window.addEventListener('ng-motion',sync);
+ const details=reactor.closest('details');details?.addEventListener('toggle',()=>{if(!details.open){visible=false;stop()}});
+ window.addEventListener('pagehide',()=>{stop();observer.disconnect();document.removeEventListener('visibilitychange',sync);window.removeEventListener('ng-motion',sync)},{once:true});
+}
 const filters=document.querySelectorAll<HTMLButtonElement>('[data-news-filter]');filters.forEach(button=>button.addEventListener('click',()=>{filters.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));let count=0;document.querySelectorAll<HTMLElement>('[data-news-tag]').forEach(card=>{card.hidden=button.dataset.newsFilter!=='all'&&button.dataset.newsFilter!==card.dataset.newsTag;if(!card.hidden)count++});const empty=document.querySelector<HTMLElement>('[data-news-empty]');if(empty)empty.hidden=count>0}));
 const globe=document.querySelector<HTMLElement>('[data-globe]');
 if(globe){const canvas=globe.querySelector<HTMLCanvasElement>('canvas')!;const fallback=globe.querySelector<SVGElement>('[data-globe-fallback]')!;const status=globe.querySelector<HTMLElement>('[data-globe-status]')!;

@@ -1,0 +1,38 @@
+[
+  {
+    "lang": "es",
+    "width": 1600,
+    "loaded": true,
+    "caption": true,
+    "noOverflow": true,
+    "height": 1400,
+    "rendered": 1.1428571428571428
+  },
+  {
+    "lang": "en",
+    "width": 1600,
+    "loaded": true,
+    "caption": true,
+    "noOverflow": true,
+    "height": 1400,
+    "rendered": 1.1428571428571428
+  },
+  {
+    "lang": "es",
+    "width": 1600,
+    "loaded": true,
+    "caption": true,
+    "noOverflow": true,
+    "height": 1400,
+    "rendered": 1.142877202836481
+  },
+  {
+    "lang": "en",
+    "width": 1600,
+    "loaded": true,
+    "caption": true,
+    "noOverflow": true,
+    "height": 1400,
+    "rendered": 1.142877202836481
+  }
+]

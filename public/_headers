@@ -4,7 +4,7 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Content-Security-Policy: object-src 'none'; base-uri 'self'; form-action 'self'
 
-/_next/static/*
+/_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
 /index.md
@@ -15,4 +15,13 @@
   Content-Type: text/plain; charset=utf-8
 
 /gracias/*
+  X-Robots-Tag: noindex, nofollow
+
+/images/optimized/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/gracias
+  X-Robots-Tag: noindex, nofollow
+
+/en/thank-you
   X-Robots-Tag: noindex, nofollow

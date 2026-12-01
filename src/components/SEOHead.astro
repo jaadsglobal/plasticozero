@@ -1,4 +1,6 @@
 ---
+import {BRAND_NAME,brandTitle} from '../config/branding';
+import SiteIcons from './SiteIcons.astro';
 import {routes,type Locale,type PageKey} from '../i18n/routes';
 import {site} from '../config/site';
 import {getCopy} from '../i18n';
@@ -6,7 +8,8 @@ interface Props {lang:Locale;page:PageKey|'notFound';}
 const {lang,page}=Astro.props;
 const c=getCopy(lang);
 const noindex=page==='thanks'||page==='notFound';
-const seo=page==='notFound'?{title:c.ui.notFound+' | Núria Gelabert',description:c.ui.notFoundBody}:c[page].seo;
+const rawSeo=page==='notFound'?{title:c.ui.notFound+' | Núria Gelabert',description:c.ui.notFoundBody}:c[page].seo;
+const seo={...rawSeo,title:brandTitle(rawSeo.title,lang,page==='home')};
 const path=page==='notFound'?'/404':routes[page][lang];
 const url=site.origin+path;
 const og=`${site.origin}/og/og-${lang}.jpg`;
@@ -18,12 +21,12 @@ const og=`${site.origin}/og/og-${lang}.jpg`;
 {!noindex&&<><link rel="alternate" hreflang="es" href={site.origin+routes[page].es} /><link rel="alternate" hreflang="en" href={site.origin+routes[page].en} /><link rel="alternate" hreflang="x-default" href={site.origin+routes[page].es} /></>}
 {noindex&&<meta name="robots" content="noindex, nofollow" />}
 <meta property="og:type" content="website" /><meta property="og:url" content={url} />
-<meta property="og:title" content={seo.title} /><meta property="og:description" content={seo.description} />
+<meta property="og:site_name" content={BRAND_NAME} /><meta property="og:title" content={seo.title} /><meta property="og:description" content={seo.description} />
 <meta property="og:image" content={og} /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="627" />
 <meta property="og:image:alt" content={page==='home'?c.home.h1:seo.title} />
 <meta property="og:locale" content={lang==='es'?'es_ES':'en_US'} /><meta property="og:locale:alternate" content={lang==='es'?'en_US':'es_ES'} />
-<meta name="twitter:card" content="summary_large_image" /><meta name="theme-color" content="#071D36" />
-<link rel="icon" type="image/svg+xml" href="/icon.svg" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={seo.title} /><meta name="twitter:description" content={seo.description} /><meta name="theme-color" content="#203E58" />
+<SiteIcons/>
 <script is:inline>
 window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};
 window.gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',functionality_storage:'denied',personalization_storage:'denied',security_storage:'denied'});

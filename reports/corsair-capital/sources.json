@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-11-23",
+  "sources": [
+    {
+      "url": "https://corsairgroup.com/corsair-capital/",
+      "role": "Presentación corporativa; no confirma una campaña actualmente abierta"
+    },
+    {
+      "url": "https://corsairgroup.com/news/corsair-capital-investment-opportunity-is-now-open/",
+      "date": "2026-10-23",
+      "role": "Comunicado sobre financiación de instalaciones y participación accionarial; menciona Corsair Capital CY PLC"
+    },
+    {
+      "url": "https://www.corsairconnect.com/",
+      "role": "Contexto corporativo; menciona Corsair Capital Holding N.V., por lo que no se identifica un emisor único sin documentos vigentes"
+    },
+    {
+      "url": "https://www.esma.europa.eu/sites/default/files/library/esma35-42-1088_qas_crowdfunding_ecspr.pdf",
+      "date": "2023-12-31",
+      "role": "Referencia archivada sobre KIIS, identificada como documento de 2023; no se utiliza para acreditar autorización ni estado actual de la campaña"
+    }
+  ],
+  "scope": "Información general; sin solicitudes de inversión ni rentabilidades. Contacto mediante el formulario principal."
+}

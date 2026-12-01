@@ -1,0 +1,7 @@
+{
+  "tool": "image_gen",
+  "source": "Composición aportada por el usuario en la conversación",
+  "es": "Quitar el fondo gris exterior; conservar las tres fotografías, los marcos y las etiquetas Plástico recogido, Pirólisis y Aceite de pirólisis. Fondo transparente.",
+  "en": "Misma composición transparente con etiquetas Collected plastic, Pyrolysis y Pyrolysis oil.",
+  "display": "Recorte de bordes en CSS para eliminar los restos exteriores."
+}

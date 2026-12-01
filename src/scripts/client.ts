@@ -1,4 +1,6 @@
 export {};
+import './language-navigation';
+import './preserve-acronyms';
 const body=document.body;
 const lang=body.dataset.lang==='en'?'en':'es';
 const store={get:(key:string)=>{try{return sessionStorage.getItem(key)}catch{return null}},set:(key:string,value:string)=>{try{sessionStorage.setItem(key,value)}catch{}}};
@@ -20,9 +22,14 @@ window.addEventListener('resize',fitPageMenu);
 nav?.addEventListener('click',event=>{const link=(event.target as Element).closest<HTMLAnchorElement>('a');if(!link)return;closePageMenu();if(link.hasAttribute('data-section-link')){const target=document.getElementById(link.hash.slice(1));if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true})}}});
 document.addEventListener('click',event=>{if(nav&&!nav.hidden&&!nav.contains(event.target as Node)&&!menu?.contains(event.target as Node))closePageMenu()});
 document.addEventListener('click',event=>{const link=(event.target as Element).closest<HTMLAnchorElement>('a[data-section-link]');if(!link)return;link.closest('details.section-navigation-details')?.removeAttribute('open');const target=document.getElementById(link.hash.slice(1));if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true})}});
+document.querySelectorAll<HTMLAnchorElement>('[data-contact-interest]').forEach(link=>link.addEventListener('click',()=>{if(link.dataset.contactInterest)store.set('ng-contact-interest',link.dataset.contactInterest)}));
 // Preserve attribution in session storage, not in canonical or internal URLs.
 const form=document.querySelector<HTMLFormElement>('[data-contact-form]');
 if(form){
+ const interest=form.querySelector<HTMLSelectElement>('[data-inquiry-interest]');const capitalNote=form.querySelector<HTMLElement>('[data-capital-information]');
+ function updateInterestNote(){if(!interest||!capitalNote)return;const informational=interest.value==='corsair-capital-info';capitalNote.hidden=!informational;if(informational)interest.setAttribute('aria-describedby',capitalNote.id);else interest.removeAttribute('aria-describedby')}
+ const preferredInterest=store.get('ng-contact-interest');if(preferredInterest&&interest&&Array.from(interest.options).some(option=>option.value===preferredInterest)){interest.value=preferredInterest;try{sessionStorage.removeItem('ng-contact-interest')}catch{}}
+ interest?.addEventListener('change',updateInterestNote);updateInterestNote();
  for(const key of [...attribution,'landing_page','lang']){const input=form.elements.namedItem(key) as HTMLInputElement|null;if(input)input.value=key==='lang'?lang:carried[key]||''}
  form.addEventListener('invalid',event=>{const field=event.target as HTMLInputElement;if(!field.validity.customError)field.setCustomValidity(field.validity.typeMismatch?form.dataset.emailError!:form.dataset.required!)},true);
  form.addEventListener('input',event=>{const field=event.target as HTMLInputElement;field.setCustomValidity?.('');const status=form.querySelector('.form-status');if(status)status.textContent=''});
@@ -32,7 +39,7 @@ if(form){
   const status=form.querySelector<HTMLElement>('.form-status')!;const button=form.querySelector<HTMLButtonElement>('[type=submit]')!;
   if(!form.dataset.endpoint){return}
   const payload=Object.fromEntries(data.entries());payload.privacy=String(data.get('privacy')==='on');
-  for(const name of ['name','company','role']){const field=form.elements.namedItem(name) as HTMLInputElement;if(field.required&&!field.value.trim()){field.setCustomValidity(form.dataset.required!);field.reportValidity();return}}
+  for(const name of ['name']){const field=form.elements.namedItem(name) as HTMLInputElement|HTMLTextAreaElement;if(field.required&&!field.value.trim()){field.setCustomValidity(form.dataset.required!);field.reportValidity();return}}
   form.dataset.busy='true';button.disabled=true;button.textContent=form.dataset.sendingLabel!;status.textContent='';
   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);
   try{
@@ -40,12 +47,14 @@ if(form){
    if(!response.ok)throw new Error('send');
    if(response.headers.get('content-type')?.includes('application/json')){const result=await response.json();if(result.success===false||result.ok===false)throw new Error('send')}
    store.set('ng-lead-pending',crypto.randomUUID());store.set('ng-lead-confirmed','true');
-   location.assign(form.dataset.thanks+'?n='+encodeURIComponent(String(data.get('name')||'').trim()));
+   store.set('ng-lead-name',String(data.get('name')||'').trim().slice(0,100));
+   location.assign(form.dataset.thanks!);
   }catch{status.textContent=form.dataset.sendError!;button.disabled=false;button.textContent=form.dataset.sendLabel!;form.dataset.busy='false'}finally{clearTimeout(timeout)}
  });
+ const submitButton=form.querySelector<HTMLButtonElement>('[type=submit]');if(submitButton)submitButton.disabled=!form.dataset.endpoint;
 }
 const heading=document.querySelector<HTMLElement>('[data-thanks-heading]');
-if(heading){const name=query.get('n')?.replace(/[\u0000-\u001f]/g,'').trim().slice(0,100);if(name)heading.textContent=heading.dataset.personal!.replace('{name}',name);if(query.has('n')){query.delete('n');history.replaceState(null,'',location.pathname+(query.size?'?'+query.toString():'')+location.hash)}}
+if(heading){const name=(store.get('ng-lead-name')||query.get('n'))?.replace(/[\u0000-\u001f]/g,'').trim().slice(0,100);try{sessionStorage.removeItem('ng-lead-name')}catch{}if(name)heading.textContent=heading.dataset.personal!.replace('{name}',name);if(query.has('n')){query.delete('n');history.replaceState(null,'',location.pathname+(query.size?'?'+query.toString():'')+location.hash)}}
 type Consent={analytics:boolean;ads:boolean;external:boolean};
 let consent:Consent={analytics:false,ads:false,external:false};let saved=false;
 try{const value=localStorage.getItem('ng-consent-v2');if(value){const parsed=JSON.parse(value);consent={analytics:parsed.analytics===true,ads:parsed.ads===true,external:parsed.external===true};saved=true}}catch{}
@@ -67,12 +76,6 @@ banner?.querySelectorAll<HTMLButtonElement>('[data-consent]').forEach(button=>bu
 document.querySelector('[data-calendar-load]')?.addEventListener('click',()=>{consent.external=true;save()});
 if(banner&&saved)banner.hidden=true;apply();
 
-// Explicit language URLs always win; this preference is used only at the neutral root.
-document.querySelectorAll<HTMLAnchorElement>('[data-language]').forEach(link=>link.addEventListener('click',()=>{
- const locale=link.dataset.language!;try{localStorage.setItem('ng-language',locale)}catch{}
- try{document.cookie=`ng-language=${locale}; Path=/; Max-Age=31536000; SameSite=Lax${location.protocol==='https:'?'; Secure':''}`}catch{}
- const target=new URL(link.href);target.search=location.search;target.hash=location.hash;link.href=target.href;
-}));
 const header=document.querySelector('.header');const hero=document.querySelector('#inicio');
 if(header&&hero){new IntersectionObserver(([entry])=>header.classList.toggle('header-scrolled',!entry.isIntersecting)).observe(hero)}else header?.classList.add('header-scrolled');
 document.querySelectorAll<HTMLElement>('[data-carbon-chart]').forEach(region=>{

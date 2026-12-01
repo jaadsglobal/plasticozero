@@ -1,0 +1,45 @@
+[
+  {
+    "original": "/images/brand/plasticozero/logo-plasticozero-v2.png",
+    "originalBytes": 1112155,
+    "fallback": "/images/optimized/brand--plasticozero--logo-plasticozero-v2-640-b3f22ed5d9.webp",
+    "optimizedBytes": 116144,
+    "reductionPercent": 89.6
+  },
+  {
+    "original": "/images/brand/csr27/csr27.png",
+    "originalBytes": 1496804,
+    "fallback": "/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+    "optimizedBytes": 306964,
+    "reductionPercent": 79.5
+  },
+  {
+    "original": "/images/company/reactor/reactor-industrial-reciclaje-plastico.png",
+    "originalBytes": 2623290,
+    "fallback": "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-640-f4c6a25602.webp",
+    "optimizedBytes": 61832,
+    "reductionPercent": 97.6
+  },
+  {
+    "original": "/images/process/plastic/plastico-bala-sin-fondo.png",
+    "originalBytes": 3189221,
+    "fallback": "/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+    "optimizedBytes": 104532,
+    "reductionPercent": 96.7
+  },
+  {
+    "original": "/images/process/reactor/image_reactor.png",
+    "originalBytes": 2215564,
+    "fallback": "/images/optimized/process--reactor--image_reactor-640-cdea4d67bb.webp",
+    "optimizedBytes": 45758,
+    "reductionPercent": 97.9
+  },
+  {
+    "original": "/images/brand/plasticozero/logo-plasticozero-principal.png",
+    "originalBytes": 37621,
+    "fallback": "/images/optimized/brand--plasticozero--logo-plasticozero-principal-640-fcd602c1d3.webp",
+    "optimizedBytes": 19626,
+    "reductionPercent": 47.8,
+    "note": "New logo supplied during audit; earlier baseline logo retained in preceding rows."
+  }
+]

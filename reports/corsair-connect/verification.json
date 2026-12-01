@@ -1,0 +1,50 @@
+[
+  {
+    "width": 390,
+    "lang": "es",
+    "status": 200,
+    "sections": 4,
+    "officialSources": 3,
+    "noInvestmentForm": true,
+    "formInterestPrefilled": true,
+    "menuAndFooter": true,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "status": 200,
+    "sections": 4,
+    "officialSources": 3,
+    "noInvestmentForm": true,
+    "formInterestPrefilled": true,
+    "menuAndFooter": true,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "es",
+    "status": 200,
+    "sections": 4,
+    "officialSources": 3,
+    "noInvestmentForm": true,
+    "formInterestPrefilled": true,
+    "menuAndFooter": true,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "status": 200,
+    "sections": 4,
+    "officialSources": 3,
+    "noInvestmentForm": true,
+    "formInterestPrefilled": true,
+    "menuAndFooter": true,
+    "axeViolations": 0,
+    "noOverflow": true
+  }
+]

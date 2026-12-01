@@ -1,0 +1,38 @@
+[
+  {
+    "lang": "es",
+    "width": 390,
+    "sources": 3,
+    "pending2026": true,
+    "points": 9,
+    "tooltip": true,
+    "noOverflow": true
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "sources": 3,
+    "pending2026": true,
+    "points": 9,
+    "tooltip": true,
+    "noOverflow": true
+  },
+  {
+    "lang": "es",
+    "width": 1440,
+    "sources": 3,
+    "pending2026": true,
+    "points": 9,
+    "tooltip": true,
+    "noOverflow": true
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "sources": 3,
+    "pending2026": true,
+    "points": 9,
+    "tooltip": true,
+    "noOverflow": true
+  }
+]

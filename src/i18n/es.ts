@@ -154,29 +154,24 @@ export default {
     "h1": "Preguntas frecuentes",
     "items": [
       {
-        "id": 1,
-        "q": "¿Esto sustituye mis obligaciones legales sobre envases?",
-        "a": "No. Es una acción voluntaria y complementaria. Tu empresa debe seguir cumpliendo la normativa sobre envases y residuos que le corresponda."
-      },
-      {
-        "id": 2,
-        "q": "¿Puedo decir que mis productos son «neutros en plástico»?",
-        "a": "No te lo recomendamos. La normativa europea limita las afirmaciones ambientales basadas en compensaciones. Es más seguro describir con datos lo que has hecho: cuántos kilos de plástico has financiado recoger y reciclar, con qué programa y en qué año."
+        "id": 9,
+        "q": "¿Pueden participar particulares?",
+        "a": "Sí. Si eres particular, escríbeme y te oriento sobre el servicio, las condiciones y la documentación."
       },
       {
         "id": 3,
         "q": "¿Cuánto cuesta?",
-        "a": "Depende de la cantidad de plástico que quieras compensar. Tras la primera llamada recibes una propuesta por escrito con el precio exacto."
+        "a": "El precio se concreta en una propuesta con la cantidad de plástico, el alcance y las condiciones del servicio."
+      },
+      {
+        "id": 10,
+        "q": "¿Cuándo recibo los créditos y el certificado?",
+        "a": "La confirmación de la contratación no significa que todo el trabajo esté completado. La entrega de créditos y la emisión del certificado siguen las condiciones del servicio. Revisa los plazos, la liberación progresiva y el procedimiento de retirada de créditos en tu propuesta."
       },
       {
         "id": 6,
         "q": "¿Cómo sé que el plástico se ha retirado de verdad?",
-        "a": "Cada crédito queda registrado y se retira a nombre de tu empresa, de modo que puedes comprobarlo con la referencia que te entregamos. Consulta la página de documentación para ver los detalles."
-      },
-      {
-        "id": 7,
-        "q": "¿Es una inversión?",
-        "a": "No. Los créditos de plástico CSR son un servicio ambiental, no un producto financiero, y no ofrecen ninguna rentabilidad."
+        "a": "El trabajo físico se contrasta con los informes y verificaciones correspondientes. El registro digital permite consultar los movimientos de los créditos; el certificado identifica la aportación documentada. Consulta la documentación del programa."
       },
       {
         "id": 8,
@@ -184,9 +179,19 @@ export default {
         "a": "Sí, como acción voluntaria. Te entregamos un texto orientativo; tu auditor o asesor te indicará cómo presentarlo."
       },
       {
-        "id": 9,
-        "q": "¿Pueden participar particulares?",
-        "a": "Sí. Si eres particular, escríbeme y te oriento sobre el servicio, las condiciones y la documentación."
+        "id": 1,
+        "q": "¿Esto sustituye mis obligaciones legales sobre envases?",
+        "a": "No. Es una acción voluntaria y complementaria. Tu empresa debe seguir cumpliendo la normativa sobre envases y residuos que le corresponda."
+      },
+      {
+        "id": 2,
+        "q": "¿Puedo decir que mis productos son «neutros en plástico»?",
+        "a": "El certificado por sí solo no autoriza a presentar un producto como «neutro en plástico». Describe la actividad, la cantidad y el periodo que puedas respaldar con la documentación del servicio."
+      },
+      {
+        "id": 7,
+        "q": "¿Es una inversión?",
+        "a": "No. Los créditos de plástico CSR son un servicio ambiental, no un producto financiero, y no ofrecen ninguna rentabilidad."
       }
     ]
   },
@@ -266,7 +271,7 @@ export default {
     "sendError": "No se ha podido enviar. Inténtalo de nuevo",
     "orEmail": "o escríbeme a",
     "prefer": "¿Prefieres escribirme?",
-    "formPending": "El formulario está pendiente de configuración.",
+    "formPending": "El envío del formulario está pendiente de activación.",
     "calendarPending": "El calendario está pendiente de configuración.",
     "calendarLoad": "Cargar calendario",
     "calendarTitle": "Calendario de reservas de Núria Gelabert",

@@ -1,0 +1,582 @@
+{
+  "staticPages": 37,
+  "canonicalAndHreflangUnchanged": true,
+  "checks": [
+    {
+      "page": "home",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "home",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "corsair",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "corsair",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "credits",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "credits",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "businesses",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "businesses",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "individuals",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "individuals",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "documentation",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "documentation",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "community",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "community",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "news",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "news",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "thanks",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "thanks",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "legal",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "legal",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "privacy",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "privacy",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "cookies",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "cookies",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_industry",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_industry",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_traceability",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_traceability",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_checklist",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_checklist",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_businesses",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_businesses",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_claims",
+      "lang": "es",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_claims",
+      "lang": "en",
+      "width": 390,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "home",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "home",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "corsair",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "corsair",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "credits",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "credits",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "businesses",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "businesses",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "individuals",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "individuals",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "documentation",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "documentation",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "community",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "community",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "news",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "news",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "thanks",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "thanks",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "legal",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "legal",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "privacy",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "privacy",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "cookies",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "cookies",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_industry",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_industry",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_traceability",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_traceability",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_checklist",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_checklist",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_businesses",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_businesses",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_claims",
+      "lang": "es",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    },
+    {
+      "page": "article_claims",
+      "lang": "en",
+      "width": 1440,
+      "brand": "PlasticoZero",
+      "personalContact": "Núria Gelabert",
+      "noOverflow": true
+    }
+  ]
+}

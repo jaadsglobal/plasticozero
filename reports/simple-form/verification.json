@@ -1,0 +1,42 @@
+[
+  {
+    "width": 390,
+    "lang": "es",
+    "textFields": 4,
+    "interestOptions": 5,
+    "fieldHeight": 52,
+    "validation": true,
+    "mockedSubmission": true,
+    "privacyAndTrackingPreserved": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "textFields": 4,
+    "interestOptions": 5,
+    "fieldHeight": 52,
+    "validation": true,
+    "mockedSubmission": true,
+    "privacyAndTrackingPreserved": true
+  },
+  {
+    "width": 1440,
+    "lang": "es",
+    "textFields": 4,
+    "interestOptions": 5,
+    "fieldHeight": 52,
+    "validation": true,
+    "mockedSubmission": true,
+    "privacyAndTrackingPreserved": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "textFields": 4,
+    "interestOptions": 5,
+    "fieldHeight": 52,
+    "validation": true,
+    "mockedSubmission": true,
+    "privacyAndTrackingPreserved": true
+  }
+]

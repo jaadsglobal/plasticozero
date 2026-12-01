@@ -1,0 +1,35 @@
+---
+import {routes,sectionLinks,type Locale,type PageKey} from './routes';
+import {labels} from './copy';
+const {lang,page}=Astro.props as {lang:Locale;page:PageKey|'notFound'};
+const es=lang==='es';const l=labels[lang];
+const explore=['corsair','connect','capital','credits','businesses','individuals','news'] as const;
+---
+<nav class="footer-navigation" aria-label={es?'Enlaces del pie de página':'Footer navigation'}>
+ <details class="footer-group">
+  <summary>{es?'Explorar':'Explore'}<span aria-hidden="true">+</span></summary>
+  <div class="footer-group-links">{explore.map(key=><a href={routes[key][lang]}>{l[key]} ↗</a>)}<a href={sectionLinks.faq[lang]}>{l.faq} ↓</a><a href={sectionLinks.contact[lang]} data-contact-interest={page==='connect'?'corsair-connect':page==='capital'?'corsair-capital-info':undefined}>{l.contact} ↓</a></div>
+ </details>
+ <details class="footer-group">
+  <summary>{es?'Recursos':'Resources'}<span aria-hidden="true">+</span></summary>
+  <div class="footer-group-links"><a href={routes.documentation[lang]}>{l.documentation}</a><a href={routes.community[lang]}>{l.community}</a></div>
+ </details>
+ <details class="footer-group">
+  <summary>{es?'Información legal':'Legal information'}<span aria-hidden="true">+</span></summary>
+  <div class="footer-group-links">{(['legal','privacy','cookies'] as const).map(key=><a href={routes[key][lang]}>{l[key]}</a>)}<button class="text-button" data-cookie-settings>{es?'Configurar cookies':'Cookie settings'}</button></div>
+ </details>
+</nav>
+<style>
+.footer-navigation{grid-column:span 2;width:100%;align-self:start;gap:0}
+.footer-group{width:100%;border-bottom:1px solid var(--line)}
+.footer-group:first-child{border-top:1px solid var(--line)}
+.footer-group summary{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:58px;padding:12px 0;color:var(--white);font-size:16px;font-weight:600;cursor:pointer;list-style:none}
+.footer-group summary::-webkit-details-marker{display:none}
+.footer-group summary span{font-family:Arial,sans-serif;font-weight:400;font-size:24px;transition:transform .15s ease}
+.footer-group[open] summary span{transform:rotate(45deg)}
+.footer-group summary:focus-visible{outline:2px solid var(--white);outline-offset:4px;border-radius:var(--radius)}
+.footer-group-links{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;padding-bottom:18px}
+.footer-group-links a,.footer-group-links button{justify-self:start}
+@media(max-width:600px){.footer-navigation{grid-column:1/-1}.footer-group summary{font-size:15px}.footer-group-links{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.footer-group summary span{transition:none}}
+</style>

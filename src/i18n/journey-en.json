@@ -51,12 +51,12 @@
   "Senior Coordinator | Corsair Group": "Senior Coordinator | Corsair Group",
   "02 / Sobre Núria": "02 / About Núria",
   "Conoce a Núria Gelabert.": "Meet Núria Gelabert.",
-  "Tu contacto en Barcelona.": "Your contact in Barcelona.",
+  "Tu contacto en España.": "Your contact in Spain.",
   "Senior Coordinator": "Senior Coordinator",
   "Corsair Group": "Corsair Group",
   "Soy Núria Gelabert, Senior Coordinator en Corsair Group.": "I am Núria Gelabert, Senior Coordinator at Corsair Group.",
   "Llevo 28 años conectando empresarios en Barcelona y Girona.": "I have been connecting business owners in Barcelona and Girona for 28 years.",
-  "Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR26.": "Today, I help companies, foundations, associations and professional firms fund their plastic recycling through CSR26 credits.",
+  "Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR en toda España.": "Today, I help companies, foundations, associations and professional firms fund their plastic recycling through CSR credits across Spain.",
   "Mi trabajo es darte la información clara y documentada para que decidas con criterio, sin presión.": "My role is to provide clear, documented information so you can make an informed decision, without pressure.",
   "Reserva 15 minutos": "Book 15 minutes",
   "Comprender CSR26": "Understanding CSR26",
@@ -476,5 +476,6 @@
   "Series diferentes": "Different types of data",
   "dato puntual pendiente de verificación": "snapshot awaiting verification",
   "2013–2024: medias anuales; años seleccionados con intervalos no proporcionales.": "2013–2024: annual means; selected years with non-proportional spacing.",
-  "*2026: 14 de septiembre, imagen facilitada; pendiente de verificación. No es una media anual.": "*2026: 14 September, supplied image; awaiting verification. Not an annual mean."
+  "*2026: 14 de septiembre, imagen facilitada; pendiente de verificación. No es una media anual.": "*2026: 14 September, supplied image; awaiting verification. Not an annual mean.",
+  "Los datos de 2013 a 2024 se han contrastado con el informe ETC CM 2025/06, sección 1.2. La referencia puntual de 2026 (88,09 €) está pendiente de verificación con una fuente de mercado y no es una media anual.": "The 2013–2024 figures were checked against ETC CM Report 2025/06, section 1.2. The 2026 point (€88.09) is awaiting verification against a market source and is not an annual average."
 }

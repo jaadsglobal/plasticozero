@@ -1,0 +1,42 @@
+[
+  {
+    "width": 390,
+    "lang": "es",
+    "timelines": 2,
+    "milestones": 8,
+    "sourceLinks": 5,
+    "carbonDataPointsUnchanged": 9,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "timelines": 2,
+    "milestones": 8,
+    "sourceLinks": 5,
+    "carbonDataPointsUnchanged": 9,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "es",
+    "timelines": 2,
+    "milestones": 8,
+    "sourceLinks": 5,
+    "carbonDataPointsUnchanged": 9,
+    "axeViolations": 0,
+    "noOverflow": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "timelines": 2,
+    "milestones": 8,
+    "sourceLinks": 5,
+    "carbonDataPointsUnchanged": 9,
+    "axeViolations": 0,
+    "noOverflow": true
+  }
+]
