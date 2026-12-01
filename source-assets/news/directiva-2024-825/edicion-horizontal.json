@@ -1,0 +1,10 @@
+{
+  "tool": "Built-in image_gen",
+  "operation": "Recompose portrait into landscape to match the other article covers",
+  "original": "image_directiva2024.png",
+  "compositionReference": "image_iniciativa.png",
+  "output": "public/images/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-horizontal.png",
+  "width": 1672,
+  "height": 941,
+  "prompt": "Use case: precise-object-edit. Image 1 is the edit target (portrait Corsair Directive 2024/825 article image). Image 2 is ONLY the composition and aspect-ratio reference (wide office laptop image), not a source of text. Recompose Image 1 into a polished photorealistic LANDSCAPE 16:9 image, exactly 1672 by 941 pixels, matching the horizontal framing of Image 2. Keep the same subject: a laptop on an office desk with green plants and daylight, a stainless Corsair bottle, and the Directive information on its screen. Fit the complete laptop and all important screen content comfortably in the horizontal frame, with balanced margins. Rearrange the screen information to stay clear and legible: navy and white editorial layout, CORSAIR at top, European Union flag and small 'Directiva 2024/825', main title on the left, four icon rows below, glass globe with green seedling and a check symbol on the right. Preserve exactly this Spanish text and accents: 'Directiva 2024/825: preparar una afirmación ambiental con pruebas.'; 'Alcance de la afirmación'; 'Datos verificables'; 'Respaldo documental'; 'Cumplimiento normativo'. Keep all four rows fully visible. Preserve the navy/blue/green palette and professional realistic office photography. This is a layout adaptation of the supplied artwork, not a new brand design. Do not copy any initiative headline from Image 2. No extra words, no new claims, no watermarks, no portrait framing, no stretched objects, no letterboxing."
+}

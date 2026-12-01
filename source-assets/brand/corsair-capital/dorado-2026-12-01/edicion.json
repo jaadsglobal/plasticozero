@@ -1,0 +1,11 @@
+{
+  "original": "WhatsApp Image 2026-12-01 at 22.03.32.jpeg",
+  "tool": "Built-in image_gen",
+  "operation": "background-extraction",
+  "output": "public/images/brand/corsair-capital/corsair-capital-dorado.png",
+  "width": 2172,
+  "height": 724,
+  "transparent": true,
+  "backgroundToken": "--navy (#203e58)",
+  "prompt": "Use case: background-extraction. Edit target: supplied Corsair Capital logo JPEG. Remove ONLY the entire dark blue decorative background, all dotted wave patterns and all surrounding texture. Output a clean genuinely transparent PNG cutout containing just the existing gold droplet symbol on the left and exact two-line wordmark CORSAIR (white) / CAPITAL (gold) on the right. Preserve the exact logo geometry, letter shapes, spacing, layout, gold gradient and proportions from the reference; do not redesign, recolor, add text or add shadows/glow. Keep the interior negative spaces of the symbol and letters transparent too. Crop composition closely around the horizontal logo lockup with a small consistent margin, suitable for reuse on a solid #203e58 website background. No decorative background, no checkerboard baked in, no dark patches."
+}

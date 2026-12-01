@@ -1,0 +1,199 @@
+[
+  {
+    "url": "https://chem.echa.europa.eu/",
+    "status": 403,
+    "finalUrl": "https://chem.echa.europa.eu/",
+    "result": "manual-check-access-restricted"
+  },
+  {
+    "url": "https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en",
+    "status": 200,
+    "finalUrl": "https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en",
+    "result": "accessible"
+  },
+  {
+    "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",
+    "status": 429,
+    "finalUrl": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en",
+    "result": "manual-check-access-restricted"
+  },
+  {
+    "url": "https://corsairconnect.com/terms_and_conditions.pdf",
+    "status": 200,
+    "finalUrl": "https://corsairconnect.com/terms_and_conditions.pdf",
+    "result": "accessible"
+  },
+  {
+    "url": "https://corsairgroup.com/about-us/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/about-us/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://corsairgroup.com/corsair-capital/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/corsair-capital/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://corsairgroup.com/csr-plastic-credit/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/csr-plastic-credit/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://corsairgroup.com/news/corsair-capital-investment-opportunity-is-now-open/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/news/corsair-capital-investment-opportunity-is-now-open/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://corsairgroup.com/pyrolysis/",
+    "status": 200,
+    "finalUrl": "https://corsairgroup.com/pyrolysis/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en",
+    "status": 200,
+    "finalUrl": "https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en",
+    "result": "accessible"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "status": 202,
+    "finalUrl": "https://eur-lex.europa.eu/eli/dir/2024/825/oj",
+    "result": "accessible"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "status": 202,
+    "finalUrl": "https://eur-lex.europa.eu/eli/dir/2026/470/oj",
+    "result": "accessible"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+    "status": 202,
+    "finalUrl": "https://eur-lex.europa.eu/eli/reg/2006/1907/oj",
+    "result": "accessible"
+  },
+  {
+    "url": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+    "status": 202,
+    "finalUrl": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+    "result": "accessible"
+  },
+  {
+    "url": "https://ghgprotocol.org/corporate-value-chain-scope-3-standard",
+    "status": 200,
+    "finalUrl": "https://ghgprotocol.org/corporate-value-chain-scope-3-standard",
+    "result": "accessible"
+  },
+  {
+    "url": "https://icapcarbonaction.com/en/terms-use-and-documentation-notes-allowance-price-explorer",
+    "status": 200,
+    "finalUrl": "https://icapcarbonaction.com/en/terms-use-and-documentation-notes-allowance-price-explorer",
+    "result": "accessible"
+  },
+  {
+    "url": "https://iscc-system.org/certification/all-certificates/download-info/",
+    "status": 200,
+    "finalUrl": "https://iscc-system.org/certification/all-certificates/download-info/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://iscc-system.org/certification/certification-schemes/iscc-plus/",
+    "status": 200,
+    "finalUrl": "https://iscc-system.org/certification/certification-schemes/iscc-plus/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://malaysia.controlunion.com/insight/control-union-malaysia-and-corsair-group-international-join-forces-to-strengthen-plastic-credit-integrity-and-advance-circularity/",
+    "status": 200,
+    "finalUrl": "https://malaysia.controlunion.com/insight/control-union-malaysia-and-corsair-group-international-join-forces-to-strengthen-plastic-credit-integrity-and-advance-circularity/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://tradingeconomics.com/commodity/carbon",
+    "status": 200,
+    "finalUrl": "https://tradingeconomics.com/commodity/carbon",
+    "result": "accessible"
+  },
+  {
+    "url": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+    "status": 200,
+    "finalUrl": "https://unfccc.int/process-and-meetings/the-kyoto-protocol",
+    "result": "accessible"
+  },
+  {
+    "url": "https://verra.org/programs/plastic-waste-reduction-standard/",
+    "status": 200,
+    "finalUrl": "https://verra.org/programs/plastic-waste-reduction-standard/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://verra.org/programs/verified-carbon-standard/",
+    "status": 200,
+    "finalUrl": "https://verra.org/programs/verified-carbon-standard/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://verra.org/verra-issues-first-plastic-waste-reduction-credits/",
+    "status": 200,
+    "finalUrl": "https://verra.org/verra-issues-first-plastic-waste-reduction-credits/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://verra.org/verra-launches-new-plastic-standard-to-drive-investment-in-plastic-waste-collection-and-recycling-projects/",
+    "status": 200,
+    "finalUrl": "https://verra.org/verra-launches-new-plastic-standard-to-drive-investment-in-plastic-waste-collection-and-recycling-projects/",
+    "result": "accessible"
+  },
+  {
+    "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812",
+    "status": 403,
+    "finalUrl": "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812",
+    "result": "manual-check-access-restricted"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/l/2018/12/28/11",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/l/2018/12/28/11",
+    "result": "accessible"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/l/2022/04/08/7",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/l/2022/04/08/7",
+    "result": "accessible"
+  },
+  {
+    "url": "https://www.boe.es/eli/es/rd/2022/12/27/1055",
+    "status": 200,
+    "finalUrl": "https://www.boe.es/eli/es/rd/2022/12/27/1055",
+    "result": "accessible"
+  },
+  {
+    "url": "https://www.corsairconnect.com/",
+    "status": 403,
+    "finalUrl": "https://www.corsairconnect.com/",
+    "result": "manual-check-access-restricted"
+  },
+  {
+    "url": "https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06/@@download/file/ETS-Report_2025_final.pdf",
+    "result": "manual-check-network",
+    "error": "TypeError: fetch failed"
+  },
+  {
+    "url": "https://www.esma.europa.eu/sites/default/files/library/esma35-42-1088_qas_crowdfunding_ecspr.pdf",
+    "status": 200,
+    "finalUrl": "https://www.esma.europa.eu/sites/default/files/library/esma35-42-1088_qas_crowdfunding_ecspr.pdf",
+    "result": "accessible"
+  },
+  {
+    "url": "https://www.shell.com/business-customers/chemicals/chemical-recycling-tackling-plastic-waste.html",
+    "status": 200,
+    "finalUrl": "https://www.shell.com/business-customers/chemicals/chemical-recycling-tackling-plastic-waste.html",
+    "result": "accessible"
+  }
+]

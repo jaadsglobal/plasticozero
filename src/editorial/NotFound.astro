@@ -1,0 +1,33 @@
+---
+import Layout from './Layout.astro';
+import PageIntro from './PageIntro.astro';
+import {routes,type Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};
+const es=lang==='es';
+---
+<Layout lang={lang} page="notFound"><PageIntro lang={lang} title={es?'Página no encontrada':'Page not found'}/><div class="container chapter"><p>{es?'La página que buscas no está disponible.':'The page you are looking for is not available.'}</p><a class="arrow-link" href={routes.home[lang]}>{es?'Volver al inicio ↗':'Return to Home ↗'}</a></div><!-- Static hosts may use one fallback document for every missing URL. Keep the
+     original URL/status while loading the complete English error document. -->
+{es&&<script is:inline>
+if (location.pathname.startsWith('/en/')) {
+  fetch('/errors/404-en.html', {credentials:'omit'})
+    .then(function (response) { if (!response.ok) throw new Error('404 translation unavailable'); return response.text(); })
+    .then(function (html) {
+      if (!/<html[^>]+lang="en"/.test(html)) throw new Error('Invalid 404 translation');
+      var translated = new DOMParser().parseFromString(html, 'text/html');
+      document.documentElement.replaceWith(translated.documentElement);
+      // Scripts parsed by DOMParser are inert. Initialise the shared navigation
+      // for this error document without navigating away from the missing URL.
+      document.querySelectorAll('script').forEach(function (original) {
+        var script = document.createElement('script');
+        Array.from(original.attributes).forEach(function (attribute) { script.setAttribute(attribute.name, attribute.value); });
+        if (script.src && script.type === 'module') {
+          var url = new URL(script.src); url.searchParams.set('error-document', 'en'); script.src = url.href;
+        }
+        script.textContent = original.textContent;
+        original.replaceWith(script);
+      });
+    })
+    .catch(function () { /* Keep the usable Spanish fallback if the host cannot serve the document. */ });
+}
+</script>}
+</Layout>

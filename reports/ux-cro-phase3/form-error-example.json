@@ -1,0 +1,10 @@
+{
+  "success": false,
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Revisa los campos indicados.",
+    "fields": {
+      "email": "Formato de correo no válido."
+    }
+  }
+}

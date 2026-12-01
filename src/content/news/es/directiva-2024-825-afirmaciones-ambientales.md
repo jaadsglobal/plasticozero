@@ -36,7 +36,7 @@ Describe la aportación con su ámbito y documentos, evitando convertirla en una
 
 ## Una revisión compartida
 
-Núria puede ayudarte a ordenar las preguntas sobre el servicio y la documentación disponible. La redacción final para una etiqueta, un anuncio o una memoria debe coordinarse con quien lleve la comunicación y el cumplimiento de tu empresa. El objetivo de este trabajo previo es que todos revisen la misma información, con las mismas referencias y el mismo alcance.
+Núria puede ayudarte a ordenar las preguntas sobre [el servicio](/creditos-de-plastico/empresas#servicio-empresas) y [la documentación disponible](/documentacion#evidencias). La redacción final para una etiqueta, un anuncio o una memoria debe coordinarse con quien lleve la comunicación y el cumplimiento de tu empresa. El objetivo de este trabajo previo es que todos revisen la misma información, con las mismas referencias y el mismo alcance.
 
 ## Fuentes consultadas
 

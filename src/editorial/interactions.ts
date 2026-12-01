@@ -56,7 +56,7 @@ const menuDialog=document.querySelector<HTMLElement>('#mobile-menu');const menuB
 const dismissMenu=()=>{if(!menuDialog||!menuButton)return;menuDialog.hidden=true;menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label',menuButton.dataset.openLabel!);menuButton.querySelector('path')?.setAttribute('d','M4 6h16M4 12h16M4 18h16');menuButton.focus()};
 document.querySelector('[data-menu-close]')?.addEventListener('click',dismissMenu);
 menuButton?.addEventListener('click',()=>{if(menuDialog&&!menuDialog.hidden){menuDialog.removeAttribute('style');menuDialog.querySelector<HTMLButtonElement>('[data-menu-close]')?.focus()}});
-menuDialog?.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const items=Array.from(menuDialog.querySelectorAll<HTMLElement>('a,button')).filter(el=>el.getClientRects().length);const first=items[0],last=items.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus()}});
+menuDialog?.addEventListener('keydown',event=>{if(event.key!=='Tab')return;const items=Array.from(menuDialog.querySelectorAll<HTMLElement>('a,button,summary')).filter(el=>el.getClientRects().length);const first=items[0],last=items.at(-1);if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus()}});
 
 // Keep the fixed mobile action clear of the form once the visitor reaches contact.
 const homeContact=document.querySelector('#contacto');const mobileBooking=document.querySelector<HTMLElement>('.mobile-booking');

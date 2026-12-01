@@ -1,0 +1,4011 @@
+[
+  {
+    "name": "home-mobile-1",
+    "url": "http://127.0.0.1:3138/",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1502.9605,
+    "CLS": 0,
+    "TBTms": 14.5,
+    "bytes": 838714,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "displayValue": "80 ms"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 71 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 56290,
+              "wastedPercent": 74.05083274133713,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 16013,
+              "wastedPercent": 70.92930545712261,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 72303,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 24 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 2 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 2,
+            "uncompressedResponseBytes": 24578,
+            "wastedBytes": 24578
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 407 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,0,DIV,0,IMG",
+                "selector": "div.container > figure.csr-hero-visual > div.csr-hero-stage > img.csr-hero-art",
+                "boundingRect": {
+                  "top": 695,
+                  "bottom": 991,
+                  "left": 46,
+                  "right": 339,
+                  "width": 294,
+                  "height": 296
+                },
+                "snippet": "<img class=\"csr-hero-art\" src=\"/images/optimized/brand--csr27--csr27-640-773eedc59a.webp\" srcset=\"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp 112w, /images/op…\" sizes=\"(max-width: 600px) calc(100vw - 90px), 470px\" alt=\"Distintivo de créditos de plástico CSR27\" width=\"1305\" height=\"1205\" fetchpriority=\"high\" decoding=\"async\">",
+                "nodeLabel": "Distintivo de créditos de plástico CSR27"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+              "totalBytes": 306964,
+              "wastedBytes": 270539,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 243924
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x591) for its displayed dimensions (487x449). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 129597
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,2,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-person",
+                "boundingRect": {
+                  "top": 3835,
+                  "bottom": 4305,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-person\" src=\"http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp\" srcset=\"/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cu…\" sizes=\"(max-width:850px) calc(100vw - 40px), 560px\" alt=\"Núria Gelabert sonriendo y aplaudiendo\" width=\"1000\" height=\"1000\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Núria Gelabert sonriendo y aplaudiendo"
+              },
+              "url": "http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp",
+              "totalBytes": 128536,
+              "wastedBytes": 62674,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24984
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x809) for its displayed dimensions (613x645). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 46784
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,3,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 251,
+                  "right": 295,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8…\" srcset=\"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp 112w, /imag…\" sizes=\"56px\" alt=\"CSR26\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR26"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+              "totalBytes": 23946,
+              "wastedBytes": 22958,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 21855
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (77x77). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 12628
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,1,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 147,
+                  "right": 191,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp\" srcset=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp 112w\" sizes=\"56px\" alt=\"CSR24\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR24"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+              "totalBytes": 22408,
+              "wastedBytes": 20317,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20317
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,2,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 199,
+                  "right": 243,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp\" srcset=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp 112w\" sizes=\"56px\" alt=\"CSR25\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR25"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+              "totalBytes": 22360,
+              "wastedBytes": 20269,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20269
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,0,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 95,
+                  "right": 139,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp\" srcset=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp 112w\" sizes=\"56px\" alt=\"CSR\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+              "totalBytes": 22250,
+              "wastedBytes": 20159,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20159
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 416916
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "D313748951A74E533848367D39E7F12C": {
+                    "url": "http://127.0.0.1:3138/",
+                    "navStartToEndTime": 16,
+                    "transferSize": 37118,
+                    "isLongest": true,
+                    "children": {
+                      "93438.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 19,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93438.29": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 66,
+                            "transferSize": 24112,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93438.30": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 66,
+                            "transferSize": 24900,
+                            "children": {}
+                          },
+                          "93438.28": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 66,
+                            "transferSize": 18448,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93438.6": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 23,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93438.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 18,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 66
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 740 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "home-mobile-2",
+    "url": "http://127.0.0.1:3138/",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1501.8487,
+    "CLS": 0,
+    "TBTms": 0,
+    "bytes": 838714,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 71 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 56290,
+              "wastedPercent": 74.05083274133713,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 16013,
+              "wastedPercent": 70.92930545712261,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 72303,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 24 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 24578,
+            "wastedBytes": 24578
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 513 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,0,DIV,0,IMG",
+                "selector": "div.container > figure.csr-hero-visual > div.csr-hero-stage > img.csr-hero-art",
+                "boundingRect": {
+                  "top": 696,
+                  "bottom": 991,
+                  "left": 46,
+                  "right": 339,
+                  "width": 293,
+                  "height": 295
+                },
+                "snippet": "<img class=\"csr-hero-art\" src=\"/images/optimized/brand--csr27--csr27-640-773eedc59a.webp\" srcset=\"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp 112w, /images/op…\" sizes=\"(max-width: 600px) calc(100vw - 90px), 470px\" alt=\"Distintivo de créditos de plástico CSR27\" width=\"1305\" height=\"1205\" fetchpriority=\"high\" decoding=\"async\">",
+                "nodeLabel": "Distintivo de créditos de plástico CSR27"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+              "totalBytes": 306964,
+              "wastedBytes": 295070,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 243924
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x591) for its displayed dimensions (278x257). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 249048
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,2,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-person",
+                "boundingRect": {
+                  "top": 3835,
+                  "bottom": 4305,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-person\" src=\"http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp\" srcset=\"/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cu…\" sizes=\"(max-width:850px) calc(100vw - 40px), 560px\" alt=\"Núria Gelabert sonriendo y aplaudiendo\" width=\"1000\" height=\"1000\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Núria Gelabert sonriendo y aplaudiendo"
+              },
+              "url": "http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp",
+              "totalBytes": 128536,
+              "wastedBytes": 107030,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24984
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x809) for its displayed dimensions (350x369). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 101841
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,0,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-sea",
+                "boundingRect": {
+                  "top": 3835,
+                  "bottom": 4305,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-sea\" src=\"/images/ocean.webp\" alt=\"\" width=\"1600\" height=\"1000\" loading=\"lazy\">",
+                "nodeLabel": "section#quien > div.container > figure#nuria > img.nuria-sea"
+              },
+              "url": "http://127.0.0.1:3138/images/ocean.webp",
+              "totalBytes": 55396,
+              "wastedBytes": 33674,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (793x1066) for its displayed dimensions (705x470). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 33674
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,3,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 251,
+                  "right": 295,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8…\" srcset=\"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp 112w, /imag…\" sizes=\"56px\" alt=\"CSR26\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR26"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+              "totalBytes": 23946,
+              "wastedBytes": 23623,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 21855
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 20250
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,1,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 147,
+                  "right": 191,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp\" srcset=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp 112w\" sizes=\"56px\" alt=\"CSR24\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR24"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+              "totalBytes": 22408,
+              "wastedBytes": 22085,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20317
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 18950
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,2,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 199,
+                  "right": 243,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp\" srcset=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp 112w\" sizes=\"56px\" alt=\"CSR25\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR25"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+              "totalBytes": 22360,
+              "wastedBytes": 22037,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20269
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 18909
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,0,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 95,
+                  "right": 139,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp\" srcset=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp 112w\" sizes=\"56px\" alt=\"CSR\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+              "totalBytes": 22250,
+              "wastedBytes": 21927,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20159
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 18816
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 525446
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "71091AAB0BC992641AC42B6BEA370BBF": {
+                    "url": "http://127.0.0.1:3138/",
+                    "navStartToEndTime": 27,
+                    "transferSize": 37118,
+                    "isLongest": true,
+                    "children": {
+                      "93453.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 25,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93453.29": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 59,
+                            "transferSize": 24112,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93453.28": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 59,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93453.30": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 59,
+                            "transferSize": 24900,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93453.6": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 27,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93453.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 25,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 59
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 690 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "home-mobile-3",
+    "url": "http://127.0.0.1:3138/",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1501.7439,
+    "CLS": 0.006039716780153877,
+    "TBTms": 5.5,
+    "bytes": 838714,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 71 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 56290,
+              "wastedPercent": 74.05083274133713,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 16013,
+              "wastedPercent": 70.92930545712261,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 72303,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 24 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 0 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 0,
+            "uncompressedResponseBytes": 24578,
+            "wastedBytes": 24578
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 407 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,0,DIV,0,IMG",
+                "selector": "div.container > figure.csr-hero-visual > div.csr-hero-stage > img.csr-hero-art",
+                "boundingRect": {
+                  "top": 696,
+                  "bottom": 991,
+                  "left": 46,
+                  "right": 339,
+                  "width": 293,
+                  "height": 295
+                },
+                "snippet": "<img class=\"csr-hero-art\" src=\"/images/optimized/brand--csr27--csr27-640-773eedc59a.webp\" srcset=\"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp 112w, /images/op…\" sizes=\"(max-width: 600px) calc(100vw - 90px), 470px\" alt=\"Distintivo de créditos de plástico CSR27\" width=\"1305\" height=\"1205\" fetchpriority=\"high\" decoding=\"async\">",
+                "nodeLabel": "Distintivo de créditos de plástico CSR27"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+              "totalBytes": 306964,
+              "wastedBytes": 270539,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 243924
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x591) for its displayed dimensions (487x449). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 129597
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,2,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-person",
+                "boundingRect": {
+                  "top": 3835,
+                  "bottom": 4305,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-person\" src=\"http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp\" srcset=\"/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cu…\" sizes=\"(max-width:850px) calc(100vw - 40px), 560px\" alt=\"Núria Gelabert sonriendo y aplaudiendo\" width=\"1000\" height=\"1000\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Núria Gelabert sonriendo y aplaudiendo"
+              },
+              "url": "http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp",
+              "totalBytes": 128536,
+              "wastedBytes": 62674,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24984
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x809) for its displayed dimensions (613x645). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 46784
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,3,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 251,
+                  "right": 295,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8…\" srcset=\"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp 112w, /imag…\" sizes=\"56px\" alt=\"CSR26\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR26"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+              "totalBytes": 23946,
+              "wastedBytes": 22958,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 21855
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (77x77). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 12628
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,1,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 147,
+                  "right": 191,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp\" srcset=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp 112w\" sizes=\"56px\" alt=\"CSR24\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR24"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+              "totalBytes": 22408,
+              "wastedBytes": 20317,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20317
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,2,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 199,
+                  "right": 243,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp\" srcset=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp 112w\" sizes=\"56px\" alt=\"CSR25\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR25"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+              "totalBytes": 22360,
+              "wastedBytes": 20269,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20269
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,0,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1115,
+                  "bottom": 1159,
+                  "left": 95,
+                  "right": 139,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp\" srcset=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp 112w\" sizes=\"56px\" alt=\"CSR\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+              "totalBytes": 22250,
+              "wastedBytes": 20159,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20159
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 416916
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "DB49942255BE84CC0C143DB0E81A2BED": {
+                    "url": "http://127.0.0.1:3138/",
+                    "navStartToEndTime": 19,
+                    "transferSize": 37118,
+                    "isLongest": true,
+                    "children": {
+                      "93458.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 17,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93458.30": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 24900,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93458.29": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 24112,
+                            "children": {}
+                          },
+                          "93458.28": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 18448,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93458.6": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 19,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93458.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 16,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 54
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 740 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "home-desktop",
+    "url": "http://127.0.0.1:3138/",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 901.4853,
+    "CLS": 0.005324718108000578,
+    "TBTms": 0,
+    "bytes": 725361,
+    "failed": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "0.9 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 77 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 61636,
+              "wastedPercent": 81.08243218354514,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 16868,
+              "wastedPercent": 74.7165131112686,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 120,
+          "overallSavingsBytes": 78504,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 40,
+              "LCP": 120
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 24 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 0 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 0,
+            "uncompressedResponseBytes": 24578,
+            "wastedBytes": 24578
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 331 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,0,DIV,0,IMG",
+                "selector": "div.container > figure.csr-hero-visual > div.csr-hero-stage > img.csr-hero-art",
+                "boundingRect": {
+                  "top": 168,
+                  "bottom": 647,
+                  "left": 805,
+                  "right": 1280,
+                  "width": 475,
+                  "height": 478
+                },
+                "snippet": "<img class=\"csr-hero-art\" src=\"http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-480-773eedc59a.…\" srcset=\"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp 112w, /images/op…\" sizes=\"(max-width: 600px) calc(100vw - 90px), 470px\" alt=\"Distintivo de créditos de plástico CSR27\" width=\"1305\" height=\"1205\" fetchpriority=\"high\" decoding=\"async\">",
+                "nodeLabel": "Distintivo de créditos de plástico CSR27"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-480-773eedc59a.webp",
+              "totalBytes": 192194,
+              "wastedBytes": 161046,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 156754
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (480x443) for its displayed dimensions (450x415). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 23273
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,2,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-person",
+                "boundingRect": {
+                  "top": 2524,
+                  "bottom": 3164,
+                  "left": 100,
+                  "right": 685,
+                  "width": 585,
+                  "height": 640
+                },
+                "snippet": "<img class=\"nuria-person\" src=\"http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp\" srcset=\"/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cu…\" sizes=\"(max-width:850px) calc(100vw - 40px), 560px\" alt=\"Núria Gelabert sonriendo y aplaudiendo\" width=\"1000\" height=\"1000\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Núria Gelabert sonriendo y aplaudiendo"
+              },
+              "url": "http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp",
+              "totalBytes": 128536,
+              "wastedBytes": 68455,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24984
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x809) for its displayed dimensions (585x616). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 53959
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,3,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 785,
+                  "bottom": 841,
+                  "left": 1122,
+                  "right": 1178,
+                  "width": 56,
+                  "height": 56
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8…\" srcset=\"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp 112w, /imag…\" sizes=\"56px\" alt=\"CSR26\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR26"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+              "totalBytes": 23946,
+              "wastedBytes": 23423,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 21855
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (56x56). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 17960
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,0,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-sea",
+                "boundingRect": {
+                  "top": 2524,
+                  "bottom": 3164,
+                  "left": 100,
+                  "right": 685,
+                  "width": 585,
+                  "height": 640
+                },
+                "snippet": "<img class=\"nuria-sea\" src=\"/images/ocean.webp\" alt=\"\" width=\"1600\" height=\"1000\" loading=\"lazy\">",
+                "nodeLabel": "section#quien > div.container > figure#nuria > img.nuria-sea"
+              },
+              "url": "http://127.0.0.1:3138/images/ocean.webp",
+              "totalBytes": 55396,
+              "wastedBytes": 22595,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (974x1066) for its displayed dimensions (961x640). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 22595
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,1,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 785,
+                  "bottom": 841,
+                  "left": 986,
+                  "right": 1042,
+                  "width": 56,
+                  "height": 56
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp\" srcset=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp 112w\" sizes=\"56px\" alt=\"CSR24\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR24"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+              "totalBytes": 22408,
+              "wastedBytes": 21885,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20317
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (56x56). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 16806
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-8-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,2,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 785,
+                  "bottom": 841,
+                  "left": 1054,
+                  "right": 1110,
+                  "width": 56,
+                  "height": 56
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp\" srcset=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp 112w\" sizes=\"56px\" alt=\"CSR25\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR25"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+              "totalBytes": 22360,
+              "wastedBytes": 21837,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20269
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (56x56). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 16770
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-9-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,5,SECTION,2,NAV,2,A,0,SPAN,0,IMG",
+                "selector": "nav#programas > a > span.initiative-logo > img",
+                "boundingRect": {
+                  "top": 4819,
+                  "bottom": 4899,
+                  "left": 1100,
+                  "right": 1180,
+                  "width": 80,
+                  "height": 80
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp\" srcset=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp 112w\" sizes=\"80px\" alt=\"\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\" data-astro-cid-75bfm3rd=\"\">",
+                "nodeLabel": "nav#programas > a > span.initiative-logo > img"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+              "totalBytes": 22250,
+              "wastedBytes": 20159,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20159
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 339400
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "8185C1B885D3A3C639D4232AE7787BA3": {
+                    "url": "http://127.0.0.1:3138/",
+                    "navStartToEndTime": 23,
+                    "transferSize": 37118,
+                    "isLongest": true,
+                    "children": {
+                      "93461.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 19,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93461.31": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 24900,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93461.29": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93461.30": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 24112,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93461.6": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 23,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93461.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 19,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 54
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 160 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 161
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credits-mobile",
+    "url": "http://127.0.0.1:3138/creditos-de-plastico",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1501.7566,
+    "CLS": 0.008770439792457492,
+    "TBTms": 0,
+    "bytes": 1181103,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 80 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 59346,
+              "wastedPercent": 78.06982924198174,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 22127,
+              "wastedPercent": 98.01116229624381,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 81473,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 19 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 19813,
+            "wastedBytes": 19813
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 786 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-VIDEO",
+                "path": "1,HTML,1,BODY,2,MAIN,2,SECTION,0,DIV,0,DIV,0,FIGURE,0,DIV,0,VIDEO",
+                "selector": "div.process-video-media > figure.vbi > div.vbi__frame > video.vbi__video",
+                "boundingRect": {
+                  "top": 1305,
+                  "bottom": 1502,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 197
+                },
+                "snippet": "<video class=\"vbi__video\" controls=\"\" playsinline=\"\" preload=\"metadata\" width=\"1920\" height=\"1080\" src=\"/video/como-funciona-corsair-es.mp4\" poster=\"/video/poster-es.jpg\" aria-label=\"Vídeo: cómo funciona el reciclaje de plástico de Corsair\" data-astro-cid-o5pykkam=\"\" data-poster-reset-ready=\"true\">",
+                "nodeLabel": "Vídeo: cómo funciona el reciclaje de plástico de Corsair"
+              },
+              "url": "http://127.0.0.1:3138/video/poster-es.jpg",
+              "totalBytes": 510615,
+              "wastedBytes": 475444,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+                    "wastedBytes": 165015
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1920x1080) for its displayed dimensions (613x345). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 458651
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,2,DIV,1,DIV,0,IMG",
+                "selector": "div.container > div.page-intro-heading > div.corsair-connect-mark > img",
+                "boundingRect": {
+                  "top": 349,
+                  "bottom": 459,
+                  "left": 20,
+                  "right": 130,
+                  "width": 110,
+                  "height": 110
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr--badge-480-cfee52d2a0.we…\" srcset=\"/images/optimized/brand--csr--badge-112-cfee52d2a0.webp 112w, /images/opti…\" sizes=\"156px\" alt=\"Logo del programa de créditos de plástico CSR\" width=\"1254\" height=\"1254\" decoding=\"async\" data-astro-cid-l73ucuuy=\"\">",
+                "nodeLabel": "Logo del programa de créditos de plástico CSR"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-480-cfee52d2a0.webp",
+              "totalBytes": 210822,
+              "wastedBytes": 204646,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 172422
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (480x480) for its displayed dimensions (193x193). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 176915
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,0,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2215,
+                  "bottom": 2405,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a…\" srcset=\"/images/optimized/process--plastic--plastico-bala-sin-fondo-320-308d9ce48a…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Residuos de botellas de plástico prensados en balas\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Residuos de botellas de plástico prensados en balas"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+              "totalBytes": 104532,
+              "wastedBytes": 71776,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 66132
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x360) for its displayed dimensions (591x333). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 15363
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,2,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2887,
+                  "bottom": 3077,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp\" srcset=\"/images/optimized/process--clean--aceite-pirolisis-320-41cdc7fa43.webp 320…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Recipiente transparente con aceite de pirólisis\" width=\"1374\" height=\"1145\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Recipiente transparente con aceite de pirólisis"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp",
+              "totalBytes": 47506,
+              "wastedBytes": 29019,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (640x533) for its displayed dimensions (399x333). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 29019
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-8-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,1,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2551,
+                  "bottom": 2741,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp\" srcset=\"/images/optimized/process--clean--reactor-pirolisis-320-121fa55a00.webp 32…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Ilustración de un reactor industrial de pirólisis\" width=\"1774\" height=\"887\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Ilustración de un reactor industrial de pirólisis"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp",
+              "totalBytes": 58272,
+              "wastedBytes": 24139,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24139
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 805024
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "7FCC201539AA0C044B722B0E4A1B1904": {
+                    "url": "http://127.0.0.1:3138/creditos-de-plastico",
+                    "navStartToEndTime": 19,
+                    "transferSize": 30006,
+                    "isLongest": true,
+                    "children": {
+                      "93479.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 17,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93479.20": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 56,
+                            "transferSize": 24112,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93479.19": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 56,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93479.21": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 56,
+                            "transferSize": 24900,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93479.7": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 20,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93479.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 17,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 56
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 740 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "home-en-mobile",
+    "url": "http://127.0.0.1:3138/en",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1501.7259,
+    "CLS": 0,
+    "TBTms": 0,
+    "bytes": 837665,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 71 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 56290,
+              "wastedPercent": 74.05083274133713,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 16013,
+              "wastedPercent": 70.92930545712261,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 72303,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 23 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 23875,
+            "wastedBytes": 23875
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 511 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-1-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,0,DIV,0,IMG",
+                "selector": "div.container > figure.csr-hero-visual > div.csr-hero-stage > img.csr-hero-art",
+                "boundingRect": {
+                  "top": 653,
+                  "bottom": 948,
+                  "left": 46,
+                  "right": 339,
+                  "width": 293,
+                  "height": 295
+                },
+                "snippet": "<img class=\"csr-hero-art\" src=\"/images/optimized/brand--csr27--csr27-640-773eedc59a.webp\" srcset=\"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp 112w, /images/op…\" sizes=\"(max-width: 600px) calc(100vw - 90px), 470px\" alt=\"CSR27 plastic credit badge\" width=\"1305\" height=\"1205\" fetchpriority=\"high\" decoding=\"async\">",
+                "nodeLabel": "CSR27 plastic credit badge"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+              "totalBytes": 306964,
+              "wastedBytes": 295070,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 243924
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x591) for its displayed dimensions (278x257). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 249048
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-2-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,2,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-person",
+                "boundingRect": {
+                  "top": 3604,
+                  "bottom": 4074,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-person\" src=\"http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp\" srcset=\"/images/responsive/nuria-cutout-480.webp 480w, /images/responsive/nuria-cu…\" sizes=\"(max-width:850px) calc(100vw - 40px), 560px\" alt=\"Núria Gelabert smiling and clapping\" width=\"1000\" height=\"1000\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Núria Gelabert smiling and clapping"
+              },
+              "url": "http://127.0.0.1:3138/images/responsive/nuria-cutout-768.webp",
+              "totalBytes": 128536,
+              "wastedBytes": 107030,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24984
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (768x809) for its displayed dimensions (350x369). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 101841
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-3-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,0,DIV,0,FIGURE,0,IMG",
+                "selector": "section#quien > div.container > figure#nuria > img.nuria-sea",
+                "boundingRect": {
+                  "top": 3604,
+                  "bottom": 4074,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 470
+                },
+                "snippet": "<img class=\"nuria-sea\" src=\"/images/ocean.webp\" alt=\"\" width=\"1600\" height=\"1000\" loading=\"lazy\">",
+                "nodeLabel": "section#quien > div.container > figure#nuria > img.nuria-sea"
+              },
+              "url": "http://127.0.0.1:3138/images/ocean.webp",
+              "totalBytes": 55396,
+              "wastedBytes": 33674,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (793x1066) for its displayed dimensions (705x470). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 33674
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-4-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,3,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1072,
+                  "bottom": 1116,
+                  "left": 251,
+                  "right": 295,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8…\" srcset=\"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp 112w, /imag…\" sizes=\"56px\" alt=\"CSR26\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR26"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+              "totalBytes": 23946,
+              "wastedBytes": 23623,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 21855
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 20250
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-5-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,1,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1072,
+                  "bottom": 1116,
+                  "left": 147,
+                  "right": 191,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp\" srcset=\"/images/optimized/brand--csr24--badge-small-112-96697244ce.webp 112w\" sizes=\"56px\" alt=\"CSR24\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR24"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+              "totalBytes": 22408,
+              "wastedBytes": 22085,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20317
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 18950
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,1,FIGURE,1,FIGCAPTION,1,UL,2,LI,0,IMG",
+                "selector": "figcaption > ul.csr-badge-row > li > img",
+                "boundingRect": {
+                  "top": 1072,
+                  "bottom": 1116,
+                  "left": 199,
+                  "right": 243,
+                  "width": 44,
+                  "height": 44
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp\" srcset=\"/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp 112w\" sizes=\"56px\" alt=\"CSR25\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "CSR25"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+              "totalBytes": 22360,
+              "wastedBytes": 22037,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20269
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (112x112) for its displayed dimensions (44x44). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 18909
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,5,SECTION,2,NAV,2,A,0,SPAN,0,IMG",
+                "selector": "nav#programas > a > span.initiative-logo > img",
+                "boundingRect": {
+                  "top": 7785,
+                  "bottom": 7865,
+                  "left": 155,
+                  "right": 235,
+                  "width": 80,
+                  "height": 80
+                },
+                "snippet": "<img src=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp\" srcset=\"/images/optimized/brand--csr--badge-small-112-28a11511e6.webp 112w\" sizes=\"80px\" alt=\"\" width=\"112\" height=\"112\" loading=\"lazy\" decoding=\"async\" data-astro-cid-75bfm3rd=\"\">",
+                "nodeLabel": "nav#programas > a > span.initiative-logo > img"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+              "totalBytes": 22250,
+              "wastedBytes": 20159,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 20159
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 523678
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "76BA0067C0CAFAB3E4BC309D414FE4AE": {
+                    "url": "http://127.0.0.1:3138/en",
+                    "navStartToEndTime": 26,
+                    "transferSize": 36069,
+                    "isLongest": true,
+                    "children": {
+                      "93481.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 26,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93481.29": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 59,
+                            "transferSize": 24112,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93481.28": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 59,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93481.30": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 58,
+                            "transferSize": 24900,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93481.6": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 27,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93481.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 25,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 59
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 690 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credits-en-mobile",
+    "url": "http://127.0.0.1:3138/en/plastic-credits",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1501.9593,
+    "CLS": 0.04158038319859426,
+    "TBTms": 0,
+    "bytes": 1180579,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.5 s"
+      },
+      {
+        "id": "cumulative-layout-shift",
+        "title": "Cumulative Layout Shift",
+        "displayValue": "0.042",
+        "details": {
+          "type": "debugdata",
+          "items": [
+            {
+              "cumulativeLayoutShiftMainFrame": 0.04158038319859426,
+              "newEngineResultDiffered": false
+            }
+          ]
+        }
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 80 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 59346,
+              "wastedPercent": 78.06982924198174,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 22127,
+              "wastedPercent": 98.01116229624381,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 300,
+          "overallSavingsBytes": 81473,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 300,
+              "LCP": 300
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 19 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 19390,
+            "wastedBytes": 19390
+          }
+        }
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "displayValue": "Est savings of 871 KiB",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "node",
+              "valueType": "node",
+              "label": ""
+            },
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL",
+              "subItemsHeading": {
+                "key": "reason",
+                "valueType": "text"
+              }
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Resource Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings",
+              "subItemsHeading": {
+                "key": "wastedBytes",
+                "valueType": "bytes"
+              }
+            }
+          ],
+          "items": [
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-7-VIDEO",
+                "path": "1,HTML,1,BODY,2,MAIN,2,SECTION,0,DIV,0,DIV,0,FIGURE,0,DIV,0,VIDEO",
+                "selector": "div.process-video-media > figure.vbi > div.vbi__frame > video.vbi__video",
+                "boundingRect": {
+                  "top": 1317,
+                  "bottom": 1514,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 197
+                },
+                "snippet": "<video class=\"vbi__video\" controls=\"\" playsinline=\"\" preload=\"metadata\" width=\"1920\" height=\"1080\" src=\"/video/como-funciona-corsair-en.mp4\" poster=\"/video/poster-en.jpg\" aria-label=\"Video: how Corsair’s plastic recycling works\" data-astro-cid-o5pykkam=\"\" data-poster-reset-ready=\"true\">",
+                "nodeLabel": "Video: how Corsair’s plastic recycling works"
+              },
+              "url": "http://127.0.0.1:3138/video/poster-en.jpg",
+              "totalBytes": 510722,
+              "wastedBytes": 499238,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image’s download size",
+                    "wastedBytes": 165122
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (1920x1080) for its displayed dimensions (350x197). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 493751
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-6-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,0,SECTION,0,DIV,2,DIV,1,DIV,0,IMG",
+                "selector": "div.container > div.page-intro-heading > div.corsair-connect-mark > img",
+                "boundingRect": {
+                  "top": 349,
+                  "bottom": 459,
+                  "left": 20,
+                  "right": 130,
+                  "width": 110,
+                  "height": 110
+                },
+                "snippet": "<img src=\"http://127.0.0.1:3138/images/optimized/brand--csr--badge-480-cfee52d2a0.we…\" srcset=\"/images/optimized/brand--csr--badge-112-cfee52d2a0.webp 112w, /images/opti…\" sizes=\"156px\" alt=\"CSR plastic credit programme logo\" width=\"1254\" height=\"1254\" decoding=\"async\" data-astro-cid-l73ucuuy=\"\">",
+                "nodeLabel": "CSR plastic credit programme logo"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/brand--csr--badge-480-cfee52d2a0.webp",
+              "totalBytes": 210822,
+              "wastedBytes": 208805,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 172422
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (480x480) for its displayed dimensions (110x110). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 199750
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-8-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,0,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2210,
+                  "bottom": 2400,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a…\" srcset=\"/images/optimized/process--plastic--plastico-bala-sin-fondo-320-308d9ce48a…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Waste plastic bottles compressed into bales\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Waste plastic bottles compressed into bales"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+              "totalBytes": 104532,
+              "wastedBytes": 93836,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 66132
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x360) for its displayed dimensions (338x190). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 75416
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-9-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,1,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2546,
+                  "bottom": 2736,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp\" srcset=\"/images/optimized/process--clean--reactor-pirolisis-320-121fa55a00.webp 32…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Illustration of an industrial pyrolysis reactor\" width=\"1774\" height=\"887\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Illustration of an industrial pyrolysis reactor"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp",
+              "totalBytes": 58272,
+              "wastedBytes": 48064,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "Increasing the image compression factor could improve this image’s download size",
+                    "wastedBytes": 24139
+                  },
+                  {
+                    "reason": "This image file is larger than it needs to be (640x320) for its displayed dimensions (350x175). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 40844
+                  }
+                ]
+              }
+            },
+            {
+              "node": {
+                "type": "node",
+                "lhId": "page-10-IMG",
+                "path": "1,HTML,1,BODY,2,MAIN,3,SECTION,1,OL,2,LI,0,FIGURE,0,DIV,0,IMG",
+                "selector": "li > figure > div.process-stage-image > img",
+                "boundingRect": {
+                  "top": 2882,
+                  "bottom": 3072,
+                  "left": 20,
+                  "right": 370,
+                  "width": 350,
+                  "height": 190
+                },
+                "snippet": "<img src=\"/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp\" srcset=\"/images/optimized/process--clean--aceite-pirolisis-320-41cdc7fa43.webp 320…\" sizes=\"(max-width: 600px) calc(100vw - 40px), 390px\" alt=\"Transparent vessel containing pyrolysis oil\" width=\"1374\" height=\"1145\" loading=\"lazy\" decoding=\"async\">",
+                "nodeLabel": "Transparent vessel containing pyrolysis oil"
+              },
+              "url": "http://127.0.0.1:3138/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp",
+              "totalBytes": 47506,
+              "wastedBytes": 41469,
+              "subItems": {
+                "type": "subitems",
+                "items": [
+                  {
+                    "reason": "This image file is larger than it needs to be (640x533) for its displayed dimensions (228x190). Use responsive images to reduce the image download size.",
+                    "wastedBytes": 41469
+                  }
+                ]
+              }
+            }
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "wastedBytes": 891412
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "C3549B99060685F31842C1293F2D1D4D": {
+                    "url": "http://127.0.0.1:3138/en/plastic-credits",
+                    "navStartToEndTime": 14,
+                    "transferSize": 29375,
+                    "isLongest": true,
+                    "children": {
+                      "93491.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 11,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93491.21": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 24900,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93491.19": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93491.20": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 24112,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93491.7": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 15,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93491.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 11,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 50
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 720 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 751
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 301
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "businesses-mobile",
+    "url": "http://127.0.0.1:3138/creditos-de-plastico/empresas",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1801.1588,
+    "CLS": 0.001636511637550473,
+    "TBTms": 0,
+    "bytes": 248170,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.8 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "1.8 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 80 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 60950,
+              "wastedPercent": 80.17996684821217,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 20864,
+              "wastedPercent": 92.41672572643516,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 560,
+          "overallSavingsBytes": 81814,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 560,
+              "LCP": 560
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 20 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 20826,
+            "wastedBytes": 20826
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "2C463FEA744BABEF851674542575B453": {
+                    "url": "http://127.0.0.1:3138/creditos-de-plastico/empresas",
+                    "navStartToEndTime": 13,
+                    "transferSize": 31518,
+                    "isLongest": true,
+                    "children": {
+                      "93493.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 12,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93493.16": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 44,
+                            "transferSize": 24900,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93493.14": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 44,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93493.15": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 44,
+                            "transferSize": 24112,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93493.5": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 13,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93493.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 11,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 44
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 860 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 1051
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 451
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "individuals-mobile",
+    "url": "http://127.0.0.1:3138/creditos-de-plastico/particulares",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 1951.3456,
+    "CLS": 0.01736185609065428,
+    "TBTms": 0,
+    "bytes": 342345,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "2.0 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "2.0 s"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "displayValue": "2.0 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 80 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 60278,
+              "wastedPercent": 79.29591917278395,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 21339,
+              "wastedPercent": 94.52072997873849,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 560,
+          "overallSavingsBytes": 81617,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 560,
+              "LCP": 560
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 32 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 32256,
+            "wastedBytes": 32256
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "81432705A4149917EAF2F886F3DD02C4": {
+                    "url": "http://127.0.0.1:3138/creditos-de-plastico/particulares",
+                    "navStartToEndTime": 19,
+                    "transferSize": 48579,
+                    "isLongest": true,
+                    "children": {
+                      "93505.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 17,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93505.14": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-700-normal.CEOla-zY.woff2",
+                            "navStartToEndTime": 1108,
+                            "transferSize": 18660,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93505.12": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-400-normal.6IfK1voy.woff2",
+                            "navStartToEndTime": 1108,
+                            "transferSize": 18416,
+                            "children": {}
+                          },
+                          "93505.15": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93505.17": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 24900,
+                            "children": {}
+                          },
+                          "93505.16": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 50,
+                            "transferSize": 24112,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93505.5": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 19,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93505.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 17,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 1108
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 860 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 1051
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 451
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "documentation-mobile",
+    "url": "http://127.0.0.1:3138/documentacion",
+    "mode": "Lighthouse lab / simulated",
+    "scores": {
+      "performance": 96,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "LCPms": 2551.6971000000003,
+    "CLS": 0.004008210040896863,
+    "TBTms": 0,
+    "bytes": 239795,
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "1.8 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "2.6 s"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "displayValue": "2.6 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "displayValue": "Est savings of 81 KiB",
+        "details": {
+          "type": "opportunity",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedBytes",
+              "valueType": "bytes",
+              "label": "Est Savings"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "wastedBytes": 61263,
+              "wastedPercent": 80.59173310179703,
+              "totalBytes": 76016
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "wastedBytes": 21877,
+              "wastedPercent": 96.90379163713678,
+              "totalBytes": 22576
+            }
+          ],
+          "overallSavingsMs": 600,
+          "overallSavingsBytes": 83140,
+          "sortedBy": [
+            "wastedBytes"
+          ],
+          "debugData": {
+            "type": "debugdata",
+            "metricSavings": {
+              "FCP": 560,
+              "LCP": 600
+            }
+          }
+        }
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "displayValue": "Est savings of 15 KiB",
+        "details": {
+          "type": "checklist",
+          "items": {
+            "noRedirects": {
+              "label": "Avoids redirects",
+              "value": true
+            },
+            "serverResponseIsFast": {
+              "label": "Server responds quickly (observed 1 ms)",
+              "value": true
+            },
+            "usesCompression": {
+              "label": "No compression applied",
+              "value": false
+            }
+          },
+          "debugData": {
+            "type": "debugdata",
+            "redirectDuration": 0,
+            "serverResponseTime": 1,
+            "uncompressedResponseBytes": 15214,
+            "wastedBytes": 15214
+          }
+        }
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree",
+        "details": {
+          "type": "list",
+          "items": [
+            {
+              "type": "list-section",
+              "value": {
+                "type": "network-tree",
+                "chains": {
+                  "2730832C75959C5A321DC379894D43EA": {
+                    "url": "http://127.0.0.1:3138/documentacion",
+                    "navStartToEndTime": 27,
+                    "transferSize": 23143,
+                    "isLongest": true,
+                    "children": {
+                      "93512.3": {
+                        "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+                        "navStartToEndTime": 26,
+                        "transferSize": 76478,
+                        "isLongest": true,
+                        "children": {
+                          "93512.17": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-600-normal.LgqL8muc.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 24900,
+                            "isLongest": true,
+                            "children": {}
+                          },
+                          "93512.15": {
+                            "url": "http://127.0.0.1:3138/_astro/fraunces-latin-500-normal.DnGCNyPD.woff2",
+                            "navStartToEndTime": 54,
+                            "transferSize": 18448,
+                            "children": {}
+                          },
+                          "93512.16": {
+                            "url": "http://127.0.0.1:3138/_astro/inter-latin-400-normal.C38fXH4l.woff2",
+                            "navStartToEndTime": 53,
+                            "transferSize": 24112,
+                            "children": {}
+                          }
+                        }
+                      },
+                      "93512.5": {
+                        "url": "http://127.0.0.1:3138/_astro/Layout.astro_astro_type_script_index_0_lang.xEse50Ho.js",
+                        "navStartToEndTime": 27,
+                        "transferSize": 20796,
+                        "children": {}
+                      },
+                      "93512.2": {
+                        "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+                        "navStartToEndTime": 25,
+                        "transferSize": 23037,
+                        "children": {}
+                      }
+                    }
+                  }
+                },
+                "longestChain": {
+                  "duration": 54
+                }
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnected origins",
+              "description": "[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.",
+              "value": {
+                "type": "text",
+                "value": "No origins were preconnected"
+              }
+            },
+            {
+              "type": "list-section",
+              "title": "Preconnect candidates",
+              "description": "Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4",
+              "value": {
+                "type": "text",
+                "value": "No additional origins are good candidates for preconnecting"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "displayValue": "Est savings of 860 ms",
+        "details": {
+          "type": "table",
+          "headings": [
+            {
+              "key": "url",
+              "valueType": "url",
+              "label": "URL"
+            },
+            {
+              "key": "totalBytes",
+              "valueType": "bytes",
+              "label": "Transfer Size"
+            },
+            {
+              "key": "wastedMs",
+              "valueType": "timespanMs",
+              "label": "Duration"
+            }
+          ],
+          "items": [
+            {
+              "url": "http://127.0.0.1:3138/_astro/PageIntro.BqyIWkDQ.css",
+              "totalBytes": 76478,
+              "wastedMs": 1051
+            },
+            {
+              "url": "http://127.0.0.1:3138/_astro/_..DLUYXJz1.css",
+              "totalBytes": 23037,
+              "wastedMs": 451
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

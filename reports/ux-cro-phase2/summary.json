@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "phase": 2,
+  "pages": [
+    {
+      "key": "empresas",
+      "title": "Empresas",
+      "before": "Presentación → casos prácticos → preparación → ejemplo de comunicación → normativa y fuentes → contacto.",
+      "after": "Presentación → solución y necesidades → preparación → servicio y documentación → casos y comunicación → normativa y fuentes → respaldo industrial → contacto.",
+      "why": "La empresa conoce el alcance del servicio y la documentación prevista antes de los ejemplos y del detalle normativo."
+    },
+    {
+      "key": "particulares",
+      "title": "Particulares",
+      "before": "Servicio → recorrido → documentos → dudas → historia, gráfica y comparación del carbono → fuentes → contacto.",
+      "after": "Servicio → recorrido y acceso al proceso industrial → documentos → acompañamiento y dudas con acceso al contacto → ampliación opcional del carbono → fuentes → contacto.",
+      "why": "La información complementaria conserva todos sus datos y enlaces, y puede abrirse sin interrumpir la explicación principal del servicio."
+    },
+    {
+      "key": "creditos",
+      "title": "Créditos de plástico",
+      "before": "Presentación → vídeo → etapas industriales → reactor opcional → crédito CSR → documentación → perfiles y contacto.",
+      "after": "Presentación → necesidad → vídeo → etapas industriales → reactor opcional → crédito CSR → documentación → perfiles y contacto.",
+      "why": "El contexto inicial conecta la necesidad con la explicación industrial; el vídeo, el reactor y el resto de recursos permanecen en su orden original."
+    }
+  ],
+  "files": [
+    "src/editorial/BusinessPractice.astro",
+    "src/editorial/Individuals.astro",
+    "src/editorial/Detail.astro",
+    "scripts/verify.mjs",
+    "scripts/verify-ux-cro-phase2.mjs",
+    "scripts/capture-ux-cro-phase2.mjs"
+  ],
+  "build": "passed",
+  "typecheck": {
+    "files": 89,
+    "errors": 0,
+    "warnings": 0
+  },
+  "seo": "passed",
+  "targetResponsiveCases": 42,
+  "generalResponsiveCases": 280,
+  "accessibilityChecks": 12,
+  "metadataUnchanged": 41,
+  "unrelatedMainUnchanged": 35,
+  "protectedFiles": 419,
+  "issueFixed": "Complementary carbon heading overflow at 320px",
+  "pending": [
+    "Real form delivery remains disabled",
+    "Call booking label remains unchanged",
+    "Phase 3 requires authorisation"
+  ],
+  "committed": false,
+  "deployed": false
+}

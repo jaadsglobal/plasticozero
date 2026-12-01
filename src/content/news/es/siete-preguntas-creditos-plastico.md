@@ -10,7 +10,7 @@ sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
 readingMinutes: 3
 ---
 
-Antes de elegir un servicio de créditos de plástico, necesitas conocer su alcance, sus condiciones y la forma de comprobar el trabajo. Estas siete preguntas te ayudan a comparar propuestas con la misma información.
+Antes de elegir un [servicio de créditos de plástico](/creditos-de-plastico/particulares#que-contratas), necesitas conocer su alcance, sus condiciones y la forma de comprobar el trabajo. Estas siete preguntas te ayudan a comparar propuestas con la misma información.
 
 ## 1. ¿Qué actividad estoy apoyando?
 

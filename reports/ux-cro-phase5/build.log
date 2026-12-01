@@ -1,0 +1,68 @@
+
+> nuria-gelabert@2.0.0 build
+> node scripts/build-assets.mjs && astro build && node scripts/build-sitemap.mjs && node scripts/check-seo.mjs && node scripts/check-media-seo.mjs
+
+Responsive images: 45 originals preserved; 0 WebP variants generated.
+21:56:53 [types] Generated 27ms
+21:56:53 [build] output: "static"
+21:56:53 [build] mode: "static"
+21:56:53 [build] directory: /Users/juanguillermomarquezperez/LANDING PREMIUM NÚRIA GELABERT/dist/
+21:56:53 [build] Collecting build info...
+21:56:53 [build] ✓ Completed in 34ms.
+21:56:53 [build] Building static entrypoints...
+21:56:53 [vite] ✓ built in 187ms
+21:56:53 [vite] ✓ built in 225ms
+21:56:53 [build] Rearranging server assets...
+
+ generating static routes
+21:56:53   ├─ /404.html (+4ms)
+21:56:53   ├─ /errors/404-en.html (+1ms)
+21:56:53   ├─ /robots.txt (+1ms)
+21:56:53   ├─ /corsair-connect.html (+2ms)
+21:56:53   ├─ /en/corsair-connect.html (+1ms)
+21:56:53   ├─ /index.html (+2ms)
+21:56:53   ├─ /en.html (+1ms)
+21:56:53   ├─ /corsair-capital.html (+1ms)
+21:56:53   ├─ /en/corsair-capital.html (+1ms)
+21:56:53   ├─ /corsair.html (+1ms)
+21:56:53   ├─ /en/corsair.html (+1ms)
+21:56:53   ├─ /creditos-de-plastico.html (+1ms)
+21:56:53   ├─ /en/plastic-credits.html (+5ms)
+21:56:53   ├─ /creditos-de-plastico/empresas.html (+1ms)
+21:56:53   ├─ /en/plastic-credits/businesses.html (+1ms)
+21:56:53   ├─ /creditos-de-plastico/particulares.html (+3ms)
+21:56:53   ├─ /en/plastic-credits/individuals.html (+1ms)
+21:56:53   ├─ /documentacion.html (+1ms)
+21:56:53   ├─ /en/documentation.html (+0ms)
+21:56:53   ├─ /comunidad.html (+0ms)
+21:56:53   ├─ /en/community.html (+0ms)
+21:56:53   ├─ /noticias.html (+1ms)
+21:56:53   ├─ /en/news.html (+1ms)
+21:56:53   ├─ /noticias/acuerdo-corsair-shell.html (+1ms)
+21:56:53   ├─ /en/news/corsair-shell-agreement.html (+1ms)
+21:56:53   ├─ /gracias.html (+0ms)
+21:56:53   ├─ /en/thank-you.html (+1ms)
+21:56:53   ├─ /aviso-legal.html (+0ms)
+21:56:53   ├─ /en/legal-notice.html (+0ms)
+21:56:53   ├─ /privacidad.html (+0ms)
+21:56:53   ├─ /en/privacy.html (+0ms)
+21:56:53   ├─ /cookies.html (+0ms)
+21:56:53   ├─ /en/cookies.html (+0ms)
+21:56:53   ├─ /noticias/proceso-industrial-corsair.html (+1ms)
+21:56:53   ├─ /en/news/corsair-industrial-process.html (+0ms)
+21:56:53   ├─ /noticias/trazabilidad-documentos-creditos-plastico.html (+1ms)
+21:56:53   ├─ /en/news/plastic-credit-traceability-documents.html (+11ms)
+21:56:53   ├─ /noticias/siete-preguntas-creditos-plastico.html (+1ms)
+21:56:53   ├─ /en/news/seven-questions-plastic-credits.html (+1ms)
+21:56:53   ├─ /noticias/preparar-iniciativa-plastico-empresa.html (+1ms)
+21:56:53   ├─ /en/news/preparing-business-plastic-initiative.html (+0ms)
+21:56:53   ├─ /noticias/directiva-2024-825-afirmaciones-ambientales.html (+1ms)
+21:56:53   ├─ /en/news/directive-2024-825-environmental-claims.html (+1ms)
+21:56:53 ✓ Completed in 66ms.
+
+21:56:53 [build] ✓ Completed in 585ms.
+21:56:53 [build] 42 page(s) built in 638ms
+21:56:53 [build] Complete!
+SEO PASS: 40 static bilingual pages, including nested URLs, canonical/hreflang, JSON-LD, headings, internal links and sitemap.
+MEDIA SEO PASS: 40 pages, 130 image occurrences, 22 unique images, 2 bilingual video pages with static VideoObject and accessible media assets.
+Video uploadDate: set PUBLIC_VIDEO_UPLOAD_DATE to the real first publication date when publishing; no date has been invented.

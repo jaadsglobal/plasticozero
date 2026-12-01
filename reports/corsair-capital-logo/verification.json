@@ -1,0 +1,82 @@
+[
+  {
+    "path": "/",
+    "lang": "es",
+    "width": 390,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-224-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "contain",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/en",
+    "lang": "en",
+    "width": 390,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-224-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "contain",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/corsair-capital",
+    "lang": "es",
+    "width": 390,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-480-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "fill",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/en/corsair-capital",
+    "lang": "en",
+    "width": 390,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-480-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "fill",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/",
+    "lang": "es",
+    "width": 1440,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-224-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "contain",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/en",
+    "lang": "en",
+    "width": 1440,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-224-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "contain",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/corsair-capital",
+    "lang": "es",
+    "width": 1440,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-480-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "fill",
+    "bg": "rgb(32, 62, 88)"
+  },
+  {
+    "path": "/en/corsair-capital",
+    "lang": "en",
+    "width": 1440,
+    "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "current": "http://127.0.0.1:3140/images/optimized/brand--corsair-capital--corsair-capital-dorado-480-490cb5ea2c.webp",
+    "loaded": true,
+    "fit": "fill",
+    "bg": "rgb(32, 62, 88)"
+  }
+]

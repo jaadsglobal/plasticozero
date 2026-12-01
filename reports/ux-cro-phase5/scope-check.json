@@ -1,0 +1,22 @@
+{
+  "changedExisting": [
+    "scripts/verify.mjs",
+    "scripts/preview.mjs",
+    "src/editorial/PageIntro.astro",
+    "src/editorial/Detail.astro",
+    "src/content/news/en/directive-2024-825-environmental-claims.md",
+    "src/content/news/en/preparing-business-plastic-initiative.md",
+    "src/components/ContactForm.astro",
+    "src/scripts/client.ts",
+    "src/pages/404.astro"
+  ],
+  "new": [
+    "src/editorial/NotFound.astro",
+    "src/scripts/form-receipt.ts",
+    "src/pages/errors/404-en.astro",
+    "scripts/verify-ux-cro-phase5.mjs"
+  ],
+  "protectedPublicAssetsUnchanged": true,
+  "deploymentConfigUnchanged": true,
+  "notes": "Comparison with the start of Phase 5, not with HEAD; earlier phases remain uncommitted."
+}

@@ -9,7 +9,52 @@ const cases=es?[
 ['A supplier facing an ESG questionnaire','Explain the scope of every piece of evidence','A customer asks for sustainability evidence. The supplier organises material and waste data and presents the voluntary contribution as a specific activity. It attaches the relevant document and explains its period, avoiding the suggestion that one certificate answers every part of the questionnaire.'],
 ['A company preparing its report','Connect the activity to its records','The sustainability team needs a verifiable description. It defines the objective, keeps service terms and links every communicated quantity to evidence. The reporting owner reviews the wording and treatment in the report without attributing an automatic emissions reduction to the credit.']];
 const prepare=es?['Actividad, producto o centro al que se refiere la iniciativa.','Periodo y objetivo del proyecto.','Cantidades conocidas, unidades y método de estimación.','Fichas de envases o materiales y registros de compras.','Información de proveedores y gestión de residuos ya disponible.','Persona responsable, presupuesto orientativo y dudas pendientes.']:['Activity, product or site covered by the initiative.','Project period and objective.','Known quantities, units and estimation method.','Packaging or material specifications and purchase records.','Existing supplier and waste-management information.','Project owner, indicative budget and outstanding questions.'];
+const serviceSteps=es?[
+ ['Definir la propuesta','Actividad, cantidad, periodo, coste y condiciones que se aceptan.'],
+ ['Confirmar la participación','Conservar la confirmación y la referencia del servicio.'],
+ ['Seguir el trabajo','Consultar las actualizaciones y la entrega de créditos según las condiciones acordadas.']
+]:[
+ ['Define the proposal','The activity, quantity, period, cost and terms to be accepted.'],
+ ['Confirm participation','Keep the confirmation and service reference.'],
+ ['Follow the work','Check updates and credit delivery under the agreed terms.']
+];
+const serviceDocuments=es?[
+ ['Confirmación','La propuesta y las condiciones aceptadas.'],
+ ['Seguimiento','La actividad y las cantidades comunicadas, con sus periodos y referencias.'],
+ ['Certificado de aportación','El documento emitido según el procedimiento del programa y el alcance que describe.']
+]:[
+ ['Confirmation','The proposal and accepted terms.'],
+ ['Progress information','Reported activity and quantities, with their periods and references.'],
+ ['Contribution certificate','The document issued under the programme’s procedure and the scope it describes.']
+];
+
 ---
-<Chapter id="casos-practicos" label={es?'EN LA PRÁCTICA':'IN PRACTICE'} title={es?'Tres situaciones. Un punto de partida concreto.':'Three situations. A concrete starting point.'}><p class="caption-text">{es?'Tres situaciones habituales, con ejemplos orientativos.':'Three common situations, with illustrative examples.'}</p><div class="business-cases">{cases.map(([label,title,body],i)=><article><PhotoSlot lang={lang} name={(['businessPackaging','businessSupplier','businessReporting'] as const)[i]}><ProcessVisual step={[1,4,0][i]}/></PhotoSlot><p class="eyebrow">0{i+1} / {label}</p><h3>{title}</h3><p>{body}</p></article>)}</div></Chapter>
+<Chapter id="solucion-empresas" label={es?'LA SOLUCIÓN PARA TU EMPRESA':'THE SOLUTION FOR YOUR BUSINESS'} title={es?'Apoyar una actuación concreta sobre el plástico.':'Support a specific activity on plastic waste.'}>
+ <div class="split business-fit-copy"><p>{es?'A través del servicio CSR puedes financiar una actuación de retirada y reciclaje de plástico. La propuesta debe concretar la cantidad, el periodo, las condiciones y la documentación prevista. Núria te acompaña a revisarla antes de decidir.':'Through the CSR service, you can fund a plastic removal and recycling activity. The proposal should specify the quantity, period, terms and planned documentation. Núria helps you review it before deciding.'}</p><p>{es?'Puede encajar si tu empresa trabaja con envases, responde a un cuestionario ESG o prepara su informe de sostenibilidad. La aportación voluntaria se describe con su propio alcance y por separado de las obligaciones de la empresa.':'It may be relevant if your business uses packaging, responds to an ESG questionnaire or prepares its sustainability report. The voluntary contribution is described within its own scope and separately from the business’s obligations.'}</p></div>
+</Chapter>
 <Chapter id="preparar" label={es?'TU PRIMERA CONVERSACIÓN':'YOUR FIRST CONVERSATION'} title={es?'La información que conviene preparar.':'Information worth preparing.'} dark><div class="split"><p>{es?'Puedes empezar con información incompleta. Señalar qué sabes, qué has estimado y qué falta ayuda a construir una propuesta comprensible.':'You can start with incomplete information. Identifying what you know, what you estimated and what is missing helps build a clear proposal.'}</p><ul class="preparation-list">{prepare.map(item=><li>{item}</li>)}</ul></div></Chapter>
+
+<Chapter id="servicio-empresas" label={es?'EL RECORRIDO DEL SERVICIO':'THE SERVICE JOURNEY'} title={es?'De la propuesta al seguimiento.':'From proposal to progress updates.'}>
+ <div class="split business-service-overview"><ol class="business-service-steps">{serviceSteps.map(([title,body],i)=><li><span class="card-index" aria-hidden="true">0{i+1}</span><div><strong>{title}</strong><p>{body}</p></div></li>)}</ol><article id="documentacion-empresas" aria-labelledby="business-documents-title"><h3 id="business-documents-title">{es?'Qué documentación puedes recibir.':'Which documents you can receive.'}</h3><dl class="business-service-documents">{serviceDocuments.map(([title,body])=><div><dt>{title}</dt><dd>{body}</dd></div>)}</dl><p class="body-context">{es?'El alcance, los plazos y los documentos disponibles se determinan en las condiciones del servicio. Un registro digital no sustituye la comprobación del trabajo físico.':'Scope, timing and available documents are determined by the service terms. A digital record does not replace verification of the physical work.'}</p><a class="arrow-link" href={routes.documentation[lang]}>{es?'Consultar la documentación y su alcance ↗':'Review the documentation and its scope ↗'}</a></article></div>
+</Chapter>
+<Chapter id="casos-practicos" label={es?'EN LA PRÁCTICA':'IN PRACTICE'} title={es?'Tres situaciones. Un punto de partida concreto.':'Three situations. A concrete starting point.'}><p class="caption-text">{es?'Tres situaciones habituales, con ejemplos orientativos.':'Three common situations, with illustrative examples.'}</p><div class="business-cases">{cases.map(([label,title,body],i)=><article><PhotoSlot lang={lang} name={(['businessPackaging','businessSupplier','businessReporting'] as const)[i]}><ProcessVisual step={[1,4,0][i]}/></PhotoSlot><p class="eyebrow">0{i+1} / {label}</p><h3>{title}</h3><p>{body}</p></article>)}</div></Chapter>
+
 <Chapter id="ejemplo-comunicacion" label={es?'COMUNICAR CON PRECISIÓN':'COMMUNICATE PRECISELY'} title={es?'Cuenta una actuación. Acompáñala de pruebas.':'Describe an activity. Support it with evidence.'}><div class="communication-example"><span class="eyebrow">{es?'EJEMPLO DE REDACCIÓN · ADAPTAR A LOS DOCUMENTOS REALES':'WORDING EXAMPLE · ADAPT TO ACTUAL DOCUMENTS'}</span><blockquote>{es?'«Durante el periodo indicado en la documentación, nuestra empresa ha financiado una actuación de recogida y reciclaje de plástico a través del programa CSR de Corsair. La cantidad, las actividades y el alcance respaldados se detallan en los documentos del servicio».':'“During the period stated in the documentation, our company funded a plastic collection and recycling activity through Corsair’s CSR program. The supported quantity, activities and scope are detailed in the service documents.”'}</blockquote><p>{es?'Usa esta formulación solo si coincide con el servicio y las evidencias recibidas. Sustituye las referencias generales por la cantidad, el periodo y los enlaces que realmente puedas documentar.':'Use this wording only if it matches the service and the evidence received. Replace general references with the quantity, period and links you can actually document.'}</p></div><a class="arrow-link" href={routes.documentation[lang]}>{es?'Aprender a leer la documentación ↗':'Learn to read the documentation ↗'}</a></Chapter>
+
+<style>
+.business-fit-copy>p{margin-top:0}
+.business-service-overview{align-items:start}
+.business-service-steps{list-style:none;padding:0;margin:0}
+.business-service-steps li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:18px;border-top:1px solid var(--line);padding:20px 0}
+.business-service-steps .card-index{font-size:12px;padding-top:3px}
+.business-service-steps strong{font-size:17px;font-weight:600;color:var(--navy)}
+.business-service-steps p{font-size:16px;line-height:1.75;margin:8px 0 0}
+.business-service-overview>article{min-width:0;scroll-margin-top:130px}
+.business-service-overview h3{font-size:clamp(27px,3vw,34px);line-height:1.25;margin:0 0 24px}
+.business-service-documents{margin:0}
+.business-service-documents>div{border-top:1px solid var(--line);padding:16px 0}
+.business-service-documents dt{font-size:16px;font-weight:600;color:var(--navy)}
+.business-service-documents dd{font-size:16px;line-height:1.75;margin:6px 0 0}
+.business-service-overview .arrow-link{display:inline-block;font-size:15px}
+@media(max-width:850px){.business-service-overview{gap:36px}}
+</style>

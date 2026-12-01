@@ -1,0 +1,12 @@
+
+> nuria-gelabert@2.0.0 verify
+> node scripts/verify.mjs
+
+PASS: all routes ES/EN at 320px
+PASS: all routes ES/EN at 375px
+PASS: all routes ES/EN at 390px
+PASS: all routes ES/EN at 430px
+PASS: all routes ES/EN at 768px
+PASS: all routes ES/EN at 1024px
+PASS: all routes ES/EN at 1440px
+PASS: static content, navigation, translations, 301 redirects, responsive, axe, CSR hero automatic animation/reduced motion, reactor, news filters and passive form checks.

@@ -16,6 +16,8 @@ Before requesting a proposal, bring your initiative’s information together in 
 
 First choose the scope: a packaging brand, a product line, a workplace or an annual initiative. Then write down what you want to understand or support. Another department should be able to understand that sentence without reconstructing the whole conversation.
 
+As an example of preparation, a brand can gather its packaging specifications; a supplier can organise its client’s ESG questionnaire; and a business preparing its report can identify the section where it will document the activity. These are illustrative situations, not client cases or achieved results.
+
 ## Prepare an information sheet
 
 We suggest starting with six fields: participating entity, activity considered, period, materials, available data and responsible person. Beside each quantity, state whether it comes from a measurement, invoice, supplier specification or estimate. Keep the source so that someone else can follow the reasoning.
@@ -30,7 +32,7 @@ The European waste hierarchy prioritises waste prevention. Your project sheet ca
 
 ## Request a proposal you can check
 
-Ask for the service scope, quantity, period, financial terms, schedule and planned documents. Request a distinction between confirmed information and elements depending on future activity. Then compare the proposal with your initial information sheet: does it answer your goal or change it?
+Ask for the [service scope](/en/plastic-credits/businesses#servicio-empresas), quantity, period, financial terms, schedule and planned documents. Request a distinction between confirmed information and elements depending on future activity. Then compare the proposal with your initial information sheet: does it answer your goal or change it?
 
 Before approving a communication, prepare a folder containing the evidence for each statement. A working sentence can follow this structure: activity supported, documented quantity, period and a reference readers can consult. It should not be filled with fictional figures presented as real results.
 

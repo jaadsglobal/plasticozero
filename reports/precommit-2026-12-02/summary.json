@@ -1,0 +1,33 @@
+{
+  "scope": "Local review before commit; no deployment or form activation",
+  "build": "PASS: 42 generated documents, 40 bilingual routes",
+  "typecheck": "PASS: 92 files, zero errors, warnings or hints",
+  "seo": "PASS: canonical, hreflang, JSON-LD, headings, links and sitemap",
+  "responsive": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1440
+  ],
+  "accessibilityAutomatedPages": 36,
+  "media": "PASS: 180 image occurrences decoded, 54 image manifest entries and 237 responsive variants exist; nine new public assets matched to source originals by SHA-256; both videos play and return to poster",
+  "receiptContractCases": 28,
+  "thanksCases": 10,
+  "additionalResponsiveChecks": 56,
+  "additionalAccessibilityChecks": 16,
+  "externalFormSubmissions": 0,
+  "reviewCorrectionsRequired": false,
+  "knownDeferredItems": [
+    "Form receiver and launch connections remain inactive",
+    "Legal holder and privacy information require validation",
+    "CSR26 / CSR27 resource harmonisation awaits confirmation",
+    "Video uploadDate and article publication dates must reflect actual publication"
+  ],
+  "captures": [
+    "news-current-390.png",
+    "news-current-1440.png"
+  ]
+}

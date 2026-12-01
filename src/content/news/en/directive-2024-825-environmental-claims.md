@@ -16,7 +16,7 @@ An environmental claim should make clear which activity took place, who it conce
 
 Directive (EU) 2024/825 amends consumer-protection rules. Among other matters, it strengthens treatment of generic environmental claims and statements extending a limited benefit to an entire business or product. Article 4 sets 27 September 2026 as the date for applying national measures.
 
-A specific claim also requires checking the applicable national rules and the scope and intended use of the message.
+The European Commission provides information and frequently asked questions about this framework. A specific claim also requires checking the applicable national rules and the scope and intended use of the message.
 
 ## A method for reviewing your sentence
 
@@ -36,7 +36,7 @@ Describe the contribution through its scope and documents, without turning it in
 
 ## A shared review
 
-Núria can help organise questions about the service and available documentation. Final wording for a label, advertisement or report should be coordinated with the people handling your business’s communications and compliance. The purpose of preparing the information is to let everyone review the same facts, with the same references and scope.
+Núria can help organise questions about [the service](/en/plastic-credits/businesses#servicio-empresas) and [available documentation](/en/documentation#evidencias). Final wording for a label, advertisement or report should be coordinated with the people handling your business’s communications and compliance. The purpose of preparing the information is to let everyone review the same facts, with the same references and scope.
 
 ## Sources
 

@@ -6,7 +6,7 @@ const redirect=(res,target,query='')=>{const [path,hash]=target.split('#');res.w
 createServer(async(req,res)=>{try{const url=new URL(req.url,'http://localhost');let path=decodeURIComponent(url.pathname);if(!['GET','HEAD'].includes(req.method)){res.writeHead(405,security).end();return}
  const clean=path.replace(/\.html$/,'').replace(/\/$/,'')||'/';if(legacyRedirects[clean]){redirect(res,legacyRedirects[clean],url.search);return}if(clean!==path&&(known.has(clean)||path.endsWith('/'))){redirect(res,clean,url.search);return}
  const base=resolve(root,'.'+path);if(base!==root&&!base.startsWith(root+sep)){res.writeHead(403,security).end();return}const candidates=known.has(path)?(path==='/'?[resolve(root,'index.html')]:[base+'.html']):[base];let file;for(const candidate of candidates){try{if((await stat(candidate)).isFile()){file=candidate;break}}catch{}}
- if(!file){res.writeHead(404,{...security,'Content-Type':types['.html']}).end(await readFile(resolve(root,'404.html')));return}if(extname(file)==='.mp4'){
+ if(!file){res.writeHead(404,{...security,'Content-Type':types['.html']}).end(await readFile(resolve(root,path.startsWith('/en/')?'errors/404-en.html':'404.html')));return}if(extname(file)==='.mp4'){
  const {size}=await stat(file);const headers={...security,'Content-Type':'video/mp4','Accept-Ranges':'bytes','Cache-Control':'no-cache'};
  const range=req.headers.range;
  if(range){const match=/^bytes=(\d*)-(\d*)$/.exec(range);let start=0,end=size-1;

@@ -1,0 +1,63 @@
+[
+  {
+    "test": "skip link keyboard",
+    "lang": "es",
+    "skip": "Ir al contenido",
+    "after": {
+      "hash": "#contenido",
+      "active": "<body data-lang=\"es\" data-page=\"home\" data-gtm=\"\"><a class=\"skip-link\" href=\"#contenido\">Ir al contenido</a><header class=\"header header-scrolled\"><div class=\"container header-inner\"><a class=\"brand p",
+      "scrollY": 0
+    },
+    "next": {
+      "tag": "A",
+      "text": "Solicitar información",
+      "inMain": true
+    }
+  },
+  {
+    "test": "audio stream hints",
+    "lang": "es",
+    "audioBytes": 27043,
+    "videoBytes": 497800,
+    "textTracks": 0
+  },
+  {
+    "test": "all five evidence accordions keyboard toggled",
+    "lang": "es",
+    "total": 5,
+    "open": 4
+  },
+  {
+    "test": "skip link keyboard",
+    "lang": "en",
+    "skip": "Skip to content",
+    "after": {
+      "hash": "#contenido",
+      "active": "<body data-lang=\"en\" data-page=\"home\" data-gtm=\"\"><a class=\"skip-link\" href=\"#contenido\">Skip to content</a><header class=\"header header-scrolled\"><div class=\"container header-inner\"><a class=\"brand p",
+      "scrollY": 0
+    },
+    "next": {
+      "tag": "A",
+      "text": "Request information",
+      "inMain": true
+    }
+  },
+  {
+    "test": "audio stream hints",
+    "lang": "en",
+    "audioBytes": 28947,
+    "videoBytes": 496783,
+    "textTracks": 0
+  },
+  {
+    "test": "all five evidence accordions keyboard toggled",
+    "lang": "en",
+    "total": 5,
+    "open": 4
+  },
+  {
+    "test": "favicon response",
+    "status": 200,
+    "contentType": "application/octet-stream"
+  }
+]

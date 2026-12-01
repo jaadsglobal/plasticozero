@@ -8,7 +8,7 @@ export const photos:Record<PhotoKey,{src:string;alt:{es:string;en:string}}>={
  businessPackaging:{src:'',alt:{es:'',en:''}},
  businessSupplier:{src:'',alt:{es:'',en:''}},
  businessReporting:{src:'',alt:{es:'',en:''}},
- community:{src:'',alt:{es:'',en:''}},
+ community:{src:'/images/community/colaboraciones/colaboraciones-economia-circular-plasticozero.png',alt:{es:'Escena de colaboración sobre economía circular y créditos CSR de PlasticoZero',en:'Collaboration scene about the circular economy and PlasticoZero CSR credits'}},
 };
 // Original assets supplied by Núria. Keep empty until the exact files are available.
 export const programmeImages={
@@ -57,4 +57,4 @@ export const brandLogo={src:'/images/brand/plasticozero/editorial/logo-plasticoz
 
 export const corsairConnectLogo={src:'/images/brand/corsair-connect/corsair-connect.png',width:2172,height:724,alt:'Corsair Connect'} as const;
 
-export const corsairCapitalLogo={src:'/images/brand/corsair-capital/corsair-capital.png',width:2172,height:724,alt:'Corsair Capital'} as const;
+export const corsairCapitalLogo={src:'/images/brand/corsair-capital/corsair-capital-dorado.png',width:2172,height:724,alt:'Corsair Capital'} as const;

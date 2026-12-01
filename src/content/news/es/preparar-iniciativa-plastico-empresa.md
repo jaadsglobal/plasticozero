@@ -32,7 +32,7 @@ La jerarquía europea de residuos da prioridad a prevenir residuos. Por eso la f
 
 ## Pide una propuesta que puedas contrastar
 
-Solicita el alcance del servicio, la cantidad, el periodo, las condiciones económicas, el calendario y los documentos previstos. Pide que se identifique qué información está confirmada y qué depende de actividad futura. Después compara la propuesta con tu ficha inicial: ¿responde al objetivo o lo cambia?
+Solicita el [alcance del servicio](/creditos-de-plastico/empresas#servicio-empresas), la cantidad, el periodo, las condiciones económicas, el calendario y los documentos previstos. Pide que se identifique qué información está confirmada y qué depende de actividad futura. Después compara la propuesta con tu ficha inicial: ¿responde al objetivo o lo cambia?
 
 Antes de aprobar una comunicación, prepara una carpeta con los documentos que sostienen cada frase. Una redacción de trabajo puede seguir esta estructura: actividad apoyada, cantidad documentada, periodo y referencia consultable. No debe rellenarse con cifras ficticias como si fueran resultados reales.
 

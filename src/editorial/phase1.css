@@ -131,3 +131,14 @@ body[data-page=businesses] #informe>.container{display:grid;grid-template-column
 
 /* Preserve the supplied transparent wordmark over the shared blue background. */
 .header .personal-brand .brand-logo-panel,.footer .footer-brand-logo{width:var(--brand-logo-width);padding:0;background:transparent}
+
+/* Phase 1 navigation: retain the compact menu and group the Corsair initiatives. */
+.page-menu .menu-initiatives summary{display:grid;grid-template-columns:28px minmax(0,1fr) 20px;align-items:center;gap:14px;min-height:50px;padding:12px 0;font:inherit;font-size:18px;font-weight:600;line-height:1.35;color:var(--navy);list-style:none;cursor:pointer}
+.menu-initiatives summary::-webkit-details-marker{display:none}
+.menu-initiatives summary:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:var(--radius)}
+.menu-initiatives .menu-group-toggle{font-size:21px;text-align:right;color:var(--link)}
+.menu-initiatives[open] .menu-group-toggle{transform:rotate(45deg)}
+.menu-initiatives>ul{list-style:none;margin:0;padding:0 0 10px 42px}
+.page-menu .menu-destinations .menu-initiatives a{grid-template-columns:minmax(0,1fr) 20px;gap:12px;min-height:44px;font-size:15px;padding:10px 0;border:0}
+.page-menu .menu-destinations .menu-initiatives a>span:last-child{font-size:18px}
+@media(max-width:600px){.page-menu .menu-initiatives summary{grid-template-columns:22px minmax(0,1fr) 18px;gap:10px;min-height:48px;font-size:17px;padding:11px 0}.menu-initiatives>ul{padding-left:32px}.page-menu .menu-destinations .menu-initiatives a{font-size:14px}}

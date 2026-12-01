@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01T20:38:56.516534+01:00",
+  "readiness": "Compilable y navegable como web estática; no preparada para captación comercial hasta resolver bloqueos y validar publicación.",
+  "productionFilesChecked": 456,
+  "productionFilesChanged": [],
+  "build": "PASS",
+  "typecheck": {
+    "files": 89,
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "pages": 40,
+  "responsiveEvaluations": 280,
+  "widths": [
+    320,
+    375,
+    390,
+    430,
+    768,
+    1024,
+    1440
+  ],
+  "accessibilityPages": 80,
+  "axeViolations": 0,
+  "additionalAxeStates": 6,
+  "internalDestinations": 192,
+  "external": {
+    "total": 33,
+    "accessible": 28,
+    "notFound": 0,
+    "pending": 5
+  },
+  "labRuns": 10,
+  "homeMobileMedianLCPms": 1501.8487,
+  "fieldINP": null,
+  "formRequestsSent": 0,
+  "fullPageCaptures": 72,
+  "findings": {
+    "CRÍTICO": 1,
+    "ALTO": 2,
+    "MEDIO": 11,
+    "BAJO": 2
+  }
+}

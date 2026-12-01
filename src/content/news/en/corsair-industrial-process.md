@@ -10,7 +10,7 @@ sourceUrl: "https://corsairgroup.com/pyrolysis/"
 readingMinutes: 2
 ---
 
-The industrial journey connects waste preparation, thermal transformation and treatment of the outputs. The resulting oil is an intermediate feedstock, rather than a finished product.
+The [industrial journey](/en/plastic-credits#video-proceso) connects waste preparation, thermal transformation and treatment of the outputs. The resulting oil is an intermediate feedstock, rather than a finished product.
 
 ## What the company describes
 

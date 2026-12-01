@@ -1,0 +1,2112 @@
+{
+  "sourceReferences": [
+    {
+      "path": "src/config.ts",
+      "line": 18,
+      "series": [
+        "CSR27",
+        "csr27"
+      ],
+      "excerpt": " csrBadge:{src:'/images/brand/csr27/csr27.png',alt:{es:'Distintivo de créditos de plástico CSR27',en:'CSR27 plastic credit badge'}},"
+    },
+    {
+      "path": "src/config.ts",
+      "line": 19,
+      "series": [
+        "CSR27",
+        "csr27"
+      ],
+      "excerpt": " certificate:{src:'/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png',alt:{es:'Modelo de certificado CSR27 de retirada de residuos plásticos de Corsair',en:'Corsair CSR27 plastic waste retirement certificate sample'}},"
+    },
+    {
+      "path": "src/config.ts",
+      "line": 25,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": " {key:'csr26',label:'CSR26',src:'/images/brand/csr26-transparent.png'},"
+    },
+    {
+      "path": "src/editorial/Individuals.astro",
+      "line": 7,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <div class=\"individual-intro-grid\"><div class=\"reading-copy\">{c.contract.map(p=><p>{p}</p>)}</div><figure class=\"individual-contract-visual\"><img {...imageAttrs(`/images/individuals/propuesta-trabajo-documentacion-${lang}.jpg`)}  alt={es?'Propuesta de servicio de créditos de plástico CSR, reactor de pirólisis y certificado CSR26':'CSR plastic credit service proposal, pyrolysis reactor and CSR26 certificate'} width=\"1600\" height=\"1400\" loading=\"lazy\" decoding=\"async\"/><figcaption>{es?'Propuesta,"
+    },
+    {
+      "path": "src/editorial/Documentation.astro",
+      "line": 9,
+      "series": [
+        "CSR27"
+      ],
+      "excerpt": "<Chapter id=\"ejemplo-certificado\" label={es?'03 — CERTIFICADO CSR27':'03 — CSR27 CERTIFICATE'} title={c.exampleTitle} dark><div class=\"doc-example-layout\"><div><p>{es?'Localiza el titular, la cantidad y su unidad, el periodo y la referencia. Contrasta esos campos con la confirmación de tu servicio y los registros relacionados.':'Find the holder, quantity and unit, period and reference. Compare these fields with your service confirmation and related records.'}</p></div><div><CertificateExample la"
+    },
+    {
+      "path": "src/editorial/CertificateExample.astro",
+      "line": 10,
+      "series": [
+        "CSR27"
+      ],
+      "excerpt": "  <figcaption class=\"certificate-caption\">{es?'Modelo de certificado CSR27':'CSR27 certificate sample'}</figcaption>"
+    },
+    {
+      "path": "src/editorial/phase1.css",
+      "line": 87,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "/* Square CSR26 artwork: room for the existing animated tilt and float. */"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 270,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"/images/brand/csr26-transparent.png\": {"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 275,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 279,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr26-transparent-224-5d4ca8a99d.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 283,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr26-transparent-480-5d4ca8a99d.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 287,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr26-transparent-640-5d4ca8a99d.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 291,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr26-transparent-960-5d4ca8a99d.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 296,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "  \"/images/brand/csr27/csr27.png\": {"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 301,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr27--csr27-112-773eedc59a.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 305,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr27--csr27-224-773eedc59a.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 309,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr27--csr27-480-773eedc59a.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 313,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr27--csr27-640-773eedc59a.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 317,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/brand--csr27--csr27-960-773eedc59a.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 478,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"/images/certificates/csr26/certificado-csr26.png\": {"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 483,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr26--certificado-csr26-320-138a61bc01.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 487,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr26--certificado-csr26-640-138a61bc01.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 491,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr26--certificado-csr26-960-138a61bc01.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 495,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr26--certificado-csr26-1280-138a61bc01.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 499,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr26--certificado-csr26-1490-138a61bc01.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 504,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "  \"/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png\": {"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 509,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-320-c685593fcb.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 513,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-640-c685593fcb.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 517,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-960-c685593fcb.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 521,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1280-c685593fcb.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 525,
+      "series": [
+        "csr27"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1492-c685593fcb.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 634,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"/images/hero-csr26-trial.webp\": {"
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 639,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/hero-csr26-trial-320-a43f5cffa4.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 643,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/hero-csr26-trial-640-a43f5cffa4.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 647,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/hero-csr26-trial-960-a43f5cffa4.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 651,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/hero-csr26-trial-1280-a43f5cffa4.webp\","
+    },
+    {
+      "path": "src/config/image-assets.json",
+      "line": 655,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "        \"src\": \"/images/optimized/hero-csr26-trial-1600-a43f5cffa4.webp\","
+    },
+    {
+      "path": "src/utils/carbon-chart.mjs",
+      "line": 44,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <text x=\"55\" y=\"913\" font-size=\"18\">${escape(t('La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.'))}</text></g></g></svg>`;"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 2,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26{min-height:840px;height:min(900px,100svh);background:var(--ocean)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 3,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-photo{inset:0}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 4,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-photo img{object-position:center;filter:none;transform:none}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 5,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.98%, transparent) 0%,color-mix(in srgb, var(--ocean) 83.92%, transparent) 25%,color-mix(in srgb, var(--ocean) 60.00%, transparent) 43%,color-mix(in srgb, var(--ocean) 14.90%, transparent) 66%,transparent 100%),linear-gradient(0deg,color-mix(in srgb, var(--ocean) 65.10%, transparent),transparent 45%)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 6,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-content{padding-top:110px;padding-bottom:100px}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 7,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .eyebrow{color:var(--on-dark-accent)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 8,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .eyebrow>span{background:var(--teal);box-shadow:0 0 0 5px color-mix(in srgb, var(--teal) 7.45%, transparent),0 0 18px color-mix(in srgb, var(--teal) 25.10%, transparent)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 9,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1{font-size:clamp(46px,4.5vw,64px);max-width:650px;line-height:1.08;letter-spacing:-2.6px}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 10,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1 .hero-title-future{font-family:var(--font-sans);font-style:normal;font-size:1em;line-height:1.08;letter-spacing:-2.6px;margin-top:12px;color:var(--on-dark-accent);background:linear-gradient(100deg,var(--on-dark-accent) 5%,var(--on-dark-accent) 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 11,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-heading-rule{width:94px;margin-top:23px;background:linear-gradient(90deg,var(--teal),color-mix(in srgb, var(--on-dark-accent) 0.00%, transparent))}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 12,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-heading-rule>span{background:var(--on-dark-accent)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 13,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-lead{font-size:17px;max-width:490px}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 14,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-description{max-width:425px;color:var(--on-dark-muted)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 15,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-actions .button-primary{background:linear-gradient(100deg,var(--on-dark-accent),var(--on-dark-accent));color:var(--ocean);box-shadow:0 8px 30px color-mix(in srgb, var(--muted) 16.86%, transparent);border-color:color-mix(in srgb, var(--on-dark-accent) 33.33%, transparent)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 16,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-actions .button-primary:hover{background:linear-gradient(100deg,var(--on-dark-accent),var(--on-dark-accent))}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 17,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-small .tiny-dot{background:var(--teal)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 18,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-note{bottom:155px}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 19,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-note-symbol{color:var(--on-dark-accent);border-color:color-mix(in srgb, var(--on-dark-accent) 40.00%, transparent)}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 28,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(min-width:1600px){.hero-csr26{height:900px}.hero-csr26 h1{font-size:68px}.hero-csr26 .hero-photo{left:0}.hero-roadmap{right:10%;width:450px}}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 29,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:1150px){.hero-csr26 h1{font-size:58px}.hero-csr26 .hero-description{max-width:390px}.hero-roadmap{right:3.5%;width:365px;top:54%}.hero-roadmap-items{gap:14px}.hero-roadmap-symbol{width:58px;height:58px}.hero-roadmap-item>span:last-child{font-size:9px}.hero-roadmap-item:not(:last-child):after{left:calc(100% - 4px);font-size:19px}.hero-csr26 .hero-note{right:4%}.hero-image-caption{right:4%}}"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 30,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:900px){.hero-csr26{height:auto;min-height:1000px;max-height:none}.hero-csr26 .hero-content{padding-top:140px;padding-bottom:260px}.hero-csr26 h1{font-size:59px}.hero-csr26 .hero-photo img{object-position:68% center}.hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.20%, transparent),color-mix(in srgb, var(--ocean) 70.20%, transparent) 55%,color-mix(in srgb, var(--ocean) 40.00%, transparent)),linear-gradient(0deg,color-mix(in srgb, var(--o"
+    },
+    {
+      "path": "src/styles/hero-trial.css",
+      "line": 31,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:650px){.hero-csr26{min-height:1050px}.hero-csr26 .hero-content{padding-top:130px;padding-bottom:270px}.hero-csr26 h1{font-size:clamp(38px,10.3vw,59px);letter-spacing:-1.8px}.hero-csr26 h1 .hero-title-future{font-size:1em;letter-spacing:-1.8px;line-height:1.12;margin-top:12px}.hero-csr26 .hero-photo img{object-position:70% center;opacity:1}.hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.20%, transparent),color-mix(in srgb, var(--ocean) "
+    },
+    {
+      "path": "src/styles/responsive.css",
+      "line": 163,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".button-primary, .hero-actions .button-primary, .hero-csr26 .hero-actions .button-primary, .header-cta {"
+    },
+    {
+      "path": "src/styles/responsive.css",
+      "line": 167,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".button-primary:hover, .hero-actions .button-primary:hover, .hero-csr26 .hero-actions .button-primary:hover, .header-cta:hover {"
+    },
+    {
+      "path": "src/styles/responsive.css",
+      "line": 178,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1 .hero-title-future { background: none; color: var(--on-dark-accent); -webkit-text-fill-color: currentColor; }"
+    },
+    {
+      "path": "src/components/Home.astro",
+      "line": 18,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  { icon: 'factory', title: t(\"Te preparo la propuesta\"), text: t(\"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\") },"
+    },
+    {
+      "path": "src/components/Home.astro",
+      "line": 36,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  { q: '¿Qué son los créditos de plástico CSR26?', a: 'Cada crédito corresponde a 100 g de plástico retirado y reciclado (10 créditos por kilo). Cuando los créditos se asignan de forma definitiva a tu organización, esa cantidad queda registrada a tu nombre y ninguna otra organización puede contabilizarla.' },"
+    },
+    {
+      "path": "src/components/Home.astro",
+      "line": 39,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  { q: '¿Los créditos CSR26 son una inversión financiera?', a: 'No. Los ofrezco como un servicio ambiental para organizaciones: financiar la retirada y el reciclaje de una cantidad concreta de plástico. Una vez asignados a tu organización, los créditos quedan retirados de forma definitiva y no pueden venderse ni transferirse. No deben adquirirse con expectativa de rentabilidad.' },"
+    },
+    {
+      "path": "src/components/Home.astro",
+      "line": 91,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "      <section id=\"csr26\" class=\"section credits-section\" aria-labelledby=\"credits-title\">"
+    },
+    {
+      "path": "src/components/Home.astro",
+      "line": 93,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "          <SectionHead number=\"03\" label={t(\"Comprender CSR26\")} description={t(\"Cada crédito corresponde a 100 g de plástico retirado y reciclado (10 créditos por kilo).\")}><span id=\"credits-title\">{t(\"¿Qué son los créditos de plástico CSR26?\")}</span></SectionHead>"
+    },
+    {
+      "path": "src/components/Hero.astro",
+      "line": 9,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "<div class=\"hero-note\"><span class=\"hero-note-symbol\"><Icon name=\"waves\" size={25}/></span><div>Núria Gelabert<br/><strong>Corsair Group · CSR26</strong></div></div><div class=\"hero-bottom container\"><span>Núria Gelabert</span><a href={narrative?'#proyecto':'#proyecto'}>{narrative?d['Descubramos la historia ↓']:c.home.secondary}<Icon name=\"down\" size={16}/></a></div></section>"
+    },
+    {
+      "path": "src/components/CarbonChart.astro",
+      "line": 19,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <p>{isEs?'Los derechos de emisión EUA del EU ETS y los créditos de plástico CSR26 son instrumentos diferentes. La evolución del carbono no representa ni garantiza la evolución del valor de los CSR26.':'EU ETS emission allowances (EUAs) and CSR26 plastic credits are different instruments. Carbon price history neither represents nor guarantees changes in CSR26 value.'}</p>"
+    },
+    {
+      "path": "src/components/Journey.astro",
+      "line": 43,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "   <section id=\"csr26\" data-narrative-section=\"03\" class=\"section credits-section\" aria-labelledby=\"credits-title\"><div class=\"container narrative-copy\">"
+    },
+    {
+      "path": "src/components/Page.astro",
+      "line": 15,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "<section class=\"section project project-overview\" id=\"proyecto\"><div class=\"container\"><div class=\"project-layout\"><div class=\"project-copy\"><Eyebrow>01 / Corsair Group</Eyebrow><h2>{c.home.why.title}</h2><p>{c.home.why.body}</p><a class=\"text-link\" href={routes.how[lang]}>{c.home.secondary}<Icon/></a></div><figure class=\"challenge-image project-photo\"><LegacyImage src=\"/images/process/plastic/plastico-bala-sin-fondo.png\" alt={lang==='es'?'Residuos de botellas de plástico prensados en balas':'Wa"
+    },
+    {
+      "path": "src/components/Page.astro",
+      "line": 17,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "<section class=\"section credits-section\" id=\"csr26\"><div class=\"container\"><div class=\"section-head\"><div><Eyebrow>03 / CSR26</Eyebrow><h2>{c.home.credit.title}</h2></div></div><p class=\"credits-intro\">{c.home.credit.body}</p><div class=\"section-action\"><a class=\"text-link\" href={routes.journey[lang]}>{c.journey.seo.title.split(' | ')[0]}<Icon/></a></div></div></section>"
+    },
+    {
+      "path": "src/components/Page.astro",
+      "line": 23,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "<section class=\"section contact contact-optimized\" id=\"contacto\"><div class=\"container contact-layout\"><div class=\"contact-copy\"><Eyebrow>08 / {c.ui.book}</Eyebrow><h2>{c.cta.title}</h2><p>{c.cta.body}</p><div class=\"about-actions\"><a class=\"button button-primary\" href={routes.contact[lang]}>{c.cta.button}<Icon/></a></div><p class=\"contact-signature\">Núria Gelabert<span>Corsair Group · CSR26</span></p></div><ContactForm lang={lang}/></div></section>"
+    },
+    {
+      "path": "src/components/Header.astro",
+      "line": 8,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "const primary=page==='home'?sections.filter(section=>['inicio','proyecto','nuria','csr26','como-funciona','preguntas','contacto'].includes(section.id)):sections;"
+    },
+    {
+      "path": "src/components/Header.astro",
+      "line": 9,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "const shortLabels:Record<string,string>=page==='journey'?(lang==='es'?{inicio:'Inicio',proyecto:'Historia',carbono:'Carbono',csr26:'CSR26','como-funciona':'Tu recorrido',transparencia:'El valor',preguntas:'Preguntas',contacto:'Contacto'}:{inicio:'Home',proyecto:'History',carbono:'Carbon',csr26:'CSR26','como-funciona':'Your journey',transparencia:'Value',preguntas:'Questions',contacto:'Contact'}):{};"
+    },
+    {
+      "path": "src/components/Header.astro",
+      "line": 13,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "<a class=\"brand\" href={routes.home[lang]}><span>NÚRIA GELABERT<span class=\"brand-dot\">.</span></span><small>CORSAIR GROUP · CSR26</small></a>"
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 14,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\": \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 62,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Comprender CSR26\": \"Comprender CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 64,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Qué son los créditos de plástico CSR26?\": \"¿Qué son los créditos de plástico CSR26?\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 161,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\": \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 186,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizaciones interesadas. No constituye asesoramiento financiero ni una recomendación de inversión.\": \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizacion"
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 239,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\": \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 248,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Los créditos CSR26 son una inversión financiera?\": \"¿Los créditos CSR26 son una inversión financiera?\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 254,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\": \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 255,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Núria Gelabert · Reciclaje de plástico y CSR26\": \"Núria Gelabert · Reciclaje de plástico y CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 256,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\": \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 257,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Acompañamiento en reciclaje de plástico y créditos CSR26\": \"Acompañamiento en reciclaje de plástico y créditos CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 259,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\": \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 274,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Créditos CSR26 y certificado\": \"Créditos CSR26 y certificado\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 277,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"CSR26\": \"CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 290,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\": \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 302,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.title\": \"Créditos de plástico CSR26 | Núria Gelabert\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 303,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.description\": \"Descubre cómo funcionan los créditos de plástico CSR26 de Corsair Group, su relación con el reciclaje y sus posibles usos. Información con Núria Gelabert.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 314,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\": \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\","
+    },
+    {
+      "path": "src/i18n/journey-es.json",
+      "line": 385,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"DISTINTIVO CSR26\": \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "src/i18n/es.ts",
+      "line": 10,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"heroBody\": \"Te acompañamos en cada paso para que comprendas cómo funciona el servicio, qué representan los créditos CSR26 y cómo puedes documentar tu contribución ambiental.\","
+    },
+    {
+      "path": "src/i18n/en.ts",
+      "line": 10,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"heroBody\": \"We guide you every step of the way so you understand how the service works, what CSR26 credits represent and how you can document your environmental contribution.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 14,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\": \"Including the kilograms, CSR26 credits and price. Each credit represents 100 g of plastic collected and recycled.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 62,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Comprender CSR26\": \"Understanding CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 64,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Qué son los créditos de plástico CSR26?\": \"What are CSR26 plastic credits?\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 161,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\": \"We calculate how many kilograms of plastic your organisation handles and explain how to fund its collection and recycling through Corsair Group CSR26 credits, with a certificate audited by an independent third party.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 186,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizaciones interesadas. No constituye asesoramiento financiero ni una recomendación de inversión.\": \"This website provides general information about plastic waste recovery, Corsair Group and CSR26 credits. Its purpose is to help organisations understand the service and prepare enquiries. It does not co"
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 239,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\": \"Fund your organisation’s plastic recycling through CSR26 credits and an audited certificate. Guidance for companies and organisations with Núria Gelabert.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 248,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Los créditos CSR26 son una inversión financiera?\": \"Are CSR26 credits a financial investment?\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 254,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\": \"Senior Coordinator at Corsair Group. Helping organisations fund plastic recycling through CSR26 credits.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 255,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Núria Gelabert · Reciclaje de plástico y CSR26\": \"Núria Gelabert · Plastic recycling and CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 256,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\": \"Plastic recycling and CSR26 credits | Núria Gelabert\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 257,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Acompañamiento en reciclaje de plástico y créditos CSR26\": \"Guidance on plastic recycling and CSR26 credits\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 259,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\": \"Information and guidance on funding plastic collection and recycling through Corsair Group CSR26 credits, with an audited certificate.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 274,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Créditos CSR26 y certificado\": \"CSR26 credits and certificate\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 277,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"CSR26\": \"CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 290,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\": \"EU ETS emission allowances and CSR26 plastic credits belong to different markets. This chart does not show CSR26 prices or predict their future performance.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 302,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.title\": \"CSR26 Plastic Credits | Núria Gelabert\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 303,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.description\": \"Discover how Corsair Group CSR26 plastic credits work, their connection to plastic recycling and their potential uses. Learn more with Núria Gelabert.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 314,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\": \"Historical European carbon market prices neither represent nor guarantee equivalent changes in the value of CSR26 plastic credits.\","
+    },
+    {
+      "path": "src/i18n/journey-en.json",
+      "line": 385,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"DISTINTIVO CSR26\": \"CSR26 BADGE\","
+    },
+    {
+      "path": "src/i18n/journey-content.json",
+      "line": 76,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "src/i18n/journey-content.json",
+      "line": 106,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "src/i18n/sections.ts",
+      "line": 14,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "   {id:'nuria',label:lang==='es'?'Sobre Núria':'About Núria'},{id:'csr26',label:'CSR26'},"
+    },
+    {
+      "path": "src/i18n/sections.ts",
+      "line": 19,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  case 'journey':return [{id:'inicio',label:c.ui.home},...(['3','4','5','6','10','15'] as const).map((key,index)=>({id:['proyecto','carbono','csr26','como-funciona','transparencia','preguntas'][index],label:dictionary[journey[key][0]]})),{id:'contacto',label:dictionary[journey['16'][0]]}];"
+    },
+    {
+      "path": "public/charts/carbon-history-en.svg",
+      "line": 24,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <text x=\"55\" y=\"913\" font-size=\"18\">Historical European carbon market prices neither represent nor guarantee equivalent changes in the value of CSR26 plastic credits.</text></g></g></svg>"
+    },
+    {
+      "path": "public/charts/carbon-history-es.svg",
+      "line": 24,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <text x=\"55\" y=\"913\" font-size=\"18\">La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.</text></g></g></svg>"
+    },
+    {
+      "path": "source-assets/brand/csr26-edit.json",
+      "line": 3,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"source\": \"source-assets/brand/csr26-original.png\","
+    },
+    {
+      "path": "source-assets/brand/csr26-edit.json",
+      "line": 4,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"output\": \"public/images/brand/csr26-transparent.png\","
+    },
+    {
+      "path": "source-assets/brand/csr26-edit.json",
+      "line": 6,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"Use case: background-extraction. Edit target: the supplied square CSR26 badge image. Remove ONLY the black exterior background outside the luminous hexagonal badge and replace it with true transparent alpha. Keep the full badge uncut, centered, with a small transparent margin so all its points are visible. Preserve its exact design and original vibrant colors: red left side, hot pink and fuchsia outline, violet right side, dark purple interior gradients and inset border, all white curved ge"
+    },
+    {
+      "path": "source-assets/brand/csr26-edit.json",
+      "line": 7,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"Use case: background-extraction cleanup. Edit target: the attached transparent CSR26 hexagonal badge PNG. Keep the entire badge artwork unchanged. Clean ONLY the transparent exterior: remove every detached colored speck, dot, edge streak and stray pink/purple pixel outside the continuous outer hexagonal outline, especially near the far right, top and bottom margins. The transparent background must be perfectly empty alpha zero, with no colored dirt or shadow. Preserve the continuous outer p"
+    },
+    {
+      "path": "source-assets/content/verification-notes.md",
+      "line": 19,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "- La interpretación de la marca anual CSR26 no se comprobó en una fuente suficiente y no se publica esa frase."
+    },
+    {
+      "path": "source-assets/content/editorial-brief.txt",
+      "line": 244,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "| Según Corsair, por cada kilo de plástico reciclado se emiten 10 créditos CSR. La marca anual (por ejemplo, CSR26 para 2026) indica el año en que se recicló el plástico asociado. `[VERIFICAR con Núria]` | According to Corsair, 10 CSR credits are issued for every kilogram of recycled plastic. The yearly mark (for example, CSR26 for 2026) shows the year in which the related plastic was recycled. `[VERIFY with Núria]` |"
+    },
+    {
+      "path": "source-assets/content/editorial-tables.json",
+      "line": 182,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "      \"Según Corsair, por cada kilo de plástico reciclado se emiten 10 créditos CSR. La marca anual (por ejemplo, CSR26 para 2026) indica el año en que se recicló el plástico asociado. `[VERIFICAR con Núria]`\","
+    },
+    {
+      "path": "source-assets/content/editorial-tables.json",
+      "line": 183,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "      \"According to Corsair, 10 CSR credits are issued for every kilogram of recycled plastic. The yearly mark (for example, CSR26 for 2026) shows the year in which the related plastic was recycled. `[VERIFY with Núria]`\""
+    },
+    {
+      "path": "source-assets/content/definitive-es.txt",
+      "line": 157,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "DISTINTIVO CSR26"
+    },
+    {
+      "path": "source-assets/content/definitive-es.txt",
+      "line": 213,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "DISTINTIVO CSR26"
+    },
+    {
+      "path": "source-assets/certificates/csr26/referencia.json",
+      "line": 2,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"reference\": \"CSR26 Plastic waste retirement certificate\","
+    },
+    {
+      "path": "source-assets/certificates/csr26/referencia.json",
+      "line": 5,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"file\": \"certificado-csr26.png\","
+    },
+    {
+      "path": "source-assets/certificates/csr26/referencia.json",
+      "line": 12,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"publicPath\": \"/images/certificates/csr26/certificado-csr26.png\","
+    },
+    {
+      "path": "source-assets/videos/corsair-artifact/integracion.json",
+      "line": 49,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"visualReview\": \"Both latest MP4s show the supplied CSR26 sample certificate at 64 seconds, with appropriate Spanish/English explanatory text. Reviewed extracted frames at exact timestamps.\","
+    },
+    {
+      "path": "source-assets/videos/corsair-artifact/integracion.json",
+      "line": 76,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "  \"latestVerification\": \"reports/video-replacement-csr26/verification.json\","
+    }
+  ],
+  "assetPaths": [
+    {
+      "path": "public/images/hero-csr26-trial.webp",
+      "bytes": 226172
+    },
+    {
+      "path": "public/images/individuals/propuesta-trabajo-documentacion-es.jpg",
+      "bytes": 424536
+    },
+    {
+      "path": "public/images/individuals/propuesta-trabajo-documentacion-en.jpg",
+      "bytes": 422030
+    },
+    {
+      "path": "public/images/brand/csr26-transparent.png",
+      "bytes": 1571308
+    },
+    {
+      "path": "public/images/brand/csr27/csr27.png",
+      "bytes": 1496804
+    },
+    {
+      "path": "public/images/certificates/csr27/certificado-csr27-retirada-residuos-plasticos.png",
+      "bytes": 1798821
+    },
+    {
+      "path": "public/images/certificates/csr26/certificado-csr26.png",
+      "bytes": 1805853
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-en-960-056a978e6d.webp",
+      "bytes": 74318
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-en-640-056a978e6d.webp",
+      "bytes": 38854
+    },
+    {
+      "path": "public/images/optimized/certificates--csr26--certificado-csr26-1490-138a61bc01.webp",
+      "bytes": 112496
+    },
+    {
+      "path": "public/images/optimized/brand--csr26-transparent-112-5d4ca8a99d.webp",
+      "bytes": 23946
+    },
+    {
+      "path": "public/images/optimized/brand--csr27--csr27-480-773eedc59a.webp",
+      "bytes": 192194
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-es-320-e78fdad8ff.webp",
+      "bytes": 12644
+    },
+    {
+      "path": "public/images/optimized/certificates--csr26--certificado-csr26-1280-138a61bc01.webp",
+      "bytes": 92252
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-es-1280-e78fdad8ff.webp",
+      "bytes": 122402
+    },
+    {
+      "path": "public/images/optimized/brand--csr26-transparent-480-5d4ca8a99d.webp",
+      "bytes": 214170
+    },
+    {
+      "path": "public/images/optimized/brand--csr27--csr27-112-773eedc59a.webp",
+      "bytes": 20476
+    },
+    {
+      "path": "public/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1280-c685593fcb.webp",
+      "bytes": 88852
+    },
+    {
+      "path": "public/images/optimized/hero-csr26-trial-640-a43f5cffa4.webp",
+      "bytes": 40200
+    },
+    {
+      "path": "public/images/optimized/hero-csr26-trial-1280-a43f5cffa4.webp",
+      "bytes": 117610
+    },
+    {
+      "path": "public/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-640-c685593fcb.webp",
+      "bytes": 32624
+    },
+    {
+      "path": "public/images/optimized/certificates--csr26--certificado-csr26-320-138a61bc01.webp",
+      "bytes": 11016
+    },
+    {
+      "path": "public/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-960-c685593fcb.webp",
+      "bytes": 58838
+    },
+    {
+      "path": "public/images/optimized/hero-csr26-trial-960-a43f5cffa4.webp",
+      "bytes": 79616
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-en-1280-056a978e6d.webp",
+      "bytes": 121752
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-en-1600-056a978e6d.webp",
+      "bytes": 205654
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-es-960-e78fdad8ff.webp",
+      "bytes": 75554
+    },
+    {
+      "path": "public/images/optimized/hero-csr26-trial-1600-a43f5cffa4.webp",
+      "bytes": 161016
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-es-640-e78fdad8ff.webp",
+      "bytes": 39590
+    },
+    {
+      "path": "public/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+      "bytes": 306964
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-en-320-056a978e6d.webp",
+      "bytes": 12514
+    },
+    {
+      "path": "public/images/optimized/brand--csr27--csr27-224-773eedc59a.webp",
+      "bytes": 54732
+    },
+    {
+      "path": "public/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-1492-c685593fcb.webp",
+      "bytes": 109058
+    },
+    {
+      "path": "public/images/optimized/individuals--propuesta-trabajo-documentacion-es-1600-e78fdad8ff.webp",
+      "bytes": 206036
+    },
+    {
+      "path": "public/images/optimized/brand--csr27--csr27-960-773eedc59a.webp",
+      "bytes": 621764
+    },
+    {
+      "path": "public/images/optimized/certificates--csr26--certificado-csr26-960-138a61bc01.webp",
+      "bytes": 61520
+    },
+    {
+      "path": "public/images/optimized/hero-csr26-trial-320-a43f5cffa4.webp",
+      "bytes": 11984
+    },
+    {
+      "path": "public/images/optimized/certificates--csr26--certificado-csr26-640-138a61bc01.webp",
+      "bytes": 33638
+    },
+    {
+      "path": "public/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-320-c685593fcb.webp",
+      "bytes": 11244
+    },
+    {
+      "path": "public/images/optimized/brand--csr26-transparent-960-5d4ca8a99d.webp",
+      "bytes": 707958
+    },
+    {
+      "path": "public/images/optimized/brand--csr26-transparent-640-5d4ca8a99d.webp",
+      "bytes": 343422
+    },
+    {
+      "path": "public/images/optimized/brand--csr26-transparent-224-5d4ca8a99d.webp",
+      "bytes": 62236
+    },
+    {
+      "path": "source-assets/brand/csr26-original.png",
+      "bytes": 1526329
+    },
+    {
+      "path": "source-assets/brand/csr26-edit.json",
+      "bytes": 1754
+    },
+    {
+      "path": "source-assets/brand/csr27/image_27.png",
+      "bytes": 1496804
+    },
+    {
+      "path": "source-assets/certificates/csr27/image_certificado27.png",
+      "bytes": 1798821
+    },
+    {
+      "path": "source-assets/certificates/csr26/certificado-csr26.png",
+      "bytes": 1805853
+    },
+    {
+      "path": "source-assets/certificates/csr26/referencia.json",
+      "bytes": 646
+    },
+    {
+      "path": "source-assets/photos/hero-csr26-trial-prompt.txt",
+      "bytes": 1301
+    },
+    {
+      "path": "source-assets/photos/hero-csr26-trial.png",
+      "bytes": 2312001
+    }
+  ],
+  "archiveReferences": [
+    {
+      "path": "archive/next-site/README.md",
+      "line": 38,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "- Documentación vigente específica de CSR26: emisión, relación con las actuaciones, registros, retirada, límites, auditorías y alcance de certificados. No se incluyen ratios, precios, cifras de impacto o reconocimientos oficiales."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 62,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "- https://corsairgroup.com/csr-plastic-credit/: descripción general de créditos CSR. No se extrapolan a CSR26 equivalencias o garantías no documentadas específicamente."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 64,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "La sección de transparencia enlaza las páginas institucionales verificadas y señala expresamente que la documentación específica de CSR26 está pendiente. La información técnica de pirólisis se puede consultar en https://corsairgroup.com/pyrolysis/. Las descripciones atribuidas a Corsair no constituyen una verificación independiente. No se incluye marcado Organization porque no se han validado datos suficientes para ello. Person usa el nombre y cargo facilitados; FAQPage refleja exactamente el co"
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 83,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "El diseño anterior del océano se conserva en `globals.css` y utiliza `waves.webp`. `lib/hero.ts` selecciona la variante: `ocean` utiliza la fotografía del océano y la paleta turquesa; `csr26` permite recuperar la composición de prueba inspirada en la referencia del usuario. La revisión editorial más reciente utiliza `ocean`, de acuerdo con la identidad azul océano, turquesa y blanco solicitada. Ambas comparten exactamente los textos y los CTA mediante `components/hero.tsx`. Los ajustes de la pru"
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 87,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "Se conserva el proyecto, la arquitectura y los componentes existentes. La nueva estructura es: hero, Corsair Group, Núria, CSR26, proceso, organizaciones, transparencia, FAQ, contacto y footer. Se eliminan las secciones repetidas de desafío, conversación y CTA final. La foto de recogida de residuos se incorpora a la explicación del proyecto y el retrato mantiene su fondo marino."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 89,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "El contenido sigue el nuevo documento facilitado por el usuario. El hero explica la propuesta de valor, los CTA principales usan «Hablar con Núria» y apuntan al mismo formulario. La explicación específica de CSR26 conserva su CTA informativo al mismo destino. En móvil, el proceso pasa a una línea de tiempo vertical."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 93,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "Las tarjetas documentales enlazan la web corporativa y la información técnica de pirólisis. La tercera tarjeta indica que la documentación específica de CSR26 está pendiente de verificación, sin botón simulado. El enlace general del programa CSR se identifica expresamente como información general. No se incorporan ratios, certificaciones, reconocimiento oficial, precios ni promesas de neutralidad."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 120,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "Los valores 2013–2024 se contrastaron con ETC CM Report 2025/06, sección 1.2, página impresa 7 (https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06). El dato de 2026 (88,09 € a 14 de septiembre) se conserva de la imagen y queda identificado como dato puntual pendiente de contraste; no se atribuye al informe de 2025 ni se presenta como media anual. La variación se calcula con los valores guardados: aproximadamente +1.934 %, en lugar de copiar el redondeo de la imagen. Los años"
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 150,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "La página principal (`/es/` y `/en/`) recupera el contenido original de Núria: presentación, Corsair Group, créditos CSR26, proceso, organizaciones, documentación, siete preguntas frecuentes y contacto. Conserva los colores corporativos, la gráfica, las traducciones y las correcciones del formulario."
+    },
+    {
+      "path": "archive/next-site/README.md",
+      "line": 152,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "«Del carbono al plástico» se publica como página adicional en `/es/del-carbono-al-plastico/` y `/en/del-carbono-al-plastico/`. Mantiene íntegro el texto de referencia, sus seis secciones y su propia navegación. Los enlaces se encuentran en la sección CSR26 de la principal y en el pie de página. El logotipo vuelve a la principal y el selector ES/EN mantiene la página correspondiente. El slug se comparte entre idiomas para preservar las rutas equivalentes."
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 14,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\": \"Including the kilograms, CSR26 credits and price. Each credit represents 100 g of plastic collected and recycled.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 59,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR26.\": \"Today, I help companies, foundations, associations and professional firms fund their plastic recycling through CSR26 credits.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 62,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Comprender CSR26\": \"Understanding CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 64,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Qué son los créditos de plástico CSR26?\": \"What are CSR26 plastic credits?\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 161,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\": \"We calculate how many kilograms of plastic your organisation handles and explain how to fund its collection and recycling through Corsair Group CSR26 credits, with a certificate audited by an independent third party.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 186,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizaciones interesadas. No constituye asesoramiento financiero ni una recomendación de inversión.\": \"This website provides general information about plastic waste recovery, Corsair Group and CSR26 credits. Its purpose is to help organisations understand the service and prepare enquiries. It does not co"
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 239,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\": \"Fund your organisation’s plastic recycling through CSR26 credits and an audited certificate. Guidance for companies and organisations with Núria Gelabert.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 248,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Los créditos CSR26 son una inversión financiera?\": \"Are CSR26 credits a financial investment?\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 254,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\": \"Senior Coordinator at Corsair Group. Helping organisations fund plastic recycling through CSR26 credits.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 255,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Núria Gelabert · Reciclaje de plástico y CSR26\": \"Núria Gelabert · Plastic recycling and CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 256,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\": \"Plastic recycling and CSR26 credits | Núria Gelabert\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 257,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Acompañamiento en reciclaje de plástico y créditos CSR26\": \"Guidance on plastic recycling and CSR26 credits\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 259,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\": \"Information and guidance on funding plastic collection and recycling through Corsair Group CSR26 credits, with an audited certificate.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 274,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Créditos CSR26 y certificado\": \"CSR26 credits and certificate\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 277,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"CSR26\": \"CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 290,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\": \"EU ETS emission allowances and CSR26 plastic credits belong to different markets. This chart does not show CSR26 prices or predict their future performance.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 302,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.title\": \"CSR26 Plastic Credits | Núria Gelabert\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 303,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.description\": \"Discover how Corsair Group CSR26 plastic credits work, their connection to plastic recycling and their potential uses. Learn more with Núria Gelabert.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 314,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\": \"Historical European carbon market prices neither represent nor guarantee equivalent changes in the value of CSR26 plastic credits.\","
+    },
+    {
+      "path": "archive/next-site/locales/en.json",
+      "line": 385,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"DISTINTIVO CSR26\": \"CSR26 BADGE\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 14,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\": \"Con los kilos, los créditos CSR26 y el precio. Cada crédito corresponde a 100 g de plástico retirado y reciclado.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 59,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR26.\": \"Hoy acompaño a empresas, fundaciones, asociaciones y despachos profesionales a financiar el reciclaje de su plástico con los créditos CSR26.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 62,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Comprender CSR26\": \"Comprender CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 64,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Qué son los créditos de plástico CSR26?\": \"¿Qué son los créditos de plástico CSR26?\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 161,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\": \"Calculamos cuántos kilos de plástico mueve tu organización y te explico cómo financiar su retirada y reciclaje con los créditos CSR26 de Corsair Group, con certificado auditado por un tercero independiente.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 186,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizaciones interesadas. No constituye asesoramiento financiero ni una recomendación de inversión.\": \"Esta web presenta información general sobre recuperación de residuos plásticos, Corsair Group y créditos CSR26. Su finalidad es facilitar la comprensión del servicio y preparar consultas de organizacion"
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 239,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\": \"Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 248,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"¿Los créditos CSR26 son una inversión financiera?\": \"¿Los créditos CSR26 son una inversión financiera?\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 254,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\": \"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 255,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Núria Gelabert · Reciclaje de plástico y CSR26\": \"Núria Gelabert · Reciclaje de plástico y CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 256,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\": \"Reciclaje de plástico y créditos CSR26 | Núria Gelabert\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 257,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Acompañamiento en reciclaje de plástico y créditos CSR26\": \"Acompañamiento en reciclaje de plástico y créditos CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 259,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\": \"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 274,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Créditos CSR26 y certificado\": \"Créditos CSR26 y certificado\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 277,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"CSR26\": \"CSR26\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 290,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\": \"Los permisos de emisión del EU ETS y los créditos de plástico CSR26 pertenecen a mercados distintos. Esta gráfica no muestra precios de CSR26 ni permite predecir su evolución.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 302,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.title\": \"Créditos de plástico CSR26 | Núria Gelabert\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 303,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"seo.description\": \"Descubre cómo funcionan los créditos de plástico CSR26 de Corsair Group, su relación con el reciclaje y sus posibles usos. Información con Núria Gelabert.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 314,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\": \"La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.\","
+    },
+    {
+      "path": "archive/next-site/locales/es.json",
+      "line": 385,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  \"DISTINTIVO CSR26\": \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 2,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26{min-height:840px;height:min(900px,100svh);background:var(--ocean)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 3,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-photo{inset:0}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 4,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-photo img{object-position:center;filter:none;transform:none}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 5,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.98%, transparent) 0%,color-mix(in srgb, var(--ocean) 83.92%, transparent) 25%,color-mix(in srgb, var(--ocean) 60.00%, transparent) 43%,color-mix(in srgb, var(--ocean) 14.90%, transparent) 66%,transparent 100%),linear-gradient(0deg,color-mix(in srgb, var(--ocean) 65.10%, transparent),transparent 45%)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 6,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-content{padding-top:110px;padding-bottom:100px}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 7,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .eyebrow{color:var(--on-dark-accent)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 8,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .eyebrow>span{background:var(--teal);box-shadow:0 0 0 5px color-mix(in srgb, var(--teal) 7.45%, transparent),0 0 18px color-mix(in srgb, var(--teal) 25.10%, transparent)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 9,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1{font-size:clamp(46px,4.5vw,64px);max-width:650px;line-height:1.08;letter-spacing:-2.6px}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 10,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1 .hero-title-future{font-family:var(--font-sans);font-style:normal;font-size:1em;line-height:1.08;letter-spacing:-2.6px;margin-top:12px;color:var(--on-dark-accent);background:linear-gradient(100deg,var(--on-dark-accent) 5%,var(--on-dark-accent) 90%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 11,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-heading-rule{width:94px;margin-top:23px;background:linear-gradient(90deg,var(--teal),color-mix(in srgb, var(--on-dark-accent) 0.00%, transparent))}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 12,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-heading-rule>span{background:var(--on-dark-accent)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 13,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-lead{font-size:17px;max-width:490px}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 14,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-description{max-width:425px;color:var(--on-dark-muted)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 15,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-actions .button-primary{background:linear-gradient(100deg,var(--on-dark-accent),var(--on-dark-accent));color:var(--ocean);box-shadow:0 8px 30px color-mix(in srgb, var(--muted) 16.86%, transparent);border-color:color-mix(in srgb, var(--on-dark-accent) 33.33%, transparent)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 16,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-actions .button-primary:hover{background:linear-gradient(100deg,var(--on-dark-accent),var(--on-dark-accent))}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 17,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-small .tiny-dot{background:var(--teal)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 18,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-note{bottom:155px}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 19,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 .hero-note-symbol{color:var(--on-dark-accent);border-color:color-mix(in srgb, var(--on-dark-accent) 40.00%, transparent)}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 28,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(min-width:1600px){.hero-csr26{height:900px}.hero-csr26 h1{font-size:68px}.hero-csr26 .hero-photo{left:0}.hero-roadmap{right:10%;width:450px}}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 29,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:1150px){.hero-csr26 h1{font-size:58px}.hero-csr26 .hero-description{max-width:390px}.hero-roadmap{right:3.5%;width:365px;top:54%}.hero-roadmap-items{gap:14px}.hero-roadmap-symbol{width:58px;height:58px}.hero-roadmap-item>span:last-child{font-size:9px}.hero-roadmap-item:not(:last-child):after{left:calc(100% - 4px);font-size:19px}.hero-csr26 .hero-note{right:4%}.hero-image-caption{right:4%}}"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 30,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:900px){.hero-csr26{height:auto;min-height:1000px;max-height:none}.hero-csr26 .hero-content{padding-top:140px;padding-bottom:260px}.hero-csr26 h1{font-size:59px}.hero-csr26 .hero-photo img{object-position:68% center}.hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.20%, transparent),color-mix(in srgb, var(--ocean) 70.20%, transparent) 55%,color-mix(in srgb, var(--ocean) 40.00%, transparent)),linear-gradient(0deg,color-mix(in srgb, var(--o"
+    },
+    {
+      "path": "archive/next-site/app/hero-trial.css",
+      "line": 31,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "@media(max-width:650px){.hero-csr26{min-height:1050px}.hero-csr26 .hero-content{padding-top:130px;padding-bottom:270px}.hero-csr26 h1{font-size:clamp(38px,10.3vw,59px);letter-spacing:-1.8px}.hero-csr26 h1 .hero-title-future{font-size:1em;letter-spacing:-1.8px;line-height:1.12;margin-top:12px}.hero-csr26 .hero-photo img{object-position:70% center;opacity:1}.hero-csr26 .hero-shade{background:linear-gradient(90deg,color-mix(in srgb, var(--ocean) 90.20%, transparent),color-mix(in srgb, var(--ocean) "
+    },
+    {
+      "path": "archive/next-site/app/responsive.css",
+      "line": 163,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".button-primary, .hero-actions .button-primary, .hero-csr26 .hero-actions .button-primary, .header-cta {"
+    },
+    {
+      "path": "archive/next-site/app/responsive.css",
+      "line": 167,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".button-primary:hover, .hero-actions .button-primary:hover, .hero-csr26 .hero-actions .button-primary:hover, .header-cta:hover {"
+    },
+    {
+      "path": "archive/next-site/app/responsive.css",
+      "line": 178,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": ".hero-csr26 h1 .hero-title-future { background: none; color: var(--on-dark-accent); -webkit-text-fill-color: currentColor; }"
+    },
+    {
+      "path": "archive/next-site/app/llms.txt/route.ts",
+      "line": 4,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  return new Response(`# Núria Gelabert\\n\\n> Información y acompañamiento a organizaciones sobre reciclaje de plástico, Corsair Group y créditos CSR26.\\n\\nEste sitio presenta el servicio de Núria Gelabert, Senior Coordinator de Corsair Group. No es la web oficial de Corsair Group.\\n\\n## Contenido\\n\\n- [Contenido completo](${site.url}/index.md): contenido de la landing principal en Markdown.\\n- [Landing](${site.url}/es/): información completa, documentación y formulario.\\n- [Privacidad](${site.ur"
+    },
+    {
+      "path": "archive/next-site/app/index.md/route.ts",
+      "line": 4,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "  return new Response(`# Núria Gelabert · Reciclaje de plástico y CSR26\\n\\n${site.description}\\n\\nFuente: ${site.url}/es/\\nIdioma: español.\\n\\n## Servicio\\n\\nFinancia el reciclaje del plástico de tu organización. Con certificado auditado.\\n\\nCorsair Group convierte residuos plásticos en aceite de pirólisis, una materia prima que la industria petroquímica usa para fabricar plástico nuevo.\\n\\nNúria Gelabert, Senior Coordinator en Corsair Group, acompaña a empresas, fundaciones, asociaciones y desp"
+    },
+    {
+      "path": "archive/next-site/scripts/verify-i18n.mjs",
+      "line": 41,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "   assert.ok(html.includes(locale === 'es' ? 'Créditos de plástico CSR26 | Núria Gelabert' : 'CSR26 Plastic Credits | Núria Gelabert'));"
+    },
+    {
+      "path": "archive/next-site/scripts/verify-i18n.mjs",
+      "line": 104,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "   assert.deepEqual(optionLabels,['Calcular nuestra huella plástica','Créditos CSR26 y certificado','Uso en información de sostenibilidad / ESG','Otro'].map(key=>dictionary[key]));"
+    },
+    {
+      "path": "archive/next-site/scripts/verify-i18n.mjs",
+      "line": 144,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "    await page.goto(origin+`/${locale}/del-carbono-al-plastico/#csr26`);const other=locale==='es'?'en':'es';await page.locator('.language-selector a').filter({hasText:other.toUpperCase()}).click();await page.waitForURL(`**/${other}/del-carbono-al-plastico/#csr26`);assert.equal(await page.locator('html').getAttribute('lang'),other);"
+    },
+    {
+      "path": "archive/next-site/scripts/export-carbon-chart.mjs",
+      "line": 9,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " const social = `<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"1200\" height=\"630\"><rect width=\"1200\" height=\"630\" fill=\"${colors.navy}\"/><g font-family=\"Arial,sans-serif\" fill=\"${colors.white}\"><text x=\"75\" y=\"95\" font-size=\"30\">NÚRIA GELABERT</text><text x=\"75\" y=\"245\" font-size=\"50\" font-weight=\"700\">${dictionary['Reciclaje industrial de plástico']}</text><text x=\"75\" y=\"325\" font-size=\"68\" fill=\"${colors.green}\" font-weight=\"700\">CSR26</text><text x=\"75\" y=\"395\" font-size=\"30\">${dictionary['"
+    },
+    {
+      "path": "archive/next-site/lib/contact.ts",
+      "line": 2,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "export const interests = ['Calcular nuestra huella plástica', 'Créditos CSR26 y certificado', 'Uso en información de sostenibilidad / ESG', 'Otro'] as const;"
+    },
+    {
+      "path": "archive/next-site/lib/hero.ts",
+      "line": 2,
+      "series": [
+        "csr26"
+      ],
+      "excerpt": "export type HeroStyle = 'ocean' | 'csr26';"
+    },
+    {
+      "path": "archive/next-site/lib/carbon-chart.mjs",
+      "line": 41,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": " <text x=\"55\" y=\"913\" font-size=\"18\">${escape(t('La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.'))}</text></g></g></svg>`;"
+    },
+    {
+      "path": "archive/next-site/lib/structured-data.ts",
+      "line": 10,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    { '@type': 'Person', '@id': `${home}#nuria-gelabert`, name: site.name, jobTitle: t(\"Senior Coordinator\"), url: `${home}#nuria`, image: `${site.url}/images/nuria-cutout.webp`, description: t(\"Senior Coordinator de Corsair Group. Acompañamiento a organizaciones para financiar el reciclaje de plástico con créditos CSR26.\"), worksFor: { '@type': 'Organization', name: t(\"Corsair Group\"), url: 'https://corsairgroup.com/' }, ...(site.linkedin ? { sameAs: [site.linkedin] } : {}) },"
+    },
+    {
+      "path": "archive/next-site/lib/structured-data.ts",
+      "line": 11,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    { '@type': 'WebSite', '@id': `${home}#website`, name: t(\"Núria Gelabert · Reciclaje de plástico y CSR26\"), url: home, inLanguage: locale, publisher: { '@id': `${home}#nuria-gelabert` } },"
+    },
+    {
+      "path": "archive/next-site/lib/structured-data.ts",
+      "line": 13,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "    { '@type': 'Service', '@id': `${home}#servicio`, name: t(\"Acompañamiento en reciclaje de plástico y créditos CSR26\"), serviceType: t(\"Servicio ambiental para organizaciones\"), description: t(\"Información y acompañamiento para financiar la retirada y el reciclaje de plástico mediante créditos CSR26 de Corsair Group, con certificado auditado.\"), provider: { '@id': `${home}#nuria-gelabert` }, url: `${home}#csr26`, audience: { '@type': 'BusinessAudience', audienceType: t('Empresas, fundaciones, "
+    },
+    {
+      "path": "archive/next-site/lib/site.ts",
+      "line": 4,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  description: 'Financia el reciclaje de plástico de tu organización con créditos CSR26 y certificado auditado. Asesoramiento para empresas y entidades con Núria Gelabert.',"
+    },
+    {
+      "path": "archive/next-site/lib/site.ts",
+      "line": 13,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": " ['La historia', '#proyecto'], ['El valor', '#carbono'], ['CSR26', '#csr26'],"
+    },
+    {
+      "path": "archive/next-site/lib/site.ts",
+      "line": 19,
+      "series": [
+        "CSR26",
+        "csr26"
+      ],
+      "excerpt": "  ['CSR26', '#csr26'], ['Cómo funciona', '#como-funciona'],"
+    },
+    {
+      "path": "archive/next-site/lib/site.ts",
+      "line": 24,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  { q: '¿Qué son los créditos de plástico CSR26?', a: 'Cada crédito corresponde a 100 g de plástico retirado y reciclado (10 créditos por kilo). Cuando los créditos se asignan de forma definitiva a tu organización, esa cantidad queda registrada a tu nombre y ninguna otra organización puede contabilizarla.' },"
+    },
+    {
+      "path": "archive/next-site/lib/site.ts",
+      "line": 27,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "  { q: '¿Los créditos CSR26 son una inversión financiera?', a: 'No. Los ofrezco como un servicio ambiental para organizaciones: financiar la retirada y el reciclaje de una cantidad concreta de plástico. Una vez asignados a tu organización, los créditos quedan retirados de forma definitiva y no pueden venderse ni transferirse. No deben adquirirse con expectativa de rentabilidad.' },"
+    },
+    {
+      "path": "archive/next-site/data/landing-content.json",
+      "line": 76,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "archive/next-site/data/landing-content.json",
+      "line": 106,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "    \"DISTINTIVO CSR26\","
+    },
+    {
+      "path": "archive/astro-before-editorial/README.md",
+      "line": 22,
+      "series": [
+        "CSR26"
+      ],
+      "excerpt": "- `src/components/Journey.astro` conserva todo el recorrido «Del carbono al plástico», con 143 entradas de la fuente, en ES y EN. Se mantiene como página adicional, enlazada desde CSR26 y el pie. La fuente y la versión anterior continúan conservadas en el proyecto."
+    }
+  ],
+  "renderedReferences": [
+    {
+      "path": "documentacion.html",
+      "text": [
+        "03 — CERTIFICADO CSR27",
+        "Modelo de certificado CSR27"
+      ]
+    },
+    {
+      "path": "creditos-de-plastico/particulares.html",
+      "text": [
+        "La evolución histórica del mercado europeo del carbono no representa ni garantiza una evolución equivalente del valor de los créditos de plástico CSR26.",
+        "Los derechos de emisión EUA del EU ETS y los créditos de plástico CSR26 son instrumentos diferentes. La evolución del carbono no representa ni garantiza la evolución del valor de los CSR26."
+      ]
+    },
+    {
+      "path": "en/documentation.html",
+      "text": [
+        "03 — CSR27 CERTIFICATE",
+        "CSR27 certificate sample"
+      ]
+    },
+    {
+      "path": "en/plastic-credits/individuals.html",
+      "text": [
+        "Historical European carbon market prices neither represent nor guarantee equivalent changes in the value of CSR26 plastic credits.",
+        "EU ETS emission allowances (EUAs) and CSR26 plastic credits are different instruments. Carbon price history neither represents nor guarantees changes in CSR26 value."
+      ]
+    }
+  ]
+}

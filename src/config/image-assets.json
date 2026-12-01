@@ -1,4 +1,30 @@
 {
+  "/images/brand/corsair-capital/corsair-capital-dorado.png": {
+    "width": 2172,
+    "height": 724,
+    "variants": [
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-112-490cb5ea2c.webp",
+        "width": 112
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-224-490cb5ea2c.webp",
+        "width": 224
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-480-490cb5ea2c.webp",
+        "width": 480
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/brand--corsair-capital--corsair-capital-dorado-960-490cb5ea2c.webp",
+        "width": 960
+      }
+    ]
+  },
   "/images/brand/corsair-capital/corsair-capital.png": {
     "width": 2172,
     "height": 724,
@@ -527,6 +553,32 @@
       }
     ]
   },
+  "/images/community/colaboraciones/colaboraciones-economia-circular-plasticozero.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-320-bd96c118a7.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-640-bd96c118a7.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-960-bd96c118a7.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-1280-bd96c118a7.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-1600-bd96c118a7.webp",
+        "width": 1600
+      }
+    ]
+  },
   "/images/company/bangkok/instalacion-pirolisis-bangkok-tailandia.png": {
     "width": 1737,
     "height": 906,
@@ -720,6 +772,184 @@
       {
         "src": "/images/optimized/linkedin-original-635-f678bd5274.webp",
         "width": 635
+      }
+    ]
+  },
+  "/images/news/acuerdo-shell-corsair/acuerdo-shell-corsair-suministro-aceite-pirolisis.png": {
+    "width": 1671,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-320-3ee1ccca8d.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-640-3ee1ccca8d.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-960-3ee1ccca8d.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-1280-3ee1ccca8d.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-1600-3ee1ccca8d.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-horizontal.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-320-e4efeab4d2.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-640-e4efeab4d2.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-960-e4efeab4d2.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-1280-e4efeab4d2.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-1600-e4efeab4d2.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-pruebas.png": {
+    "width": 1199,
+    "height": 1312,
+    "variants": [
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-pruebas-320-f4b8d77b8d.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-pruebas-640-f4b8d77b8d.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-pruebas-960-f4b8d77b8d.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-pruebas-1199-f4b8d77b8d.webp",
+        "width": 1199
+      }
+    ]
+  },
+  "/images/news/iniciativa-empresarial/preparar-iniciativa-plastico-empresa-csr.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-320-275d0c66d8.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-640-275d0c66d8.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-960-275d0c66d8.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-1280-275d0c66d8.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-1600-275d0c66d8.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/news/proceso-industrial-corsair/proceso-industrial-reciclaje-plastico-corsair.png": {
+    "width": 1671,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-320-55821a5067.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-640-55821a5067.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-960-55821a5067.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-1280-55821a5067.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-1600-55821a5067.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/news/siete-preguntas/siete-preguntas-proyecto-creditos-plastico-csr.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-320-aeaccb51d9.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-960-aeaccb51d9.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-1280-aeaccb51d9.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-1600-aeaccb51d9.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/news/trazabilidad/trazabilidad-documentacion-creditos-plastico-csr.png": {
+    "width": 1670,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-320-fae87fe0bf.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-640-fae87fe0bf.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-960-fae87fe0bf.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-1280-fae87fe0bf.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-1600-fae87fe0bf.webp",
+        "width": 1600
       }
     ]
   },

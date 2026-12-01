@@ -10,7 +10,7 @@ sourceUrl: "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-
 readingMinutes: 2
 ---
 
-El anuncio de septiembre de 2024 conecta el aceite de pirólisis de Corsair con una cadena industrial de productos químicos. Su objeto es el suministro de materia prima; las condiciones de una participación CSR se documentan por separado.
+El anuncio de septiembre de 2024 conecta el aceite de pirólisis de [Corsair](/corsair#shell) con una cadena industrial de productos químicos. Su objeto es el suministro de materia prima; las condiciones de una participación CSR se documentan por separado.
 
 ## El contenido del anuncio
 

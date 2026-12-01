@@ -1,0 +1,61 @@
+{
+  "hash": "aeaccb51d9",
+  "checks": [
+    {
+      "lang": "es",
+      "path": "/noticias/siete-preguntas-creditos-plastico",
+      "width": 390,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "en",
+      "path": "/en/news/seven-questions-plastic-credits",
+      "width": 390,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "es",
+      "path": "/noticias",
+      "width": 390,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "en",
+      "path": "/en/news",
+      "width": 390,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "es",
+      "path": "/noticias/siete-preguntas-creditos-plastico",
+      "width": 1440,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-960-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "en",
+      "path": "/en/news/seven-questions-plastic-credits",
+      "width": 1440,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-960-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "es",
+      "path": "/noticias",
+      "width": 1440,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-960-aeaccb51d9.webp",
+      "loaded": true
+    },
+    {
+      "lang": "en",
+      "path": "/en/news",
+      "width": 1440,
+      "src": "http://127.0.0.1:3140/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-960-aeaccb51d9.webp",
+      "loaded": true
+    }
+  ]
+}

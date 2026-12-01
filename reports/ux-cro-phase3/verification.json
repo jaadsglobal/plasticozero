@@ -1,0 +1,1240 @@
+{
+  "metadataPages": 41,
+  "unchangedOtherPages": 27,
+  "unchangedHeader": 41,
+  "unchangedFooter": 41,
+  "sourceProtection": 408,
+  "responsive": [
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 320
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 320
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 375
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 375
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 430
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 430
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 768
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 768
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 1024
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 1024
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 1440
+    }
+  ],
+  "accessibility": [
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 390
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 390
+    },
+    {
+      "key": "home",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_industry",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_traceability",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_checklist",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_businesses",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "article_claims",
+      "lang": "es",
+      "width": 1440
+    },
+    {
+      "key": "home",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_industry",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_traceability",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_checklist",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_businesses",
+      "lang": "en",
+      "width": 1440
+    },
+    {
+      "key": "article_claims",
+      "lang": "en",
+      "width": 1440
+    }
+  ],
+  "contextualLinks": [
+    {
+      "id": "shell",
+      "lang": "es",
+      "hrefs": [
+        "/corsair#shell"
+      ]
+    },
+    {
+      "id": "industry",
+      "lang": "es",
+      "hrefs": [
+        "/creditos-de-plastico#video-proceso"
+      ]
+    },
+    {
+      "id": "traceability",
+      "lang": "es",
+      "hrefs": [
+        "/documentacion#evidencias"
+      ]
+    },
+    {
+      "id": "checklist",
+      "lang": "es",
+      "hrefs": [
+        "/creditos-de-plastico/particulares#que-contratas"
+      ]
+    },
+    {
+      "id": "businesses",
+      "lang": "es",
+      "hrefs": [
+        "/creditos-de-plastico/empresas#servicio-empresas"
+      ]
+    },
+    {
+      "id": "claims",
+      "lang": "es",
+      "hrefs": [
+        "/creditos-de-plastico/empresas#servicio-empresas",
+        "/documentacion#evidencias"
+      ]
+    },
+    {
+      "id": "shell",
+      "lang": "en",
+      "hrefs": [
+        "/en/corsair#shell"
+      ]
+    },
+    {
+      "id": "industry",
+      "lang": "en",
+      "hrefs": [
+        "/en/plastic-credits#video-proceso"
+      ]
+    },
+    {
+      "id": "traceability",
+      "lang": "en",
+      "hrefs": [
+        "/en/documentation#evidencias"
+      ]
+    },
+    {
+      "id": "checklist",
+      "lang": "en",
+      "hrefs": [
+        "/en/plastic-credits/individuals#que-contratas"
+      ]
+    },
+    {
+      "id": "businesses",
+      "lang": "en",
+      "hrefs": [
+        "/en/plastic-credits/businesses#servicio-empresas"
+      ]
+    },
+    {
+      "id": "claims",
+      "lang": "en",
+      "hrefs": [
+        "/en/plastic-credits/businesses#servicio-empresas",
+        "/en/documentation#evidencias"
+      ]
+    }
+  ],
+  "contactChecks": [
+    {
+      "lang": "es",
+      "width": 320,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 375,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 375,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 390,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 430,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 430,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 768,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 1024,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "formReached": true,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "formReached": true,
+      "disabled": true
+    }
+  ],
+  "formChecks": [
+    {
+      "lang": "es",
+      "realEndpointConfigured": false,
+      "requestsIntercepted": true,
+      "privacyRequired": true,
+      "errorStaysOnForm": true,
+      "mock201Thanks": true,
+      "payloadKeys": [
+        "name",
+        "phone",
+        "email",
+        "interest",
+        "message",
+        "website",
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_content",
+        "utm_term",
+        "li_fat_id",
+        "gclid",
+        "landing_page",
+        "lang",
+        "privacy"
+      ]
+    },
+    {
+      "lang": "en",
+      "realEndpointConfigured": false,
+      "requestsIntercepted": true,
+      "privacyRequired": true,
+      "errorStaysOnForm": true,
+      "mock201Thanks": true,
+      "payloadKeys": [
+        "name",
+        "phone",
+        "email",
+        "interest",
+        "message",
+        "website",
+        "utm_source",
+        "utm_medium",
+        "utm_campaign",
+        "utm_content",
+        "utm_term",
+        "li_fat_id",
+        "gclid",
+        "landing_page",
+        "lang",
+        "privacy"
+      ]
+    }
+  ],
+  "contractChecks": [
+    {
+      "name": "documented 201 acknowledgement",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "200 is not the proposed receipt contract",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "HTML is not a receipt",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "empty JSON is not a receipt",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "missing ID",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "invalid receipt date",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "date without time is not a receipt timestamp",
+      "passed": true,
+      "proposedOnly": true
+    },
+    {
+      "name": "error response",
+      "passed": true,
+      "proposedOnly": true
+    }
+  ],
+  "runtimeErrors": [],
+  "articlePairs": [
+    {
+      "id": "industry",
+      "es": [
+        "/creditos-de-plastico#video-proceso"
+      ],
+      "en": [
+        "/en/plastic-credits#video-proceso"
+      ]
+    },
+    {
+      "id": "traceability",
+      "es": [
+        "/documentacion#evidencias"
+      ],
+      "en": [
+        "/en/documentation#evidencias"
+      ]
+    },
+    {
+      "id": "checklist",
+      "es": [
+        "/creditos-de-plastico/particulares#que-contratas"
+      ],
+      "en": [
+        "/en/plastic-credits/individuals#que-contratas"
+      ]
+    },
+    {
+      "id": "businesses",
+      "es": [
+        "/creditos-de-plastico/empresas#servicio-empresas"
+      ],
+      "en": [
+        "/en/plastic-credits/businesses#servicio-empresas"
+      ]
+    },
+    {
+      "id": "shell",
+      "es": [
+        "/corsair#shell"
+      ],
+      "en": [
+        "/en/corsair#shell"
+      ]
+    },
+    {
+      "id": "claims",
+      "es": [
+        "/creditos-de-plastico/empresas#servicio-empresas",
+        "/documentacion#evidencias"
+      ],
+      "en": [
+        "/en/plastic-credits/businesses#servicio-empresas",
+        "/en/documentation#evidencias"
+      ]
+    }
+  ]
+}

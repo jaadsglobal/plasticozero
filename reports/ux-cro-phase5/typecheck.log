@@ -1,0 +1,10 @@
+
+> nuria-gelabert@2.0.0 typecheck
+> astro check
+
+21:56:50 [types] Generated 40ms
+21:56:50 [check] Getting diagnostics for Astro files in /Users/juanguillermomarquezperez/LANDING PREMIUM NÚRIA GELABERT...
+Result (92 files):
+- 0 errors
+- 0 warnings
+- 0 hints

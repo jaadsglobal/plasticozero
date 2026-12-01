@@ -1,0 +1,54 @@
+---
+import Chapter from './Chapter.astro';
+import {routes,type Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};
+const es=lang==='es';
+const steps=es?[
+ ['Una propuesta concreta','Defines la actividad que quieres apoyar, la cantidad, el coste y las condiciones del servicio.'],
+ ['Un trabajo sobre el plástico','Tu aportación financia la retirada y el reciclaje. La actividad confirmada se relaciona con los créditos y las referencias del servicio.'],
+ ['Un recorrido que puedes seguir','Consultas las actualizaciones y la liberación progresiva de créditos según las condiciones acordadas.']
+]:[
+ ['A specific proposal','You define the activity you want to support, the quantity, cost and service terms.'],
+ ['Work on plastic waste','Your contribution funds removal and recycling. Confirmed activity is connected to the credits and service references.'],
+ ['A journey you can follow','You check updates and the gradual release of credits under the agreed terms.']
+];
+const documents=es?[
+ ['Confirmación del servicio','El alcance y las condiciones de tu participación.'],
+ ['Información de seguimiento','Actualizaciones de la actividad y las cantidades comunicadas.'],
+ ['Certificado de aportación','Identifica la aportación documentada a tu nombre, según el procedimiento del programa.']
+]:[
+ ['Service confirmation','The scope and terms of your participation.'],
+ ['Progress information','Updates on activity and reported quantities.'],
+ ['Contribution certificate','Identifies the contribution documented in your name, under the programme’s procedure.']
+];
+---
+<Chapter id="servicio-csr" label={es?'EL SERVICIO CSR':'THE CSR SERVICE'} title={es?'Cómo funciona el servicio CSR.':'How the CSR service works.'}>
+ <div class="split home-service-overview">
+  <div>
+   <ol class="home-service-steps">{steps.map(([title,body],i)=><li><span class="card-index" aria-hidden="true">0{i+1}</span><div><strong>{title}</strong><p>{body}</p></div></li>)}</ol>
+   <a class="arrow-link" href={routes.credits[lang]}>{es?'Conoce el proceso y los créditos CSR ↗':'Explore the process and CSR credits ↗'}</a>
+  </div>
+  <article id="documentacion-seguimiento" aria-labelledby="home-deliverables-title">
+   <h3 id="home-deliverables-title">{es?'Qué recibes y puedes consultar.':'What you receive and can check.'}</h3>
+   <dl class="home-service-documents">{documents.map(([title,body])=><div><dt>{title}</dt><dd>{body}</dd></div>)}</dl>
+   <p class="body-context">{es?'Los plazos, las actualizaciones y la emisión del certificado se determinan en las condiciones de tu servicio.':'Timing, updates and certificate issuance are determined by your service terms.'}</p>
+   <a class="arrow-link" href={routes.documentation[lang]}>{es?'Consulta la documentación y su alcance ↗':'Explore the documentation and its scope ↗'}</a>
+  </article>
+ </div>
+</Chapter>
+<style>
+.home-service-overview{align-items:start}
+.home-service-steps{list-style:none;padding:0;margin:0 0 24px}
+.home-service-steps li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:18px;padding:20px 0;border-top:1px solid var(--line)}
+.home-service-steps .card-index{font-size:12px;padding-top:3px}
+.home-service-steps strong{font-size:17px;font-weight:600;color:var(--navy)}
+.home-service-steps p{font-size:16px;margin:8px 0 0;line-height:1.75}
+.home-service-overview>article{min-width:0;scroll-margin-top:130px}
+.home-service-overview h3{font-size:clamp(27px,3vw,34px);line-height:1.25;margin:0 0 24px}
+.home-service-documents{margin:0}
+.home-service-documents>div{padding:16px 0;border-top:1px solid var(--line)}
+.home-service-documents dt{font-size:16px;font-weight:600;color:var(--navy)}
+.home-service-documents dd{font-size:16px;margin:6px 0 0;line-height:1.75}
+.home-service-overview .arrow-link{display:inline-block;font-size:15px}
+@media(max-width:850px){.home-service-overview{gap:36px}}
+</style>

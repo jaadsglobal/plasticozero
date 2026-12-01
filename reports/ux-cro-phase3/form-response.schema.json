@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Propuesta de confirmación de recepción; HTTP 201 y Content-Type application/json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "success",
+    "status",
+    "submissionId",
+    "receivedAt"
+  ],
+  "properties": {
+    "success": {
+      "const": true
+    },
+    "status": {
+      "const": "received"
+    },
+    "submissionId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,127}$"
+    },
+    "receivedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

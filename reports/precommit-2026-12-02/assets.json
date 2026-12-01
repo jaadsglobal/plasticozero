@@ -1,0 +1,42 @@
+{
+  "imagesInManifest": 54,
+  "variantsVerified": 237,
+  "newAssetsWithOriginals": [
+    {
+      "public": "public/images/news/acuerdo-shell-corsair/acuerdo-shell-corsair-suministro-aceite-pirolisis.png",
+      "source": "source-assets/news/acuerdo-shell-corsair/image_acuerdo.png"
+    },
+    {
+      "public": "public/images/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-horizontal.png",
+      "source": "source-assets/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-horizontal.png"
+    },
+    {
+      "public": "public/images/news/directiva-2024-825/directiva-2024-825-afirmaciones-ambientales-pruebas.png",
+      "source": "source-assets/news/directiva-2024-825/image_directiva2024.png"
+    },
+    {
+      "public": "public/images/news/iniciativa-empresarial/preparar-iniciativa-plastico-empresa-csr.png",
+      "source": "source-assets/news/iniciativa-empresarial/image_iniciativa.png"
+    },
+    {
+      "public": "public/images/news/proceso-industrial-corsair/proceso-industrial-reciclaje-plastico-corsair.png",
+      "source": "source-assets/news/proceso-industrial-corsair/image_procesoindustrial.png"
+    },
+    {
+      "public": "public/images/news/siete-preguntas/siete-preguntas-proyecto-creditos-plastico-csr.png",
+      "source": "source-assets/news/siete-preguntas/image_sietepreguntas-revisada.png"
+    },
+    {
+      "public": "public/images/news/trazabilidad/trazabilidad-documentacion-creditos-plastico-csr.png",
+      "source": "source-assets/news/trazabilidad/image_trazabilidad.png"
+    },
+    {
+      "public": "public/images/community/colaboraciones/colaboraciones-economia-circular-plasticozero.png",
+      "source": "source-assets/community/colaboraciones/image_colaboraciones.png"
+    },
+    {
+      "public": "public/images/brand/corsair-capital/corsair-capital-dorado.png",
+      "source": "source-assets/brand/corsair-capital/dorado-2026-12-01/corsair-capital-dorado-sin-fondo.png"
+    }
+  ]
+}

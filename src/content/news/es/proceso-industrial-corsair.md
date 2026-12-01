@@ -10,7 +10,7 @@ sourceUrl: "https://corsairgroup.com/pyrolysis/"
 readingMinutes: 2
 ---
 
-El recorrido industrial une la preparación del residuo, su transformación térmica y el tratamiento de lo que sale del reactor. El aceite obtenido es una materia prima intermedia, no un producto terminado.
+El [recorrido industrial](/creditos-de-plastico#video-proceso) une la preparación del residuo, su transformación térmica y el tratamiento de lo que sale del reactor. El aceite obtenido es una materia prima intermedia, no un producto terminado.
 
 ## Lo que describe la empresa
 

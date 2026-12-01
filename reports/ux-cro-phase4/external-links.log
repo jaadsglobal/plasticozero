@@ -1,0 +1,34 @@
+manual-check-access-restricted 403 https://www.corsairconnect.com/
+accessible 200 https://malaysia.controlunion.com/insight/control-union-malaysia-and-corsair-group-international-join-forces-to-strengthen-plastic-credit-integrity-and-advance-circularity/
+accessible 200 https://www.esma.europa.eu/sites/default/files/library/esma35-42-1088_qas_crowdfunding_ecspr.pdf
+accessible 200 https://corsairgroup.com/csr-plastic-credit/
+accessible 200 https://corsairgroup.com/news/corsair-capital-investment-opportunity-is-now-open/
+accessible 200 https://corsairgroup.com/corsair-capital/
+manual-check-access-restricted 403 https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-to-supply-shell-with-plastic-pyrolysis-oil-from-finland-913812
+accessible 202 https://eur-lex.europa.eu/eli/dir/2024/825/oj
+accessible 202 https://eur-lex.europa.eu/eli/dir/2026/470/oj
+accessible 202 https://eur-lex.europa.eu/eli/reg/2025/40/oj
+accessible 200 https://corsairgroup.com/about-us/
+accessible 200 https://corsairgroup.com/pyrolysis/
+accessible 200 https://www.boe.es/eli/es/rd/2022/12/27/1055
+accessible 200 https://www.boe.es/eli/es/l/2022/04/08/7
+accessible 200 https://www.boe.es/eli/es/l/2018/12/28/11
+accessible 200 https://ghgprotocol.org/corporate-value-chain-scope-3-standard
+accessible 200 https://unfccc.int/process-and-meetings/the-kyoto-protocol
+accessible 200 https://tradingeconomics.com/commodity/carbon
+accessible 200 https://icapcarbonaction.com/en/terms-use-and-documentation-notes-allowance-price-explorer
+accessible 200 https://verra.org/verra-issues-first-plastic-waste-reduction-credits/
+accessible 200 https://verra.org/verra-launches-new-plastic-standard-to-drive-investment-in-plastic-waste-collection-and-recycling-projects/
+accessible 200 https://verra.org/programs/verified-carbon-standard/
+accessible 200 https://verra.org/programs/plastic-waste-reduction-standard/
+accessible 200 https://corsairconnect.com/terms_and_conditions.pdf
+accessible 200 https://www.shell.com/business-customers/chemicals/chemical-recycling-tackling-plastic-waste.html
+manual-check-access-restricted 403 https://chem.echa.europa.eu/
+accessible 200 https://climate.ec.europa.eu/areas-action/carbon-markets/about-eu-ets_en
+accessible 200 https://environment.ec.europa.eu/topics/waste-and-recycling/waste-framework-directive_en
+accessible 202 https://eur-lex.europa.eu/eli/reg/2006/1907/oj
+accessible 200 https://iscc-system.org/certification/all-certificates/download-info/
+accessible 200 https://iscc-system.org/certification/certification-schemes/iscc-plus/
+manual-check-access-restricted 429 https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/sustainable-consumption_en
+manual-check-network  https://www.eionet.europa.eu/etcs/etc-cm/products/etc-cm-report-2025-06/@@download/file/ETS-Report_2025_final.pdf
+{"total":33,"accessible":28,"notFound":0,"manualCheck":5}

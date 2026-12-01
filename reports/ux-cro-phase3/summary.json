@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "phase": 3,
+  "sourceFiles": [
+    "src/editorial/copy.ts",
+    "src/editorial/Home.astro",
+    "src/content/news/en/corsair-industrial-process.md",
+    "src/content/news/en/corsair-shell-agreement.md",
+    "src/content/news/en/directive-2024-825-environmental-claims.md",
+    "src/content/news/en/plastic-credit-traceability-documents.md",
+    "src/content/news/en/preparing-business-plastic-initiative.md",
+    "src/content/news/en/seven-questions-plastic-credits.md",
+    "src/content/news/es/acuerdo-corsair-shell.md",
+    "src/content/news/es/directiva-2024-825-afirmaciones-ambientales.md",
+    "src/content/news/es/preparar-iniciativa-plastico-empresa.md",
+    "src/content/news/es/proceso-industrial-corsair.md",
+    "src/content/news/es/siete-preguntas-creditos-plastico.md",
+    "src/content/news/es/trazabilidad-documentos-creditos-plastico.md"
+  ],
+  "contextualLinks": 14,
+  "ctaLabelPairs": 2,
+  "metadataUnchanged": 41,
+  "responsiveCases": 140,
+  "generalResponsiveCases": 280,
+  "accessibilityChecks": 40,
+  "mockFormChecks": 2,
+  "proposedContractChecks": 8,
+  "formEnabled": false,
+  "integrationModified": false,
+  "editorialDifferencesPreexisting": [
+    "Diferencia editorial previa: el artículo de preparación empresarial omite en inglés el párrafo español de ejemplos.",
+    "Diferencia editorial previa: el artículo de afirmaciones ambientales condensa en inglés el párrafo español sobre información de la Comisión Europea."
+  ],
+  "committed": false,
+  "deployed": false,
+  "phase4Started": false
+}

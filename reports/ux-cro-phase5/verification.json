@@ -1,0 +1,669 @@
+{
+  "contract": [
+    {
+      "name": "valid",
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "name": "valid timezone",
+      "accepted": true,
+      "expected": true
+    },
+    {
+      "name": "200",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "202",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "500",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "missing success",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "false success",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "string success",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "missing status",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "wrong status",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "missing ID",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "blank ID",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "numeric ID",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "invalid ID",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "long ID",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "missing date",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "invalid date",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "impossible day",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "invalid month",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "no timezone",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "invalid hour",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "invalid offset",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "HTML",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "malformed JSON",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "empty object",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "null",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "array",
+      "accepted": false,
+      "expected": false
+    },
+    {
+      "name": "no content",
+      "accepted": false,
+      "expected": false
+    }
+  ],
+  "thanks": [
+    {
+      "lang": "es",
+      "name": "valid",
+      "confirmed": true
+    },
+    {
+      "lang": "es",
+      "name": "invalid receipt",
+      "confirmed": false
+    },
+    {
+      "lang": "es",
+      "name": "expired",
+      "confirmed": false
+    },
+    {
+      "lang": "es",
+      "name": "wrong destination",
+      "confirmed": false
+    },
+    {
+      "lang": "es",
+      "name": "future",
+      "confirmed": false
+    },
+    {
+      "lang": "en",
+      "name": "valid",
+      "confirmed": true
+    },
+    {
+      "lang": "en",
+      "name": "invalid receipt",
+      "confirmed": false
+    },
+    {
+      "lang": "en",
+      "name": "expired",
+      "confirmed": false
+    },
+    {
+      "lang": "en",
+      "name": "wrong destination",
+      "confirmed": false
+    },
+    {
+      "lang": "en",
+      "name": "future",
+      "confirmed": false
+    }
+  ],
+  "errors": [
+    {
+      "lang": "es",
+      "test": "form remains unconfigured and disabled; native validation; no POST",
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "test": "form remains unconfigured and disabled; native validation; no POST",
+      "pass": true
+    },
+    {
+      "test": "static host English fallback keeps original URL/404 and initialises navigation",
+      "pass": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 320,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 320,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 320,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 320,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 375,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 375,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 375,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 375,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 375,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 430,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 430,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 430,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 430,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 430,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 430,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 430,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 430,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 768,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 1024,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 1024,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 1024,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 1024,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 1024,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 1024,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 1024,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 1024,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/missing-phase5"
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/gracias"
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa"
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/missing-phase5"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/thank-you"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims"
+    }
+  ],
+  "axe": [
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/missing-phase5",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/gracias",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/missing-phase5",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/thank-you",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/missing-phase5",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/gracias",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/noticias/preparar-iniciativa-plastico-empresa",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/missing-phase5",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/thank-you",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/news/preparing-business-plastic-initiative",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "path": "/en/news/directive-2024-825-environmental-claims",
+      "violations": 0
+    }
+  ],
+  "posts": [],
+  "metadata": [
+    "/corsair-connect",
+    "/en/corsair-connect",
+    "/",
+    "/en",
+    "/corsair-capital",
+    "/en/corsair-capital",
+    "/corsair",
+    "/en/corsair",
+    "/creditos-de-plastico",
+    "/en/plastic-credits",
+    "/creditos-de-plastico/empresas",
+    "/en/plastic-credits/businesses",
+    "/creditos-de-plastico/particulares",
+    "/en/plastic-credits/individuals",
+    "/documentacion",
+    "/en/documentation",
+    "/comunidad",
+    "/en/community",
+    "/noticias",
+    "/en/news",
+    "/noticias/acuerdo-corsair-shell",
+    "/en/news/corsair-shell-agreement",
+    "/gracias",
+    "/en/thank-you",
+    "/aviso-legal",
+    "/en/legal-notice",
+    "/privacidad",
+    "/en/privacy",
+    "/cookies",
+    "/en/cookies",
+    "/noticias/proceso-industrial-corsair",
+    "/en/news/corsair-industrial-process",
+    "/noticias/trazabilidad-documentos-creditos-plastico",
+    "/en/news/plastic-credit-traceability-documents",
+    "/noticias/siete-preguntas-creditos-plastico",
+    "/en/news/seven-questions-plastic-credits",
+    "/noticias/preparar-iniciativa-plastico-empresa",
+    "/en/news/preparing-business-plastic-initiative",
+    "/noticias/directiva-2024-825-afirmaciones-ambientales",
+    "/en/news/directive-2024-825-environmental-claims"
+  ],
+  "unchangedPages": [
+    "/corsair-connect",
+    "/en/corsair-connect",
+    "/corsair-capital",
+    "/en/corsair-capital",
+    "/corsair",
+    "/en/corsair",
+    "/creditos-de-plastico",
+    "/en/plastic-credits",
+    "/creditos-de-plastico/empresas",
+    "/en/plastic-credits/businesses",
+    "/creditos-de-plastico/particulares",
+    "/en/plastic-credits/individuals",
+    "/documentacion",
+    "/en/documentation",
+    "/comunidad",
+    "/en/community",
+    "/noticias",
+    "/en/news",
+    "/noticias/acuerdo-corsair-shell",
+    "/en/news/corsair-shell-agreement",
+    "/aviso-legal",
+    "/en/legal-notice",
+    "/privacidad",
+    "/en/privacy",
+    "/cookies",
+    "/en/cookies",
+    "/noticias/proceso-industrial-corsair",
+    "/en/news/corsair-industrial-process",
+    "/noticias/trazabilidad-documentos-creditos-plastico",
+    "/en/news/plastic-credit-traceability-documents",
+    "/noticias/siete-preguntas-creditos-plastico",
+    "/en/news/seven-questions-plastic-credits"
+  ]
+}

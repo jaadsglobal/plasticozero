@@ -1,0 +1,10 @@
+
+> nuria-gelabert@2.0.0 typecheck
+> astro check
+
+17:26:33 [types] Generated 27ms
+17:26:33 [check] Getting diagnostics for Astro files in /private/tmp/plasticozero-phase4-audit...
+Result (89 files):
+- 0 errors
+- 0 warnings
+- 0 hints

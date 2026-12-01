@@ -1,0 +1,30 @@
+ M scripts/verify.mjs
+ M src/content/news/en/corsair-industrial-process.md
+ M src/content/news/en/corsair-shell-agreement.md
+ M src/content/news/en/directive-2024-825-environmental-claims.md
+ M src/content/news/en/plastic-credit-traceability-documents.md
+ M src/content/news/en/preparing-business-plastic-initiative.md
+ M src/content/news/en/seven-questions-plastic-credits.md
+ M src/content/news/es/acuerdo-corsair-shell.md
+ M src/content/news/es/directiva-2024-825-afirmaciones-ambientales.md
+ M src/content/news/es/preparar-iniciativa-plastico-empresa.md
+ M src/content/news/es/proceso-industrial-corsair.md
+ M src/content/news/es/siete-preguntas-creditos-plastico.md
+ M src/content/news/es/trazabilidad-documentos-creditos-plastico.md
+ M src/editorial/BusinessPractice.astro
+ M src/editorial/Detail.astro
+ M src/editorial/Home.astro
+ M src/editorial/Individuals.astro
+ M src/editorial/Layout.astro
+ M src/editorial/copy.ts
+ M src/editorial/interactions.ts
+ M src/editorial/phase1.css
+?? reports/ux-cro-phase1/
+?? reports/ux-cro-phase2/
+?? reports/ux-cro-phase3/
+?? reports/ux-cro-phase4/
+?? scripts/capture-ux-cro-phase2.mjs
+?? scripts/verify-ux-cro-phase1.mjs
+?? scripts/verify-ux-cro-phase2.mjs
+?? scripts/verify-ux-cro-phase3.mjs
+?? src/editorial/HomeServiceSummary.astro

@@ -1,6 +1,7 @@
 export {};
 import './language-navigation';
 import './preserve-acronyms';
+import {isFormReceipt,readFormReceipt} from './form-receipt';
 const body=document.body;
 const lang=body.dataset.lang==='en'?'en':'es';
 const store={get:(key:string)=>{try{return sessionStorage.getItem(key)}catch{return null}},set:(key:string,value:string)=>{try{sessionStorage.setItem(key,value)}catch{}}};
@@ -40,13 +41,14 @@ if(form){
   if(!form.dataset.endpoint){return}
   const payload=Object.fromEntries(data.entries());payload.privacy=String(data.get('privacy')==='on');
   for(const name of ['name']){const field=form.elements.namedItem(name) as HTMLInputElement|HTMLTextAreaElement;if(field.required&&!field.value.trim()){field.setCustomValidity(form.dataset.required!);field.reportValidity();return}}
+  for(const key of ['ng-lead-receipt','ng-lead-name','ng-lead-confirmed','ng-lead-pending']){try{sessionStorage.removeItem(key)}catch{}}
   form.dataset.busy='true';button.disabled=true;button.textContent=form.dataset.sendingLabel!;status.textContent='';
   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),15000);
   try{
    const response=await fetch(form.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,privacy:true}),credentials:'omit',signal:controller.signal});
-   if(!response.ok)throw new Error('send');
-   if(response.headers.get('content-type')?.includes('application/json')){const result=await response.json();if(result.success===false||result.ok===false)throw new Error('send')}
-   store.set('ng-lead-pending',crypto.randomUUID());store.set('ng-lead-confirmed','true');
+   const receipt=await readFormReceipt(response);
+   store.set('ng-lead-receipt',JSON.stringify({receipt,thanksPath:form.dataset.thanks,confirmedAt:Date.now()}));
+   store.set('ng-lead-pending',receipt.submissionId);store.set('ng-lead-confirmed','true');
    store.set('ng-lead-name',String(data.get('name')||'').trim().slice(0,100));
    location.assign(form.dataset.thanks!);
   }catch{status.textContent=form.dataset.sendError!;button.disabled=false;button.textContent=form.dataset.sendLabel!;form.dataset.busy='false'}finally{clearTimeout(timeout)}
@@ -54,7 +56,27 @@ if(form){
  const submitButton=form.querySelector<HTMLButtonElement>('[type=submit]');if(submitButton)submitButton.disabled=!form.dataset.endpoint;
 }
 const heading=document.querySelector<HTMLElement>('[data-thanks-heading]');
-if(heading){const name=(store.get('ng-lead-name')||query.get('n'))?.replace(/[\u0000-\u001f]/g,'').trim().slice(0,100);try{sessionStorage.removeItem('ng-lead-name')}catch{}if(name)heading.textContent=heading.dataset.personal!.replace('{name}',name);if(query.has('n')){query.delete('n');history.replaceState(null,'',location.pathname+(query.size?'?'+query.toString():'')+location.hash)}}
+let confirmedThanks=false;
+if(heading){
+ let saved:unknown;try{saved=JSON.parse(store.get('ng-lead-receipt')||'null')}catch{}
+ if(saved&&typeof saved==='object'){
+  const entry=saved as Record<string,unknown>;
+  // One-use confirmation, scoped to the destination and a recent local submission.
+  confirmedThanks=isFormReceipt(entry.receipt)&&entry.thanksPath===location.pathname
+   &&typeof entry.confirmedAt==='number'&&entry.confirmedAt<=Date.now()&&Date.now()-entry.confirmedAt<15*60*1000;
+ }
+ const name=store.get('ng-lead-name')?.replace(/[\u0000-\u001f]/g,'').trim().slice(0,100);
+ for(const key of ['ng-lead-receipt','ng-lead-name']){try{sessionStorage.removeItem(key)}catch{}}
+ if(confirmedThanks){
+  heading.textContent=name?heading.dataset.personal!.replace('{name}',name):heading.dataset.confirmed!;
+  document.querySelectorAll<HTMLElement>('[data-thanks-confirmed]').forEach(el=>el.hidden=false);
+  document.querySelectorAll<HTMLElement>('[data-thanks-neutral]').forEach(el=>el.hidden=true);
+ }else{
+  for(const key of ['ng-lead-confirmed','ng-lead-pending']){try{sessionStorage.removeItem(key)}catch{}}
+ }
+ // Legacy name parameters never establish receipt and must not remain in the URL.
+ if(query.has('n')){query.delete('n');history.replaceState(null,'',location.pathname+(query.size?'?'+query.toString():'')+location.hash)}
+}
 type Consent={analytics:boolean;ads:boolean;external:boolean};
 let consent:Consent={analytics:false,ads:false,external:false};let saved=false;
 try{const value=localStorage.getItem('ng-consent-v2');if(value){const parsed=JSON.parse(value);consent={analytics:parsed.analytics===true,ads:parsed.ads===true,external:parsed.external===true};saved=true}}catch{}
@@ -62,7 +84,7 @@ const banner=document.querySelector<HTMLElement>('[data-cookie-banner]');const o
 const dataLayer=()=>((window as unknown as {dataLayer:unknown[]}).dataLayer||=[]);
 const gtag=(...args:unknown[])=>{const fn=(window as unknown as {gtag:(...args:unknown[])=>void}).gtag;fn?.(...args)};
 let loaded=false;
-function measureLead(){if(body.dataset.page==='thanks'&&store.get('ng-lead-confirmed')==='true'&&store.get('ng-lead-pending')&&consent.analytics){dataLayer().push({event:'generate_lead',lang,page_location:location.origin+location.pathname});store.set('ng-lead-pending','')}}
+function measureLead(){if(confirmedThanks&&body.dataset.page==='thanks'&&store.get('ng-lead-confirmed')==='true'&&store.get('ng-lead-pending')&&consent.analytics){dataLayer().push({event:'generate_lead',lang,page_location:location.origin+location.pathname});store.set('ng-lead-pending','')}}
 function apply(){
  gtag('consent','update',{analytics_storage:consent.analytics?'granted':'denied',ad_storage:consent.ads?'granted':'denied',ad_user_data:consent.ads?'granted':'denied',ad_personalization:consent.ads?'granted':'denied',functionality_storage:consent.external?'granted':'denied',personalization_storage:'denied',security_storage:'denied'});
  if((consent.analytics||consent.ads)&&body.dataset.gtm&&!loaded){loaded=true;dataLayer().push({'gtm.start':Date.now(),event:'gtm.js',page_location:location.origin+location.pathname});const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtm.js?id='+encodeURIComponent(body.dataset.gtm);document.head.append(script)}

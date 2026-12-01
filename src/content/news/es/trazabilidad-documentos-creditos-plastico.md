@@ -10,7 +10,7 @@ sourceUrl: "https://corsairgroup.com/csr-plastic-credit/"
 readingMinutes: 2
 ---
 
-Una aportación documentada debe poder seguirse desde la actividad física hasta el certificado. Cada evidencia responde a una parte de ese recorrido: trabajo, cadena industrial, sustancias, aportación y registro digital.
+Una aportación documentada debe poder seguirse desde la actividad física hasta el certificado. [Cada evidencia responde a una parte de ese recorrido](/documentacion#evidencias): trabajo, cadena industrial, sustancias, aportación y registro digital.
 
 ## 1. Informe de actividad y verificación externa
 

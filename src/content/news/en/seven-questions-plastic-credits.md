@@ -10,7 +10,7 @@ sourceUrl: "https://verra.org/programs/plastic-waste-reduction-standard/"
 readingMinutes: 3
 ---
 
-Before choosing a plastic credit service, understand its scope, terms and how the work can be checked. These seven questions help you compare proposals using the same information.
+Before choosing a [plastic credit service](/en/plastic-credits/individuals#que-contratas), understand its scope, terms and how the work can be checked. These seven questions help you compare proposals using the same information.
 
 ## 1. Which activity am I supporting?
 

@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01T22:07:20.340604+01:00",
+  "corrected": [
+    "strict receipt validation",
+    "neutral unconfirmed thanks",
+    "English 404",
+    "two EN editorial omissions"
+  ],
+  "build": "PASS",
+  "typecheck": {
+    "files": 92,
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "responseFixtures": 28,
+  "thanksScenarios": 10,
+  "targetedResponsive": 56,
+  "targetedAxe": 16,
+  "regressionResponsive": 280,
+  "metadataUnchanged": 40,
+  "otherMainUnchanged": 32,
+  "postsSent": 0,
+  "endpointConfigured": false,
+  "publicAssetsChanged": false,
+  "deploymentConfigurationChanged": false,
+  "pending": [
+    "legal operator and privacy",
+    "real receiver and activation approval",
+    "CSR26 / CSR27 confirmation",
+    "verified first-publication dates for ES and EN video",
+    "final hosting validation",
+    "other non-authorised Phase 4 items"
+  ]
+}

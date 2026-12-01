@@ -1,0 +1,412 @@
+{
+  "metadataPages": 41,
+  "unchangedInteriorMain": 39,
+  "unchangedFooter": 41,
+  "sourceProtection": 117,
+  "homeChecks": [
+    {
+      "lang": "es",
+      "width": 320,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 375,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 375,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 390,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 430,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 430,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 768,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 1024,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "order": [
+        "top",
+        "empresas",
+        "personas",
+        "servicio-csr",
+        "quien",
+        "recorrido",
+        "corsair",
+        "preguntas",
+        "contacto"
+      ],
+      "formUnchanged": true,
+      "anchors": true
+    }
+  ],
+  "menuChecks": [
+    {
+      "lang": "es",
+      "width": 320,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 375,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 375,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 390,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 430,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 430,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 768,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 1024,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 1024,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "groupKeyboard": true,
+      "focusTrap": true,
+      "allDestinationsReachable": true
+    }
+  ],
+  "accessibility": [
+    {
+      "lang": "es",
+      "width": 390,
+      "state": "menu open"
+    },
+    {
+      "lang": "es",
+      "width": 390,
+      "state": "home"
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "state": "menu open"
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "state": "home"
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "state": "menu open"
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "state": "home"
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "state": "menu open"
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "state": "home"
+    }
+  ],
+  "heroComparisons": [
+    {
+      "lang": "es",
+      "width": 390,
+      "identicalPixels": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "identicalPixels": true
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "identicalPixels": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "identicalPixels": true
+    }
+  ],
+  "runtimeErrors": [],
+  "languageNavigation": true
+}

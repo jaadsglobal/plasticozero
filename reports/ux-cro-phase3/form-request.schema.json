@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Propuesta de solicitud compatible con el JSON actual de PlasticoZero",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "email",
+    "interest",
+    "privacy",
+    "lang"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160,
+      "pattern": "\\S"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "maxLength": 254
+    },
+    "phone": {
+      "type": "string",
+      "maxLength": 30
+    },
+    "interest": {
+      "enum": [
+        "csr",
+        "corsair-connect",
+        "corsair-capital-info",
+        "recycling-projects",
+        "other"
+      ]
+    },
+    "message": {
+      "type": "string",
+      "maxLength": 3000
+    },
+    "website": {
+      "const": ""
+    },
+    "privacy": {
+      "const": true
+    },
+    "lang": {
+      "enum": [
+        "es",
+        "en"
+      ]
+    },
+    "landing_page": {
+      "type": "string",
+      "format": "uri"
+    },
+    "utm_source": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "utm_medium": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "utm_campaign": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "utm_content": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "utm_term": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "li_fat_id": {
+      "type": "string",
+      "maxLength": 250
+    },
+    "gclid": {
+      "type": "string",
+      "maxLength": 250
+    }
+  }
+}

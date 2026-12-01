@@ -10,7 +10,7 @@ sourceUrl: "https://www.accessnewswire.com/newsroom/en/clean-technology/corsair-
 readingMinutes: 2
 ---
 
-The September 2024 announcement connects Corsair’s pyrolysis oil with an industrial chemicals supply chain. It concerns feedstock supply; the terms of CSR participation are documented separately.
+The September 2024 announcement connects [Corsair](/en/corsair#shell)’s pyrolysis oil with an industrial chemicals supply chain. It concerns feedstock supply; the terms of CSR participation are documented separately.
 
 ## What was announced
 

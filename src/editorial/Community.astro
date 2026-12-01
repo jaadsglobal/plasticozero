@@ -1,7 +1,7 @@
 ---
-import PhotoSlot from './PhotoSlot.astro';import Chapter from './Chapter.astro';import {type Locale} from './routes';const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
+import {photos} from '../config';import {imageAttrs} from '../config/responsive-images';import Chapter from './Chapter.astro';import {type Locale} from './routes';const {lang}=Astro.props as {lang:Locale};const es=lang==='es';
 ---
-<Chapter id="experiencias" label={es?'COLABORACIONES':'COLLABORATIONS'} title={es?'¿Qué te gustaría poner en marcha?':'What would you like to get started?'}><div class="personal-community"><PhotoSlot name="community" lang={lang}><svg viewBox="0 0 360 400" role="img" aria-label={es?'Personas conectadas en torno a un proyecto común':'People connected around a shared project'}><rect width="360" height="400" rx="6" fill="var(--sand)"/><g stroke="var(--blue)" stroke-width="2" fill="none"><path d="m180 180-90-70m90 70 90-70m-90 70v110"/><circle cx="180" cy="180" r="32"/><circle cx="90" cy="110" r="24"/><circle cx="270" cy="110" r="24"/><circle cx="180" cy="290" r="24"/></g><g fill="var(--sage)" stroke="var(--navy)" stroke-width="1.5"><path d="M63 145q27-22 54 0v16H63zM243 145q27-22 54 0v16h-54zM153 325q27-22 54 0v16h-54z"/></g></svg></PhotoSlot><div><p>{es?'Si tu empresa, asociación o equipo quiere conocer los créditos CSR de Corsair, cuéntame qué actividad os interesa apoyar. Revisamos el objetivo, el alcance del servicio y la información necesaria para decidir.':'If your business, association or team wants to learn about Corsair’s CSR credits, tell me which activity you are interested in supporting. We review the objective, service scope and information needed to decide.'}</p><dl class="collaboration-topics">{(es?[
+<Chapter id="experiencias" label={es?'COLABORACIONES':'COLLABORATIONS'} title={es?'¿Qué te gustaría poner en marcha?':'What would you like to get started?'}><div class="personal-community"><figure class="collaboration-visual"><img {...imageAttrs(photos.community.src,'(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 50vw, 660px')} alt={photos.community.alt[lang]} width="1672" height="941" loading="lazy" decoding="async"/></figure><div><p>{es?'Si tu empresa, asociación o equipo quiere conocer los créditos CSR de Corsair, cuéntame qué actividad os interesa apoyar. Revisamos el objetivo, el alcance del servicio y la información necesaria para decidir.':'If your business, association or team wants to learn about Corsair’s CSR credits, tell me which activity you are interested in supporting. We review the objective, service scope and information needed to decide.'}</p><dl class="collaboration-topics">{(es?[
 ['Una iniciativa con créditos CSR','Indica la actividad, el objetivo y quién participa en la decisión.'],
 ['Una sesión sobre el programa CSR','Cuéntame el formato, a quién se dirige y qué preguntas queréis resolver.'],
 ['Una colaboración relacionada con el plástico','Explica tu especialidad y qué podríamos aportar juntos al proyecto.']
@@ -10,3 +10,11 @@ import PhotoSlot from './PhotoSlot.astro';import Chapter from './Chapter.astro';
 ['A session about the CSR programme','Tell me the format, audience and questions you want to explore.'],
 ['A plastic-related collaboration','Explain your area of expertise and what we could contribute to the project together.']
 ]).map(([title,body])=><div><dt>{title}</dt><dd>{body}</dd></div>)}</dl></div></div></Chapter>
+
+<style>
+.personal-community{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:center}
+.collaboration-visual{margin:0;min-width:0;overflow:hidden;border-radius:var(--radius)}
+.collaboration-visual img{display:block;width:100%;height:auto;aspect-ratio:1672/941}
+@media(max-width:1000px){.personal-community{gap:32px}}
+@media(max-width:700px){.personal-community{grid-template-columns:1fr;gap:28px}}
+</style>

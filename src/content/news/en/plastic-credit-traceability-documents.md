@@ -10,7 +10,7 @@ sourceUrl: "https://corsairgroup.com/csr-plastic-credit/"
 readingMinutes: 2
 ---
 
-A documented contribution should be traceable from physical activity to its certificate. Each type of evidence covers one part of that journey: work, the industrial chain, substances, contribution and digital record.
+A documented contribution should be traceable from physical activity to its certificate. [Each type of evidence covers one part of that journey](/en/documentation#evidencias): work, the industrial chain, substances, contribution and digital record.
 
 ## 1. Activity report and external verification
 

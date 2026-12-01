@@ -1,0 +1,162 @@
+[
+  {
+    "id": "F01",
+    "area": "Captación",
+    "state": "Bloqueo operativo confirmado; deliberado",
+    "problem": "El formulario ES/EN carece de endpoint y su botón permanece desactivado.",
+    "impact": "No se pueden solicitar contactos desde la web. No es una regresión: se ha conservado la desactivación solicitada.",
+    "recommendation": "Antes de un lanzamiento orientado a captar solicitudes: acordar y conectar el receptor, comprobar recepción real y obtener autorización expresa para activarlo.",
+    "priority": "CRÍTICO",
+    "evidence": "src/config.ts; src/components/ContactForm.astro; detail.json: passive form validation"
+  },
+  {
+    "id": "F02",
+    "area": "Legal y privacidad",
+    "state": "Incompleto confirmado",
+    "problem": "Aviso legal y privacidad muestran [PENDIENTE DE VALIDACIÓN: datos del titular] en ambos idiomas.",
+    "impact": "La identidad del responsable y la información necesaria para tratar las consultas no están completadas.",
+    "recommendation": "Facilitar nombre o razón social, identificación fiscal y domicilio reales; completar y validar los textos aplicables al receptor y al tratamiento antes de publicar y activar la captación.",
+    "priority": "ALTO",
+    "evidence": "src/editorial/Detail.astro; detail.json: pending"
+  },
+  {
+    "id": "F03",
+    "area": "Respuesta del formulario",
+    "state": "Riesgo confirmado por inspección; inactivo",
+    "problem": "El cliente acepta cualquier respuesta HTTP 2xx. Solo rechaza success:false u ok:false cuando el receptor declara JSON. Una respuesta 204, HTML o JSON sin confirmación suficiente puede redirigir a Gracias.",
+    "impact": "Al activar la integración podría anunciar recepción sin que exista un registro confirmado.",
+    "recommendation": "Exigir el contrato explícito propuesto en Fase 3: confirmación received, identificador y fecha del receptor tras almacenamiento o encolado duradero. Probar errores, timeout y duplicados antes de activar.",
+    "priority": "ALTO",
+    "evidence": "src/scripts/client.ts, bloque fetch; inspección estática, sin POST ni simulaciones de recepción en esta fase"
+  },
+  {
+    "id": "F04",
+    "area": "Página Gracias",
+    "state": "Confirmado ES/EN",
+    "problem": "La apertura directa de /gracias o /en/thank-you afirma que ya se han recibido datos, aunque no haya envío previo.",
+    "impact": "Confirmación engañosa si se accede por enlace guardado o introduciendo la URL. La conversión analítica sí exige confirmación en sesión.",
+    "recommendation": "Condicionar la confirmación a un envío validado y mostrar un estado neutro para accesos directos. Conservar noindex y URLs.",
+    "priority": "MEDIO",
+    "evidence": "detail.json: direct thanks access without submission; src/i18n/es.ts:226; src/i18n/en.ts:226"
+  },
+  {
+    "id": "F05",
+    "area": "Traducción editorial",
+    "state": "Dos diferencias confirmadas",
+    "problem": "En el artículo de preparación empresarial falta en EN el párrafo ES con los tres ejemplos ilustrativos. En afirmaciones ambientales, EN omite la frase sobre información y preguntas frecuentes de la Comisión Europea.",
+    "impact": "La información de los dos artículos no es íntegramente equivalente entre ES/EN.",
+    "recommendation": "Traducir el párrafo ausente y restituir la frase omitida, sin alterar estructura ni afirmaciones.",
+    "priority": "MEDIO",
+    "evidence": "src/content/news/es/preparar-iniciativa-plastico-empresa.md frente a en/preparing-business-plastic-initiative.md; es/directiva-2024-825-afirmaciones-ambientales.md frente a en/directive-2024-825-environmental-claims.md"
+  },
+  {
+    "id": "F06",
+    "area": "404 e idioma",
+    "state": "Confirmado",
+    "problem": "Una ruta inexistente bajo /en/ devuelve HTTP 404 correcto, pero su contenido y lang están en español.",
+    "impact": "Ruptura del recorrido de un visitante inglés; el código HTTP y noindex son correctos.",
+    "recommendation": "Servir una experiencia 404 equivalente en inglés para URLs /en/, respetando la implementación del alojamiento.",
+    "priority": "MEDIO",
+    "evidence": "src/pages/404.astro; detail.json: English unknown route"
+  },
+  {
+    "id": "F07",
+    "area": "SEO de vídeo",
+    "state": "Propiedad ausente confirmada",
+    "problem": "Los dos VideoObject no incluyen uploadDate porque no se ha configurado la fecha real de publicación.",
+    "impact": "El JSON-LD se puede analizar, pero no reúne todas las propiedades obligatorias de Google para resultados de vídeo. El control SEO interno no exige esta propiedad.",
+    "recommendation": "Confirmar la fecha real de primera publicación y configurar PUBLIC_VIDEO_UPLOAD_DATE en formato ISO 8601. No deducirla del nombre ni de la modificación del archivo.",
+    "priority": "MEDIO",
+    "evidence": "src/config/process-video.ts; detail.json: VideoObject; https://developers.google.com/search/docs/appearance/structured-data/video"
+  },
+  {
+    "id": "F08",
+    "area": "Rendimiento móvil",
+    "state": "Medición de laboratorio",
+    "problem": "Documentación da LCP de 2,55 s en una muestra. Lighthouse detecta CSS sin usar y solicitudes de estilos bloqueantes. Los MP4 pesan aproximadamente 14,3 MB cada uno.",
+    "impact": "Hay margen de mejora en móvil; las condiciones reales de red, servidor y dispositivo pueden empeorar la carga. Los vídeos no se descargan íntegros al iniciar: preload=metadata.",
+    "recommendation": "Repetir Documentación en el entorno público y priorizar CSS/carga crítica si persiste. Valorar codificaciones de vídeo más ligeras conservando su calidad; no cambiar recursos en esta fase.",
+    "priority": "MEDIO",
+    "evidence": "lighthouse/documentation-mobile.html; lighthouse/summary.json; asset-inventory.json"
+  },
+  {
+    "id": "F09",
+    "area": "Coherencia de certificados",
+    "state": "Confirmado en material gráfico",
+    "problem": "El collage de propuesta de Particulares ES/EN todavía incluye un certificado CSR26. El certificado independiente de Documentación y el emblema principal son CSR27.",
+    "impact": "Puede generar dudas sobre qué modelo corresponde al servicio. Las referencias históricas a otras series no son por sí mismas un error.",
+    "recommendation": "Confirmar qué modelo debe representar la propuesta y actualizar ambos collages o identificarlos como ejemplo de otra serie. No sustituir automáticamente todas las fechas o series.",
+    "priority": "MEDIO",
+    "evidence": "src/editorial/Individuals.astro; /images/individuals/propuesta-trabajo-documentacion-es.jpg y -en.jpg; src/editorial/CertificateExample.astro"
+  },
+  {
+    "id": "F10",
+    "area": "Documentación y procedencia",
+    "state": "Validación pendiente; sin defecto de navegación",
+    "problem": "site.documents está vacío: se ofrecen fuentes generales y un modelo de certificado, pero no informes del servicio concreto. Los archivos de imágenes aportados no acreditan por sí mismos su procedencia ni autorizaciones.",
+    "impact": "La web explica cómo leer evidencias, pero esta auditoría no puede certificar una actividad, instalación, periodo o contribución individual.",
+    "recommendation": "Recopilar documentos aplicables, vigencia, alcance y referencias; confirmar uso y descripción de imágenes industriales y del certificado antes de atribuirles valor probatorio.",
+    "priority": "MEDIO",
+    "evidence": "src/config.ts: documents; src/editorial/Documentation.astro; CertificateExample.astro; source-assets/company"
+  },
+  {
+    "id": "F11",
+    "area": "Fuentes externas",
+    "state": "Cinco comprobaciones pendientes",
+    "problem": "Cuatro destinos bloquean la comprobación con 403/429; el PDF histórico de Eionet falla por red desde este entorno.",
+    "impact": "No se ha podido confirmar su acceso automatizado. No se han detectado 404/410 entre los 33 enlaces externos.",
+    "recommendation": "Abrir manualmente estos cinco destinos y verificar el PDF histórico antes del lanzamiento. No retirar fuentes por un bloqueo de bots ni presentar esta comprobación como recálculo de los valores.",
+    "priority": "MEDIO",
+    "evidence": "external-links.json"
+  },
+  {
+    "id": "F12",
+    "area": "Accesibilidad audiovisual",
+    "state": "Revisión manual adicional pendiente",
+    "problem": "Los MP4 contienen pista de audio y no hay pistas textuales <track>. La información incrustada en imagen no permite por sí sola comprobar la equivalencia completa con el audio.",
+    "impact": "No se ha acreditado la accesibilidad de toda la información sonora ni una experiencia con lector de pantalla. No se afirma un incumplimiento de subtítulos sin distinguir voz, música e información relevante.",
+    "recommendation": "Revisar el audio completo ES/EN y, cuando corresponda, facilitar subtítulos equivalentes y una alternativa textual. Los controles nativos, reproducción y portadas funcionan.",
+    "priority": "MEDIO",
+    "evidence": "manual.json: audio stream hints; VideoBilingue.astro; se comprobó reproducción, no una transcripción auditiva completa"
+  },
+  {
+    "id": "F13",
+    "area": "Movimiento",
+    "state": "Recomendación de accesibilidad",
+    "problem": "El emblema tiene animación continua y el reactor avanza automáticamente. Se respeta movimiento reducido y el reactor se detiene con foco o puntero, pero no existe control persistente visible de pausa.",
+    "impact": "Conviene revisar con personas sensibles al movimiento la posibilidad de detenerlo sin depender de las preferencias del sistema. Axe no acredita por sí solo todos los requisitos de movimiento.",
+    "recommendation": "Valorar una pausa accesible persistente o comportamiento equivalente, previa autorización, sin reintroducir controles automáticamente.",
+    "priority": "MEDIO",
+    "evidence": "src/editorial/interactions.ts; phase1.css; detail.json: reactor automatic advance then reduced-motion stop"
+  },
+  {
+    "id": "F14",
+    "area": "Dominio e indexación pública",
+    "state": "Comprobación de publicación pendiente",
+    "problem": "Canonical, hreflang, OG y sitemap son coherentes entre sí y usan el dominio configurado nuria-gelabert-oceano.jaads-global-0510.chatgpt.site.",
+    "impact": "No hay error de coherencia local; si el dominio definitivo fuera otro, estas señales apuntarían al anterior.",
+    "recommendation": "Confirmar el dominio definitivo. Verificar HTTPS, códigos de estado, redirecciones y cabeceras en el alojamiento real antes de lanzar. No se ha modificado la configuración.",
+    "priority": "MEDIO",
+    "evidence": "detail.json; build.log; dist/robots.txt y sitemap de la copia temporal"
+  },
+  {
+    "id": "F15",
+    "area": "Metadatos editoriales",
+    "state": "Recomendación opcional",
+    "problem": "dateModified de los Article está fijado a 2026-11-18 y no se deriva de la revisión de cada contenido. Algunas descripciones legales repiten el título.",
+    "impact": "Puede quedar desactualizada la fecha editorial y las descripciones aportan poco contexto. No rompe el rastreo.",
+    "recommendation": "Validar fechas reales por contenido y redactar descripciones específicas al completar los legales.",
+    "priority": "BAJO",
+    "evidence": "src/editorial/Layout.astro; copy.ts; detail.json"
+  },
+  {
+    "id": "F16",
+    "area": "Favicon local",
+    "state": "Detalle de servidor de pruebas",
+    "problem": "El preview local sirve /favicon.ico como application/octet-stream. La web también declara favicon SVG y PNG que responden correctamente.",
+    "impact": "Compatibilidad potencial en clientes que dependan exclusivamente del ICO; no se ha observado fallo del icono principal.",
+    "recommendation": "Comprobar el MIME del ICO en el alojamiento final y usar image/x-icon o image/vnd.microsoft.icon si fuera necesario.",
+    "priority": "BAJO",
+    "evidence": "manual.json; scripts/preview.mjs: types; esta observación corresponde al preview local"
+  }
+]

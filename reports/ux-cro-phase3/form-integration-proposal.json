@@ -1,0 +1,42 @@
+{
+  "status": "PROPOSED_ONLY_NOT_IMPLEMENTED",
+  "frontendUnchanged": true,
+  "buttonEnabled": false,
+  "request": {
+    "method": "POST",
+    "contentType": "application/json",
+    "credentials": "omit",
+    "clientTimeoutMs": 15000,
+    "currentPayloadExample": "form-request-example.json",
+    "proposedReceiverValidation": "form-request.schema.json"
+  },
+  "acknowledgement": {
+    "httpStatus": 201,
+    "contentType": "application/json",
+    "schema": "form-response.schema.json",
+    "example": "form-success-example.json",
+    "meaning": "The request has been durably stored or durably queued with a traceable ID. This is not a confirmation of email delivery or a booking."
+  },
+  "errors": {
+    "validation": 422,
+    "malformedRequest": 400,
+    "rateLimit": 429,
+    "unavailable": 503,
+    "unexpected": 500,
+    "example": "form-error-example.json"
+  },
+  "currentGaps": [
+    "Current client accepts HTTP 2xx without explicit acknowledgement, except JSON success:false or ok:false.",
+    "The proposed status, submissionId and receivedAt checks are not implemented.",
+    "No server-side validator, antispam service or receiving backend has been configured in this project.",
+    "Current frontend does not send an idempotency key; a timeout after receipt followed by retry can duplicate a request."
+  ],
+  "neededFromOwner": [
+    "Chosen existing receiver or backend and its HTTPS endpoint",
+    "Recipient inbox or CRM destination and field mapping",
+    "Response format, CORS and server authentication requirements",
+    "Website origin and authorised test origin",
+    "Retention/access choices and completed privacy/operator information",
+    "Explicit authorisation for the real connection and activation"
+  ]
+}

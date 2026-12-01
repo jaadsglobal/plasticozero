@@ -1,0 +1,1089 @@
+{
+  "metadataPages": 41,
+  "unchangedOtherPages": 35,
+  "unchangedHeader": 41,
+  "unchangedFooter": 41,
+  "sourceProtection": 419,
+  "responsive": [
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 320,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 320,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 320,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 320,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 320,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 320,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 375,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 375,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 375,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 375,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 375,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 375,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 390,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 390,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 390,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 390,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 390,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 390,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 430,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 430,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 430,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 430,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 430,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 430,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 768,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 768,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 768,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 768,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 768,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 768,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1024,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1024,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1024,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1024,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1024,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1024,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1440,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1440,
+      "order": [
+        "top",
+        "solucion-empresas",
+        "preparar",
+        "servicio-empresas",
+        "casos-practicos",
+        "ejemplo-comunicacion",
+        "normativa",
+        "fuentes",
+        "respaldo-empresas"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1440,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1440,
+      "order": [
+        "top",
+        "que-contratas",
+        "servicio-progresivo",
+        "documentacion-recibida",
+        "antes-de-decidir",
+        "historia-carbono",
+        "carbono",
+        "carbono-plastico",
+        "fuentes"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1440,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1440,
+      "order": [
+        "top",
+        "necesidad-plastico",
+        "video-proceso",
+        "transformacion",
+        "proceso",
+        "reactor",
+        "credito",
+        "transparencia",
+        "participar"
+      ],
+      "originalContent": true,
+      "mediaPreserved": true
+    }
+  ],
+  "accessibility": [
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 390,
+      "carbonOpen": false
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 390,
+      "carbonOpen": false
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 390,
+      "carbonOpen": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 390,
+      "carbonOpen": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 390,
+      "carbonOpen": false
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 390,
+      "carbonOpen": false
+    },
+    {
+      "key": "businesses",
+      "lang": "es",
+      "width": 1440,
+      "carbonOpen": false
+    },
+    {
+      "key": "businesses",
+      "lang": "en",
+      "width": 1440,
+      "carbonOpen": false
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1440,
+      "carbonOpen": true
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1440,
+      "carbonOpen": true
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1440,
+      "carbonOpen": false
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1440,
+      "carbonOpen": false
+    }
+  ],
+  "interactive": [
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 320,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 320,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 320,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 320,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 375,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 375,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 375,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 375,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 390,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 390,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 390,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 390,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 430,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 430,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 430,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 430,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 768,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 768,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 768,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 768,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1024,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1024,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1024,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1024,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "individuals",
+      "lang": "es",
+      "width": 1440,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "individuals",
+      "lang": "en",
+      "width": 1440,
+      "carbon": true,
+      "allPoints": 9
+    },
+    {
+      "key": "credits",
+      "lang": "es",
+      "width": 1440,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    },
+    {
+      "key": "credits",
+      "lang": "en",
+      "width": 1440,
+      "reactorSteps": 4,
+      "videoPlayback": true,
+      "posterReset": true
+    }
+  ],
+  "runtimeErrors": [],
+  "deepLinks": true,
+  "languageNavigation": true,
+  "orders": {
+    "businesses": [
+      "top",
+      "solucion-empresas",
+      "preparar",
+      "servicio-empresas",
+      "casos-practicos",
+      "ejemplo-comunicacion",
+      "normativa",
+      "fuentes",
+      "respaldo-empresas"
+    ],
+    "individuals": [
+      "top",
+      "que-contratas",
+      "servicio-progresivo",
+      "documentacion-recibida",
+      "antes-de-decidir",
+      "historia-carbono",
+      "carbono",
+      "carbono-plastico",
+      "fuentes"
+    ],
+    "credits": [
+      "top",
+      "necesidad-plastico",
+      "video-proceso",
+      "transformacion",
+      "proceso",
+      "reactor",
+      "credito",
+      "transparencia",
+      "participar"
+    ]
+  }
+}

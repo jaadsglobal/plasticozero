@@ -1,0 +1,296 @@
+[
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 320,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 320,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 320,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 320,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 320,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 320,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 375,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 375,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 375,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 375,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 375,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 375,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 390,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 390,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 390,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 390,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 390,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 390,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 430,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 430,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 430,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 430,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 430,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 430,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 768,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 768,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 768,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 768,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 768,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 768,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 1024,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 1024,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 1024,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 1024,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 1024,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 1024,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+    "lang": "es",
+    "width": 1440,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/en/news/plastic-credit-traceability-documents",
+    "lang": "en",
+    "width": 1440,
+    "images": 1,
+    "pass": true
+  },
+  {
+    "path": "/noticias/proceso-industrial-corsair",
+    "lang": "es",
+    "width": 1440,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news/corsair-industrial-process",
+    "lang": "en",
+    "width": 1440,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/noticias",
+    "lang": "es",
+    "width": 1440,
+    "images": 2,
+    "pass": true
+  },
+  {
+    "path": "/en/news",
+    "lang": "en",
+    "width": 1440,
+    "images": 2,
+    "pass": true
+  }
+]

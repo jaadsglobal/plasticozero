@@ -1,0 +1,6 @@
+{
+  "success": true,
+  "status": "received",
+  "submissionId": "IDENTIFICADOR_UNICO_DEL_RECEPTOR",
+  "receivedAt": "FECHA_REAL_ISO_8601_CON_ZONA_HORARIA"
+}
