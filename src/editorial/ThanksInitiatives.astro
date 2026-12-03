@@ -1,0 +1,39 @@
+---
+import {imageAttrs} from '../config/responsive-images';
+import {programmeImages,corsairConnectLogo,corsairCapitalLogo} from '../config';
+import {routes,type Locale} from './routes';
+const {lang}=Astro.props as {lang:Locale};
+const es=lang==='es';
+const initiatives=[
+ {name:es?'Programa CSR':'CSR programme',href:routes.credits[lang],src:programmeImages.csrLogo.src,width:1254,height:1254,badge:true},
+ {name:'Corsair Capital',href:routes.capital[lang],...corsairCapitalLogo,badge:false},
+ {name:'Corsair Connect',href:routes.connect[lang],...corsairConnectLogo,badge:false},
+ {name:es?'CSR27 · Documentación':'CSR27 · Documentation',href:routes.documentation[lang]+'#ejemplo-certificado',src:programmeImages.csrBadge.src,width:1254,height:1254,badge:true}
+];
+---
+<section class="container thanks-initiatives" aria-labelledby="thanks-initiatives-title">
+ <h2 id="thanks-initiatives-title">{es?'Sigue explorando':'Keep exploring'}</h2>
+ <nav class="thanks-programmes" aria-label={es?'Programas e iniciativas de Corsair':'Corsair programmes and initiatives'}>
+  {initiatives.map(item=><a href={item.href}>
+   <span class:list={['thanks-programme-logo',{'thanks-programme-badge':item.badge}]}><img {...imageAttrs(item.src,item.badge?'96px':'(max-width: 600px) 140px, 210px')} alt="" width={item.width} height={item.height} loading="lazy" decoding="async"/></span>
+   <span class="thanks-programme-label"><span>{item.name}</span><span aria-hidden="true">↗</span></span>
+  </a>)}
+ </nav>
+</section>
+<style>
+.thanks-initiatives{padding-bottom:80px}
+.thanks-initiatives h2{font-size:clamp(28px,3vw,38px);margin-bottom:28px}
+.thanks-programmes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--navy);color:var(--white);border-radius:var(--radius);padding:24px 12px}
+.thanks-programmes>a{min-width:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:20px;text-decoration:none;border-right:1px solid rgba(255,255,255,.22);border-radius:4px;transition:background .2s}
+.thanks-programmes>a:last-child{border-right:0}
+.thanks-programmes>a:hover{background:rgba(255,255,255,.08)}
+.thanks-programmes>a:focus-visible{outline:2px solid var(--white);outline-offset:3px}
+.thanks-programme-logo{display:flex;align-items:center;justify-content:center;height:120px;width:100%;margin-bottom:22px}
+.thanks-programme-logo img{display:block;width:100%;max-width:210px;height:auto;max-height:96px;object-fit:contain}
+.thanks-programme-logo.thanks-programme-badge img{width:96px;height:96px}
+.thanks-programme-label{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;font-size:14px;line-height:1.55;text-align:center}
+.thanks-programme-label>span{flex-shrink:0;color:var(--on-dark)}
+@media(max-width:850px){.thanks-programmes{grid-template-columns:repeat(2,minmax(0,1fr));padding:12px}.thanks-programmes>a{padding:20px 14px}.thanks-programmes>a:nth-child(2){border-right:0}.thanks-programmes>a:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.22)}.thanks-programme-logo img{max-width:200px}}
+@media(max-width:600px){.thanks-initiatives{padding-bottom:52px}.thanks-programmes{padding:8px}.thanks-programmes>a{padding:18px 10px}.thanks-programme-logo{height:94px;margin-bottom:16px}.thanks-programme-logo img{max-width:140px}.thanks-programme-logo.thanks-programme-badge img{width:80px;height:80px}.thanks-programme-label{font-size:12px;gap:6px;min-height:38px}}
+@media(prefers-reduced-motion:reduce){.thanks-programmes>a{transition:none}}
+</style>
