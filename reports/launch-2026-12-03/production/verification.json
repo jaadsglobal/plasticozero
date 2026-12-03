@@ -1,0 +1,390 @@
+{
+  "origin": "https://plasticozero.com",
+  "pages": [
+    {
+      "path": "/corsair-connect",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/corsair-connect",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/corsair-capital",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/corsair-capital",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/corsair",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/corsair",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/plastic-credits",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/creditos-de-plastico/particulares",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/plastic-credits/individuals",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/documentacion",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/documentation",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/comunidad",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/community",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/acuerdo-corsair-shell",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/corsair-shell-agreement",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/gracias",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/thank-you",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/aviso-legal",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/legal-notice",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/privacidad",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/privacy",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/cookies",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/cookies",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/proceso-industrial-corsair",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/corsair-industrial-process",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/trazabilidad-documentos-creditos-plastico",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/plastic-credit-traceability-documents",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/siete-preguntas-creditos-plastico",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/seven-questions-plastic-credits",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/preparar-iniciativa-plastico-empresa",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/preparing-business-plastic-initiative",
+      "lang": "en",
+      "status": 200
+    },
+    {
+      "path": "/noticias/directiva-2024-825-afirmaciones-ambientales",
+      "lang": "es",
+      "status": 200
+    },
+    {
+      "path": "/en/news/directive-2024-825-environmental-claims",
+      "lang": "en",
+      "status": 200
+    }
+  ],
+  "assets": [
+    "/images/brand/plasticozero/editorial/logo-plasticozero-editorial-blanco.svg",
+    "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-640-9d353bd3fb.webp",
+    "/images/optimized/brand--corsair-connect--corsair-connect-640-dbce9ba7b3.webp",
+    "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-640-06cb274ede.webp",
+    "/images/optimized/brand--csr27--csr27-640-773eedc59a.webp",
+    "/images/optimized/brand--csr--badge-small-112-28a11511e6.webp",
+    "/images/optimized/brand--csr24--badge-small-112-96697244ce.webp",
+    "/images/optimized/brand--csr25--badge-small-112-4ebe2317c7.webp",
+    "/images/optimized/brand--csr26-transparent-640-5d4ca8a99d.webp",
+    "/images/ocean.webp",
+    "/images/nuria-cutout.webp",
+    "/images/optimized/company--reactor--reactor-industrial-reciclaje-plastico-640-f4c6a25602.webp",
+    "/images/optimized/brand--corsair-capital--corsair-capital-dorado-640-490cb5ea2c.webp",
+    "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-640-6159451ed2.webp",
+    "/images/optimized/process--clean--reactor-pirolisis-640-121fa55a00.webp",
+    "/images/optimized/company--bangkok--instalacion-pirolisis-bangkok-tailandia-640-62fceb3ac1.webp",
+    "/images/optimized/company--jamsa-finlandia--instalacion-industrial-jamsa-finlandia-640-dcf6a07675.webp",
+    "/images/optimized/company--shell--acuerdo-suministro-corsair-shell-640-aab8666789.webp",
+    "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-640-9b404df409.webp",
+    "/images/optimized/brand--csr--badge-640-cfee52d2a0.webp",
+    "/video/como-funciona-corsair-es.mp4",
+    "/images/optimized/process--plastic--plastico-bala-sin-fondo-640-308d9ce48a.webp",
+    "/images/optimized/process--clean--aceite-pirolisis-640-41cdc7fa43.webp",
+    "/images/optimized/process--reactor--image_reactor-640-cdea4d67bb.webp",
+    "/video/poster-es.jpg",
+    "/video/como-funciona-corsair-en.mp4",
+    "/video/poster-en.jpg",
+    "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-640-bf1cab8a5f.webp",
+    "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-640-94d68c0847.webp",
+    "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-640-5591f20537.webp",
+    "/images/optimized/individuals--propuesta-trabajo-documentacion-es-640-e78fdad8ff.webp",
+    "/images/optimized/individuals--propuesta-trabajo-documentacion-en-640-056a978e6d.webp",
+    "/images/optimized/certificates--csr27--certificado-csr27-retirada-residuos-plasticos-640-c685593fcb.webp",
+    "/images/optimized/community--colaboraciones--colaboraciones-economia-circular-plasticozero-640-bd96c118a7.webp",
+    "/images/optimized/news--proceso-industrial-corsair--proceso-industrial-reciclaje-plastico-corsair-640-55821a5067.webp",
+    "/images/optimized/news--trazabilidad--trazabilidad-documentacion-creditos-plastico-csr-640-fae87fe0bf.webp",
+    "/images/optimized/news--siete-preguntas--siete-preguntas-proyecto-creditos-plastico-csr-640-aeaccb51d9.webp",
+    "/images/optimized/news--iniciativa-empresarial--preparar-iniciativa-plastico-empresa-csr-640-275d0c66d8.webp",
+    "/images/optimized/news--acuerdo-shell-corsair--acuerdo-shell-corsair-suministro-aceite-pirolisis-640-3ee1ccca8d.webp",
+    "/images/optimized/news--directiva-2024-825--directiva-2024-825-afirmaciones-ambientales-horizontal-640-e4efeab4d2.webp"
+  ],
+  "responsive": [
+    {
+      "path": "/",
+      "width": 390
+    },
+    {
+      "path": "/en",
+      "width": 390
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 390
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 390
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 390
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 390
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 390
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 390
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 390
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 390
+    },
+    {
+      "path": "/noticias",
+      "width": 390
+    },
+    {
+      "path": "/en/news",
+      "width": 390
+    },
+    {
+      "path": "/",
+      "width": 1440
+    },
+    {
+      "path": "/en",
+      "width": 1440
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 1440
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 1440
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 1440
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 1440
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 1440
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 1440
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 1440
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 1440
+    },
+    {
+      "path": "/noticias",
+      "width": 1440
+    },
+    {
+      "path": "/en/news",
+      "width": 1440
+    }
+  ],
+  "form": [
+    {
+      "lang": "es",
+      "width": 390,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "disabled": true
+    },
+    {
+      "lang": "es",
+      "width": 1440,
+      "disabled": true
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "disabled": true
+    }
+  ],
+  "errors": [
+    {
+      "path": "/no-existe-lanzamiento",
+      "status": 404,
+      "lang": "es"
+    },
+    {
+      "path": "/en/missing-launch",
+      "status": 404,
+      "lang": "en"
+    }
+  ],
+  "posts": [],
+  "videos": [
+    {
+      "lang": "es",
+      "playing": true
+    },
+    {
+      "lang": "en",
+      "playing": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "productionUrl": "https://plasticozero.com",
+  "wwwRedirect": "https://www.plasticozero.com → https://plasticozero.com (308)",
+  "github": "https://github.com/jaadsglobal/plasticozero",
+  "applicationCommit": "c9d0d2ddb43709aef5b8b7529a7d496e71302f64",
+  "vercelProject": "plasticozero",
+  "deploymentUrl": "https://plasticozero-ohpp30496-jaa-ds-global.vercel.app",
+  "httpsVerified": true,
+  "formDisabled": true,
+  "externalSubmissions": 0,
+  "productionEnvironment": {
+    "PUBLIC_SITE_URL": "https://plasticozero.com",
+    "formEndpointsConfigured": false
+  },
+  "securityHeadersVerified": [
+    "X-Content-Type-Options",
+    "Referrer-Policy",
+    "Permissions-Policy",
+    "Content-Security-Policy",
+    "Strict-Transport-Security"
+  ],
+  "domainSetup": "Registered apex and www as verified production project domains; existing preview protection retained",
+  "knownDeferred": [
+    "Contact form receiver and notifications remain unconfigured",
+    "Real legal holder and privacy/cookie information need validation",
+    "CSR26 / CSR27 harmonisation requires owner confirmation",
+    "Video publication date requires evidence; no invented uploadDate"
+  ]
+}
