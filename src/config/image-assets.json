@@ -501,6 +501,110 @@
       }
     ]
   },
+  "/images/businesses/esg/cuestionario-esg-evidencias-sostenibilidad.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-320-94d68c0847.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-640-94d68c0847.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-960-94d68c0847.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-1280-94d68c0847.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/businesses--esg--cuestionario-esg-evidencias-sostenibilidad-1536-94d68c0847.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/businesses/informe/informe-sostenibilidad-evidencias-csr.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-320-5591f20537.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-640-5591f20537.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-960-5591f20537.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-1280-5591f20537.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/businesses--informe--informe-sostenibilidad-evidencias-csr-1536-5591f20537.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/businesses/linea-producto/linea-producto-envases-plastico.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-320-bf1cab8a5f.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-640-bf1cab8a5f.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-960-bf1cab8a5f.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-1280-bf1cab8a5f.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/businesses--linea-producto--linea-producto-envases-plastico-1536-bf1cab8a5f.webp",
+        "width": 1536
+      }
+    ]
+  },
+  "/images/capital/fondo/corsair-capital-industria-reciclaje.webp": {
+    "width": 1600,
+    "height": 928,
+    "variants": [
+      {
+        "src": "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-320-6159451ed2.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-640-6159451ed2.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-960-6159451ed2.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-1280-6159451ed2.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/capital--fondo--corsair-capital-industria-reciclaje-1600-6159451ed2.webp",
+        "width": 1600
+      }
+    ]
+  },
   "/images/certificates/csr26/certificado-csr26.png": {
     "width": 1490,
     "height": 1055,
@@ -683,6 +787,58 @@
       }
     ]
   },
+  "/images/connect/fondo/corsair-connect-comunidad-sostenibilidad.png": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "src": "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-320-9d353bd3fb.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-640-9d353bd3fb.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-960-9d353bd3fb.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-1280-9d353bd3fb.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/connect--fondo--corsair-connect-comunidad-sostenibilidad-1600-9d353bd3fb.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/credits/fondo/creditos-plastico-csr-reciclaje-industrial.webp": {
+    "width": 1600,
+    "height": 751,
+    "variants": [
+      {
+        "src": "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-320-9b404df409.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-640-9b404df409.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-960-9b404df409.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-1280-9b404df409.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/credits--fondo--creditos-plastico-csr-reciclaje-industrial-1600-9b404df409.webp",
+        "width": 1600
+      }
+    ]
+  },
   "/images/hero-csr26-trial.webp": {
     "width": 1672,
     "height": 941,
@@ -705,6 +861,32 @@
       },
       {
         "src": "/images/optimized/hero-csr26-trial-1600-a43f5cffa4.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "/images/home/fondo/plastico-reciclaje-fondo-inicio.webp": {
+    "width": 1600,
+    "height": 844,
+    "variants": [
+      {
+        "src": "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-320-06cb274ede.webp",
+        "width": 320
+      },
+      {
+        "src": "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-640-06cb274ede.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-960-06cb274ede.webp",
+        "width": 960
+      },
+      {
+        "src": "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-1280-06cb274ede.webp",
+        "width": 1280
+      },
+      {
+        "src": "/images/optimized/home--fondo--plastico-reciclaje-fondo-inicio-1600-06cb274ede.webp",
         "width": 1600
       }
     ]

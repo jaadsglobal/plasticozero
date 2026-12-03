@@ -1,0 +1,254 @@
+[
+  {
+    "path": "/corsair-connect",
+    "width": 320,
+    "logoWidth": 224,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 320,
+    "logoWidth": 224,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 320,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 320,
+    "logoWidth": 224,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 320,
+    "logoWidth": 224,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 320,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 375,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 375,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 375,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 375,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 375,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 375,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 390,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 390,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 390,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 390,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 390,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 390,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 430,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 430,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 430,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 430,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 430,
+    "logoWidth": 246,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 430,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 768,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 768,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 768,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 768,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 768,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 768,
+    "logoWidth": 140,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 1024,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 1024,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 1024,
+    "logoWidth": 200,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 1024,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 1024,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 1024,
+    "logoWidth": 200,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 1440,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 1440,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 1440,
+    "logoWidth": 200,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 1440,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 1440,
+    "logoWidth": 300,
+    "overlap": false
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 1440,
+    "logoWidth": 200,
+    "overlap": false
+  }
+]

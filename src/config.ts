@@ -5,9 +5,9 @@ export type PhotoKey='homeProcess'|'processOverview'|'businessPackaging'|'busine
 export const photos:Record<PhotoKey,{src:string;alt:{es:string;en:string}}>={
  homeProcess:{src:'',alt:{es:'',en:''}},
  processOverview:{src:'',alt:{es:'',en:''}},
- businessPackaging:{src:'',alt:{es:'',en:''}},
- businessSupplier:{src:'',alt:{es:'',en:''}},
- businessReporting:{src:'',alt:{es:'',en:''}},
+ businessPackaging:{src:'/images/businesses/linea-producto/linea-producto-envases-plastico.webp',alt:{es:'Ilustración de botellas de plástico en una línea de producto con un símbolo de reciclaje al fondo.',en:'Illustration of plastic bottles on a product line with a recycling symbol in the background.'}},
+ businessSupplier:{src:'/images/businesses/esg/cuestionario-esg-evidencias-sostenibilidad.webp',alt:{es:'Ilustración de la revisión de un cuestionario ESG sobre aspectos ambientales, sociales y de gobernanza.',en:'Illustration of an ESG questionnaire review covering environmental, social and governance topics.'}},
+ businessReporting:{src:'/images/businesses/informe/informe-sostenibilidad-evidencias-csr.webp',alt:{es:'Ilustración de un informe de sostenibilidad con evidencias, trazabilidad y documentación sobre una actuación vinculada a créditos CSR.',en:'Illustration of a sustainability report with evidence, traceability and documentation for an activity linked to CSR credits.'}},
  community:{src:'/images/community/colaboraciones/colaboraciones-economia-circular-plasticozero.png',alt:{es:'Escena de colaboración sobre economía circular y créditos CSR de PlasticoZero',en:'Collaboration scene about the circular economy and PlasticoZero CSR credits'}},
 };
 // Original assets supplied by Núria. Keep empty until the exact files are available.

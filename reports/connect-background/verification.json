@@ -1,0 +1,308 @@
+{
+  "routes": [
+    {
+      "path": "/corsair-connect",
+      "width": 320
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 320
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 375
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 375
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 390
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 390
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 430
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 430
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 768
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 768
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 1024
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 1024
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 1440
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 1440
+    }
+  ],
+  "axe": [
+    {
+      "path": "/corsair-connect",
+      "width": 390,
+      "violations": 0
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 390,
+      "violations": 0
+    },
+    {
+      "path": "/corsair-connect",
+      "width": 1440,
+      "violations": 0
+    },
+    {
+      "path": "/en/corsair-connect",
+      "width": 1440,
+      "violations": 0
+    }
+  ],
+  "links": [
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "es",
+      "href": "#fuentes-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#comunidad-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#iniciativas-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#participar-connect"
+    },
+    {
+      "lang": "en",
+      "href": "#fuentes-connect"
+    }
+  ]
+}

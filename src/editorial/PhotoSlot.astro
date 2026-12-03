@@ -1,9 +1,10 @@
 ---
+import {imageAttrs} from '../config/responsive-images';
 import {photos,type PhotoKey} from '../config';
 import type {Locale} from './routes';
 const {name,lang}=Astro.props as {name:PhotoKey;lang:Locale};
 const photo=photos[name];
 ---
 <div class="photo-slot" data-photo-slot={name}>
- {photo.src&&photo.alt[lang]?<img src={photo.src} alt={photo.alt[lang]} width="1200" height="800" loading="lazy" decoding="async"/>:<slot/>}
+ {photo.src&&photo.alt[lang]?<img {...imageAttrs(photo.src,'(max-width: 600px) calc(100vw - 40px), (max-width: 850px) 150px, 394px')} alt={photo.alt[lang]} width="1200" height="800" loading="lazy" decoding="async"/>:<slot/>}
 </div>

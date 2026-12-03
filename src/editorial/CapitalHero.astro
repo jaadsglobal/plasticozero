@@ -1,0 +1,36 @@
+---
+import {imageAttrs} from '../config/responsive-images';
+import {corsairCapitalLogo} from '../config';
+import {routes,type Locale} from './routes';
+const {lang,title,lead,sections=[]}=Astro.props as {lang:Locale;title:string;lead?:string;sections?:{id:string;label:string}[]};
+const es=lang==='es';
+const headline=title.replace(/^Corsair Capital:\s*/, '');
+const displayTitle=headline.charAt(0).toUpperCase()+headline.slice(1);
+
+---
+<section class="capital-hero" id="top" aria-labelledby="capital-title">
+ <img class="capital-hero-background" {...imageAttrs('/images/capital/fondo/corsair-capital-industria-reciclaje.webp','100vw')} alt="" width="1600" height="928" fetchpriority="high" decoding="async"/>
+ <div class="container capital-hero-content">
+  <nav class="breadcrumb" aria-label={es?'Ruta de navegación':'Breadcrumb'}><a href={routes.home[lang]}>{es?'Inicio':'Home'}</a><span aria-hidden="true">/</span><span aria-current="page">Corsair Capital</span></nav>
+  <div class="capital-hero-copy">
+   <div class="capital-hero-logo"><img {...imageAttrs(corsairCapitalLogo.src,'(max-width: 600px) 210px, 260px')} alt={corsairCapitalLogo.alt} width={corsairCapitalLogo.width} height={corsairCapitalLogo.height} decoding="async"/></div>
+   <h1 id="capital-title">{displayTitle}</h1>
+   <span class="capital-hero-accent" aria-hidden="true"></span>
+   {lead&&<p class="capital-hero-lead">{lead}</p>}
+   <nav class="capital-section-links section-links" aria-label={es?'Secciones de Corsair Capital':'Corsair Capital sections'}>{sections.map(item=><a href={'#'+item.id}>{item.label} ↓</a>)}</nav>
+  </div>
+ </div>
+ <svg class="capital-hero-edge" viewBox="0 0 1440 66" preserveAspectRatio="none" aria-hidden="true"><path fill="var(--navy)" d="M0 64C480 72 1060 72 1440 5V66H0Z"/><path fill="none" stroke="#d7b85b" stroke-width="4" d="M0 64C480 72 1060 72 1440 5"/></svg>
+</section>
+<style>
+.capital-hero{position:relative;isolation:isolate;overflow:hidden;background:var(--sand);padding:26px 0 84px;min-height:730px}
+.capital-hero-background{position:absolute;inset:0;z-index:-3;opacity:.82;filter:saturate(.9);width:100%;height:100%;object-fit:cover;object-position:center right}
+.capital-hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(239,244,247,.97) 0%,rgba(239,244,247,.93) 30%,rgba(239,244,247,.75) 47%,rgba(239,244,247,.1) 66%,transparent 80%)}
+.capital-hero .breadcrumb{margin-bottom:28px}.capital-hero-copy{width:57%;max-width:710px}.capital-hero-logo{width:300px;max-width:80%;background:var(--navy);padding:16px 20px;border-radius:12px;margin-bottom:26px}.capital-hero-logo img{display:block;width:100%;height:auto}
+.capital-hero h1{font-size:clamp(42px,4.35vw,64px);line-height:1.08;letter-spacing:var(--tracking-heading);max-width:20ch;margin:0;color:var(--navy);text-wrap:balance}
+.capital-hero-accent{display:block;width:130px;height:5px;border-radius:2px;background:#d7b85b;margin:24px 0}.capital-hero-lead{font-size:18px;line-height:1.65;max-width:54ch;color:var(--navy);margin:0}
+.capital-section-links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:28px;max-width:560px}.capital-section-links a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--navy)}
+.capital-hero-edge{position:absolute;bottom:-1px;left:0;width:100%;height:52px;pointer-events:none}
+@media(max-width:900px){.capital-hero{padding-bottom:310px;min-height:0}.capital-hero-copy{width:100%;max-width:650px}.capital-hero h1{font-size:clamp(38px,6.6vw,58px);max-width:23ch}.capital-hero-background{inset:auto 0 0;height:360px;object-position:right center}.capital-hero::before{background:linear-gradient(180deg,var(--sand) 0%,var(--sand) calc(100% - 350px),rgba(239,244,247,.9) calc(100% - 300px),transparent calc(100% - 210px))}.capital-hero-edge{height:35px}}
+@media(max-width:600px){.capital-hero{padding-top:22px;padding-bottom:260px}.capital-hero .breadcrumb{margin-bottom:24px}.capital-hero-logo{width:246px;padding:14px 18px;margin-bottom:24px}.capital-hero h1{font-size:clamp(34px,9vw,46px);line-height:1.12}.capital-hero-lead{font-size:16px;line-height:1.7}.capital-hero-background{height:280px;object-position:88% center}.capital-hero::before{background:linear-gradient(180deg,var(--sand) 0%,var(--sand) calc(100% - 280px),rgba(239,244,247,.85) calc(100% - 250px),transparent calc(100% - 180px))}.capital-section-links{gap:4px 18px}.capital-section-links a{font-size:13px}.capital-hero-accent{margin:22px 0}.capital-hero-source{font-size:12px}}
+</style>

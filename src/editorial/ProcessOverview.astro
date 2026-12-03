@@ -13,3 +13,10 @@ const stages=[
  <h2 id="transformation-title">{es?'Del plástico recogido a una materia prima.':'From collected plastic to a raw material.'}</h2>
  <ol class="process-stages">{stages.map((stage,i)=><li><figure><div class="process-stage-image"><img {...imageAttrs(stage.image,'(max-width: 600px) calc(100vw - 40px), 390px')}  alt={stage.alt} width={stage.width} height={stage.height} loading="lazy" decoding="async"/></div><figcaption><span class="card-index">0{i+1}</span><h3>{stage.title}</h3></figcaption></figure></li>)}</ol>
 </section>
+
+<style>
+/* Compensate for each cutout's proportions and transparent margins. */
+.process-stage-image img{height:auto;max-height:100%}
+.process-stages li:first-child img{width:82%}
+.process-stages li:last-child img{width:60%}
+</style>

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/corsair-connect",
+    "width": 390,
+    "position": "left, above title"
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 390,
+    "position": "left, above title"
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 390,
+    "position": "below title"
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 390,
+    "position": "left, above title"
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 390,
+    "position": "left, above title"
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 390,
+    "position": "below title"
+  },
+  {
+    "path": "/corsair-connect",
+    "width": 1440,
+    "position": "left, above title"
+  },
+  {
+    "path": "/corsair-capital",
+    "width": 1440,
+    "position": "left, above title"
+  },
+  {
+    "path": "/creditos-de-plastico",
+    "width": 1440,
+    "position": "right"
+  },
+  {
+    "path": "/en/corsair-connect",
+    "width": 1440,
+    "position": "left, above title"
+  },
+  {
+    "path": "/en/corsair-capital",
+    "width": 1440,
+    "position": "left, above title"
+  },
+  {
+    "path": "/en/plastic-credits",
+    "width": 1440,
+    "position": "right"
+  }
+]

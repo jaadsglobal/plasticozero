@@ -1,0 +1,517 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 12217.0625,
+      "documentBottom": 12217,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 11811.640625,
+      "documentBottom": 11812,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 6126.921875,
+      "documentBottom": 6127,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 6008.390625,
+      "documentBottom": 6008,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1514.765625,
+      "documentBottom": 1515,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 11406.4375,
+      "documentBottom": 11406,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 11038.390625,
+      "documentBottom": 11038,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5717.71875,
+      "documentBottom": 5718,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5600.75,
+      "documentBottom": 5601,
+      "overflow": false
+    },
+    {
+      "width": 375,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1379.125,
+      "documentBottom": 1379,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 11349.546875,
+      "documentBottom": 11350,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 10956.859375,
+      "documentBottom": 10957,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5640.28125,
+      "documentBottom": 5640,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5517.71875,
+      "documentBottom": 5518,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1357.53125,
+      "documentBottom": 1358,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 11020.453125,
+      "documentBottom": 11020,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 10732.78125,
+      "documentBottom": 10733,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5434.546875,
+      "documentBottom": 5435,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 5183.359375,
+      "documentBottom": 5183,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1327.78125,
+      "documentBottom": 1328,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 9421.921875,
+      "documentBottom": 9422,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 9315.796875,
+      "documentBottom": 9316,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4710.34375,
+      "documentBottom": 4710,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4653.65625,
+      "documentBottom": 4654,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1267.734375,
+      "documentBottom": 1268,
+      "overflow": false
+    },
+    {
+      "width": 850,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 9342.875,
+      "documentBottom": 9343,
+      "overflow": false
+    },
+    {
+      "width": 850,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 9119.390625,
+      "documentBottom": 9119,
+      "overflow": false
+    },
+    {
+      "width": 850,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4754.859375,
+      "documentBottom": 4755,
+      "overflow": false
+    },
+    {
+      "width": 850,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4698.171875,
+      "documentBottom": 4698,
+      "overflow": false
+    },
+    {
+      "width": 850,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1269.171875,
+      "documentBottom": 1269,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 7588.53125,
+      "documentBottom": 7589,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 7424.734375,
+      "documentBottom": 7425,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4582.921875,
+      "documentBottom": 4583,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4538.890625,
+      "documentBottom": 4539,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1281.84375,
+      "documentBottom": 1282,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "bodyPadding": "0px",
+      "footerBottom": 7508.671875,
+      "documentBottom": 7509,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/en",
+      "bodyPadding": "0px",
+      "footerBottom": 7462.234375,
+      "documentBottom": 7462,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4699.625,
+      "documentBottom": 4700,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/en/corsair-connect",
+      "bodyPadding": "0px",
+      "footerBottom": 4600.4375,
+      "documentBottom": 4600,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/gracias",
+      "bodyPadding": "0px",
+      "footerBottom": 1303.921875,
+      "documentBottom": 1304,
+      "overflow": false
+    }
+  ],
+  "action": [
+    {
+      "width": 320,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 320,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 320,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 320,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 320,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 375,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 375,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 375,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 375,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 375,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "test": "contact click opens form and hides floating button",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 390,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 390,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 390,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 430,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 430,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 430,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 430,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 430,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 768,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 768,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 768,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 768,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 768,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 850,
+      "path": "/",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 850,
+      "path": "/en",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 850,
+      "path": "/corsair-connect",
+      "height": 48,
+      "href": "/#contacto"
+    },
+    {
+      "width": 850,
+      "path": "/en/corsair-connect",
+      "height": 48,
+      "href": "/en#contacto"
+    },
+    {
+      "width": 850,
+      "path": "/gracias",
+      "height": 48,
+      "href": "/#contacto"
+    }
+  ],
+  "axe": [
+    {
+      "width": 390,
+      "path": "/",
+      "violations": 0
+    }
+  ]
+}

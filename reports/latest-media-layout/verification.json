@@ -1,0 +1,378 @@
+{
+  "pages": [
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 320
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 320
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 320
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 320
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 320
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 320
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 375
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 375
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 375
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 375
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 375
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 375
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 390
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 390
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 390
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 390
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 390
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 390
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 430
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 430
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 430
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 430
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 430
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 430
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 768
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 768
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 768
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 768
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 768
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 768
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 1024
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 1024
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 1024
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 1024
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 1024
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 1024
+    },
+    {
+      "path": "/creditos-de-plastico/empresas",
+      "width": 1440
+    },
+    {
+      "path": "/corsair-capital",
+      "width": 1440
+    },
+    {
+      "path": "/creditos-de-plastico",
+      "width": 1440
+    },
+    {
+      "path": "/en/plastic-credits/businesses",
+      "width": 1440
+    },
+    {
+      "path": "/en/corsair-capital",
+      "width": 1440
+    },
+    {
+      "path": "/en/plastic-credits",
+      "width": 1440
+    }
+  ],
+  "axe": [
+    {
+      "width": 390,
+      "lang": "es",
+      "kind": "businesses",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "kind": "capital",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "es",
+      "kind": "credits",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "kind": "businesses",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "kind": "capital",
+      "violations": 0
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "kind": "credits",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "kind": "businesses",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "kind": "capital",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "es",
+      "kind": "credits",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "kind": "businesses",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "kind": "capital",
+      "violations": 0
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "kind": "credits",
+      "violations": 0
+    }
+  ],
+  "sizes": [
+    {
+      "src": "/images/businesses/esg/cuestionario-esg-evidencias-sostenibilidad.webp",
+      "bytes": 122388,
+      "variants": [
+        {
+          "width": 320,
+          "bytes": 12442
+        },
+        {
+          "width": 640,
+          "bytes": 28844
+        },
+        {
+          "width": 960,
+          "bytes": 48534
+        },
+        {
+          "width": 1280,
+          "bytes": 68194
+        },
+        {
+          "width": 1536,
+          "bytes": 98018
+        }
+      ]
+    },
+    {
+      "src": "/images/businesses/informe/informe-sostenibilidad-evidencias-csr.webp",
+      "bytes": 177624,
+      "variants": [
+        {
+          "width": 320,
+          "bytes": 17820
+        },
+        {
+          "width": 640,
+          "bytes": 45684
+        },
+        {
+          "width": 960,
+          "bytes": 76772
+        },
+        {
+          "width": 1280,
+          "bytes": 106226
+        },
+        {
+          "width": 1536,
+          "bytes": 146244
+        }
+      ]
+    },
+    {
+      "src": "/images/businesses/linea-producto/linea-producto-envases-plastico.webp",
+      "bytes": 192668,
+      "variants": [
+        {
+          "width": 320,
+          "bytes": 19576
+        },
+        {
+          "width": 640,
+          "bytes": 50154
+        },
+        {
+          "width": 960,
+          "bytes": 83884
+        },
+        {
+          "width": 1280,
+          "bytes": 118032
+        },
+        {
+          "width": 1536,
+          "bytes": 159350
+        }
+      ]
+    },
+    {
+      "src": "/images/capital/fondo/corsair-capital-industria-reciclaje.webp",
+      "bytes": 160670,
+      "variants": [
+        {
+          "width": 320,
+          "bytes": 15744
+        },
+        {
+          "width": 640,
+          "bytes": 42064
+        },
+        {
+          "width": 960,
+          "bytes": 68480
+        },
+        {
+          "width": 1280,
+          "bytes": 94322
+        },
+        {
+          "width": 1600,
+          "bytes": 132158
+        }
+      ]
+    },
+    {
+      "src": "/images/credits/fondo/creditos-plastico-csr-reciclaje-industrial.webp",
+      "bytes": 129946,
+      "variants": [
+        {
+          "width": 320,
+          "bytes": 14960
+        },
+        {
+          "width": 640,
+          "bytes": 35746
+        },
+        {
+          "width": 960,
+          "bytes": 58202
+        },
+        {
+          "width": 1280,
+          "bytes": 78918
+        },
+        {
+          "width": 1600,
+          "bytes": 105212
+        }
+      ]
+    }
+  ]
+}
